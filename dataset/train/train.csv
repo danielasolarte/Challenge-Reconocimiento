@@ -1,0 +1,4343 @@
+Images,Sex,BoneAge,Labels
+img_01499.png,M,84.0,Prepubertad
+img_04955.png,F,132.0,Pubertad temprana
+img_00777.png,M,150.0,Pubertad temprana
+img_05031.png,M,72.0,Prepubertad
+img_05190.png,M,120.0,Pubertad temprana
+img_05768.png,M,72.0,Prepubertad
+img_00168.png,M,60.0,Prepubertad
+img_03822.png,F,156.0,Pubertad tardia
+img_04208.png,F,120.0,Pubertad temprana
+img_04724.png,F,94.0,Pubertad temprana
+img_03662.png,M,156.0,Pubertad temprana
+img_06156.png,F,94.0,Pubertad temprana
+img_05072.png,F,106.0,Pubertad temprana
+img_05488.png,F,106.0,Pubertad temprana
+img_01028.png,F,144.0,Pubertad temprana
+img_02872.png,F,118.0,Pubertad temprana
+img_00417.png,M,30.0,Infancia
+img_03251.png,F,106.0,Pubertad temprana
+img_04768.png,M,156.0,Pubertad temprana
+img_05523.png,M,120.0,Pubertad temprana
+img_02102.png,M,168.0,Pubertad tardia
+img_04499.png,F,144.0,Pubertad temprana
+img_04849.png,F,106.0,Pubertad temprana
+img_04171.png,F,132.0,Pubertad temprana
+img_01159.png,F,18.0,Infancia
+img_04735.png,F,144.0,Pubertad temprana
+img_05157.png,M,32.0,Infancia
+img_03760.png,M,60.0,Prepubertad
+img_02753.png,F,192.0,Pospubertad
+img_00233.png,M,144.0,Pubertad temprana
+img_05203.png,F,120.0,Pubertad temprana
+img_06051.png,M,168.0,Pubertad tardia
+img_05858.png,M,150.0,Pubertad temprana
+img_02787.png,F,94.0,Pubertad temprana
+img_00916.png,F,120.0,Pubertad temprana
+img_01336.png,F,120.0,Pubertad temprana
+img_04587.png,M,180.0,Pubertad tardia
+img_00622.png,F,69.0,Prepubertad
+img_01283.png,F,42.0,Prepubertad
+img_02339.png,F,69.0,Prepubertad
+img_03789.png,F,132.0,Pubertad temprana
+img_02916.png,F,132.0,Pubertad temprana
+img_01764.png,F,132.0,Pubertad temprana
+img_04056.png,F,168.0,Pubertad tardia
+img_03461.png,F,94.0,Pubertad temprana
+img_03930.png,M,216.0,Pospubertad
+img_03410.png,F,50.0,Prepubertad
+img_05746.png,F,94.0,Pubertad temprana
+img_02338.png,F,120.0,Pubertad temprana
+img_03000.png,F,120.0,Pubertad temprana
+img_05510.png,M,156.0,Pubertad temprana
+img_05267.png,F,82.0,Prepubertad
+img_04407.png,M,72.0,Prepubertad
+img_02043.png,M,120.0,Pubertad temprana
+img_00686.png,M,96.0,Prepubertad
+img_01518.png,F,144.0,Pubertad temprana
+img_00341.png,M,162.0,Pubertad temprana
+img_00239.png,F,69.0,Prepubertad
+img_03810.png,M,150.0,Pubertad temprana
+img_02350.png,F,94.0,Pubertad temprana
+img_01293.png,M,186.0,Pubertad tardia
+img_01927.png,M,42.0,Prepubertad
+img_03925.png,F,132.0,Pubertad temprana
+img_00227.png,M,180.0,Pubertad tardia
+img_00325.png,M,48.0,Prepubertad
+img_01819.png,M,36.0,Prepubertad
+img_04033.png,M,96.0,Prepubertad
+img_01700.png,F,82.0,Prepubertad
+img_04986.png,M,72.0,Prepubertad
+img_05979.png,F,126.0,Pubertad temprana
+img_00378.png,F,114.0,Pubertad temprana
+img_05067.png,F,82.0,Prepubertad
+img_03420.png,M,114.0,Pubertad temprana
+img_02611.png,F,120.0,Pubertad temprana
+img_03273.png,M,84.0,Prepubertad
+img_05369.png,F,132.0,Pubertad temprana
+img_03730.png,M,138.0,Pubertad temprana
+img_00353.png,F,50.0,Prepubertad
+img_02448.png,F,144.0,Pubertad temprana
+img_03031.png,F,144.0,Pubertad temprana
+img_04085.png,F,192.0,Pospubertad
+img_05580.png,F,60.0,Prepubertad
+img_01826.png,F,132.0,Pubertad temprana
+img_00225.png,M,204.0,Pospubertad
+img_04789.png,F,132.0,Pubertad temprana
+img_02451.png,M,42.0,Prepubertad
+img_04449.png,F,24.0,Prepubertad
+img_00328.png,M,204.0,Pospubertad
+img_03078.png,F,120.0,Pubertad temprana
+img_04491.png,F,106.0,Pubertad temprana
+img_01574.png,F,150.0,Pubertad temprana
+img_04419.png,M,150.0,Pubertad temprana
+img_05401.png,F,50.0,Prepubertad
+img_00373.png,F,132.0,Pubertad temprana
+img_00380.png,F,144.0,Pubertad temprana
+img_00980.png,M,156.0,Pubertad temprana
+img_04558.png,M,120.0,Pubertad temprana
+img_00479.png,F,94.0,Pubertad temprana
+img_02438.png,F,30.0,Prepubertad
+img_04179.png,F,94.0,Pubertad temprana
+img_05553.png,F,180.0,Pospubertad
+img_03139.png,F,132.0,Pubertad temprana
+img_04141.png,M,150.0,Pubertad temprana
+img_01416.png,F,132.0,Pubertad temprana
+img_01118.png,F,144.0,Pubertad temprana
+img_00831.png,F,132.0,Pubertad temprana
+img_03379.png,M,162.0,Pubertad temprana
+img_04042.png,F,144.0,Pubertad temprana
+img_03990.png,M,18.0,Infancia
+img_01488.png,F,144.0,Pubertad temprana
+img_02793.png,M,162.0,Pubertad temprana
+img_01013.png,F,94.0,Pubertad temprana
+img_03365.png,F,180.0,Pospubertad
+img_00160.png,F,82.0,Prepubertad
+img_02726.png,F,132.0,Pubertad temprana
+img_03163.png,M,84.0,Prepubertad
+img_02579.png,M,114.0,Pubertad temprana
+img_05033.png,F,120.0,Pubertad temprana
+img_05749.png,F,180.0,Pospubertad
+img_01901.png,F,156.0,Pubertad tardia
+img_05522.png,M,180.0,Pubertad tardia
+img_04130.png,F,84.0,Pubertad temprana
+img_02907.png,F,156.0,Pubertad tardia
+img_04129.png,M,162.0,Pubertad temprana
+img_06017.png,F,120.0,Pubertad temprana
+img_04674.png,F,132.0,Pubertad temprana
+img_03870.png,M,138.0,Pubertad temprana
+img_01290.png,M,150.0,Pubertad temprana
+img_00368.png,F,106.0,Pubertad temprana
+img_05455.png,M,120.0,Pubertad temprana
+img_01866.png,F,42.0,Prepubertad
+img_03447.png,F,150.0,Pubertad temprana
+img_06080.png,F,106.0,Pubertad temprana
+img_05798.png,F,106.0,Pubertad temprana
+img_02806.png,F,186.0,Pospubertad
+img_04559.png,M,108.0,Pubertad temprana
+img_05958.png,M,204.0,Pospubertad
+img_00968.png,M,156.0,Pubertad temprana
+img_01769.png,M,162.0,Pubertad temprana
+img_01475.png,M,174.0,Pubertad tardia
+img_05990.png,F,156.0,Pubertad tardia
+img_05817.png,M,120.0,Pubertad temprana
+img_01568.png,M,204.0,Pospubertad
+img_04640.png,M,150.0,Pubertad temprana
+img_04643.png,M,120.0,Pubertad temprana
+img_03183.png,F,120.0,Pubertad temprana
+img_04588.png,F,132.0,Pubertad temprana
+img_06133.png,M,192.0,Pubertad tardia
+img_04276.png,M,96.0,Prepubertad
+img_05570.png,F,132.0,Pubertad temprana
+img_06107.png,M,108.0,Pubertad temprana
+img_02239.png,F,120.0,Pubertad temprana
+img_05085.png,M,192.0,Pubertad tardia
+img_02617.png,F,132.0,Pubertad temprana
+img_00658.png,F,156.0,Pubertad tardia
+img_00922.png,M,156.0,Pubertad temprana
+img_00692.png,F,132.0,Pubertad temprana
+img_04203.png,F,108.0,Pubertad temprana
+img_04903.png,F,30.0,Prepubertad
+img_01174.png,F,132.0,Pubertad temprana
+img_00083.png,F,94.0,Pubertad temprana
+img_00207.png,M,216.0,Pospubertad
+img_05009.png,F,106.0,Pubertad temprana
+img_00767.png,M,150.0,Pubertad temprana
+img_01941.png,F,132.0,Pubertad temprana
+img_04965.png,F,96.0,Pubertad temprana
+img_02556.png,F,132.0,Pubertad temprana
+img_00074.png,F,106.0,Pubertad temprana
+img_04173.png,M,156.0,Pubertad temprana
+img_00316.png,M,150.0,Pubertad temprana
+img_01832.png,F,162.0,Pubertad tardia
+img_01833.png,F,180.0,Pospubertad
+img_05721.png,M,120.0,Pubertad temprana
+img_04044.png,F,82.0,Prepubertad
+img_01904.png,F,132.0,Pubertad temprana
+img_01617.png,F,106.0,Pubertad temprana
+img_01615.png,M,168.0,Pubertad tardia
+img_05777.png,M,60.0,Prepubertad
+img_02180.png,F,132.0,Pubertad temprana
+img_01242.png,F,126.0,Pubertad temprana
+img_03465.png,M,138.0,Pubertad temprana
+img_05291.png,F,168.0,Pubertad tardia
+img_04956.png,M,108.0,Pubertad temprana
+img_02586.png,M,162.0,Pubertad temprana
+img_01842.png,F,69.0,Prepubertad
+img_02050.png,M,84.0,Prepubertad
+img_04977.png,M,132.0,Pubertad temprana
+img_06042.png,F,132.0,Pubertad temprana
+img_05576.png,F,120.0,Pubertad temprana
+img_00414.png,M,138.0,Pubertad temprana
+img_01068.png,F,120.0,Pubertad temprana
+img_02405.png,F,144.0,Pubertad temprana
+img_05232.png,M,72.0,Prepubertad
+img_00416.png,F,132.0,Pubertad temprana
+img_01889.png,F,108.0,Pubertad temprana
+img_00819.png,M,150.0,Pubertad temprana
+img_04436.png,M,162.0,Pubertad temprana
+img_04876.png,F,30.0,Prepubertad
+img_05422.png,F,82.0,Prepubertad
+img_03771.png,M,162.0,Pubertad temprana
+img_05886.png,M,168.0,Pubertad tardia
+img_00185.png,F,156.0,Pubertad tardia
+img_03218.png,F,162.0,Pubertad tardia
+img_04089.png,M,156.0,Pubertad temprana
+img_03114.png,M,162.0,Pubertad temprana
+img_01945.png,F,150.0,Pubertad temprana
+img_00517.png,F,120.0,Pubertad temprana
+img_03419.png,F,120.0,Pubertad temprana
+img_03258.png,F,46.0,Prepubertad
+img_02251.png,M,204.0,Pospubertad
+img_04051.png,F,180.0,Pospubertad
+img_03354.png,M,54.0,Prepubertad
+img_00114.png,M,132.0,Pubertad temprana
+img_04753.png,F,132.0,Pubertad temprana
+img_04493.png,M,96.0,Prepubertad
+img_01406.png,M,132.0,Pubertad temprana
+img_00411.png,F,168.0,Pubertad tardia
+img_06140.png,F,132.0,Pubertad temprana
+img_02615.png,F,120.0,Pubertad temprana
+img_06072.png,F,162.0,Pubertad tardia
+img_03477.png,M,96.0,Prepubertad
+img_05562.png,M,108.0,Pubertad temprana
+img_05174.png,F,84.0,Pubertad temprana
+img_01399.png,M,168.0,Pubertad tardia
+img_02674.png,F,192.0,Pospubertad
+img_05761.png,M,54.0,Prepubertad
+img_01761.png,F,69.0,Prepubertad
+img_04547.png,M,108.0,Pubertad temprana
+img_04960.png,M,96.0,Prepubertad
+img_04910.png,M,150.0,Pubertad temprana
+img_01511.png,M,168.0,Pubertad tardia
+img_04897.png,M,150.0,Pubertad temprana
+img_01892.png,F,96.0,Pubertad temprana
+img_04250.png,F,156.0,Pubertad tardia
+img_04962.png,M,162.0,Pubertad temprana
+img_02618.png,M,42.0,Prepubertad
+img_00320.png,M,132.0,Pubertad temprana
+img_04571.png,M,72.0,Prepubertad
+img_01809.png,F,132.0,Pubertad temprana
+img_01909.png,F,168.0,Pubertad tardia
+img_02150.png,M,108.0,Pubertad temprana
+img_00672.png,M,204.0,Pospubertad
+img_00695.png,M,168.0,Pubertad tardia
+img_03340.png,F,156.0,Pubertad tardia
+img_01813.png,F,36.0,Prepubertad
+img_03673.png,F,132.0,Pubertad temprana
+img_05485.png,M,156.0,Pubertad temprana
+img_05705.png,M,132.0,Pubertad temprana
+img_02565.png,M,60.0,Prepubertad
+img_02966.png,M,192.0,Pubertad tardia
+img_03741.png,F,82.0,Prepubertad
+img_04776.png,F,15.0,Infancia
+img_00441.png,F,156.0,Pubertad tardia
+img_06102.png,F,120.0,Pubertad temprana
+img_00905.png,F,94.0,Pubertad temprana
+img_06076.png,F,132.0,Pubertad temprana
+img_05056.png,M,186.0,Pubertad tardia
+img_02909.png,M,174.0,Pubertad tardia
+img_03871.png,F,94.0,Pubertad temprana
+img_01847.png,F,163.0,Pubertad tardia
+img_05351.png,F,144.0,Pubertad temprana
+img_05060.png,M,144.0,Pubertad temprana
+img_01756.png,F,69.0,Prepubertad
+img_06134.png,F,106.0,Pubertad temprana
+img_02417.png,M,168.0,Pubertad tardia
+img_00495.png,M,138.0,Pubertad temprana
+img_04891.png,M,138.0,Pubertad temprana
+img_01032.png,F,30.0,Prepubertad
+img_05439.png,M,84.0,Prepubertad
+img_02799.png,M,138.0,Pubertad temprana
+img_02191.png,F,132.0,Pubertad temprana
+img_05845.png,F,144.0,Pubertad temprana
+img_04195.png,M,156.0,Pubertad temprana
+img_03140.png,M,138.0,Pubertad temprana
+img_06084.png,F,180.0,Pospubertad
+img_00793.png,M,54.0,Prepubertad
+img_00284.png,F,144.0,Pubertad temprana
+img_05555.png,F,132.0,Pubertad temprana
+img_04029.png,M,132.0,Pubertad temprana
+img_02009.png,F,106.0,Pubertad temprana
+img_02820.png,F,50.0,Prepubertad
+img_04092.png,F,132.0,Pubertad temprana
+img_02474.png,F,144.0,Pubertad temprana
+img_01988.png,M,192.0,Pubertad tardia
+img_00021.png,M,162.0,Pubertad temprana
+img_00772.png,F,144.0,Pubertad temprana
+img_03040.png,F,82.0,Prepubertad
+img_04552.png,F,132.0,Pubertad temprana
+img_03641.png,M,162.0,Pubertad temprana
+img_04693.png,M,150.0,Pubertad temprana
+img_01515.png,F,120.0,Pubertad temprana
+img_05127.png,M,180.0,Pubertad tardia
+img_04752.png,F,144.0,Pubertad temprana
+img_05261.png,M,162.0,Pubertad temprana
+img_02201.png,M,60.0,Prepubertad
+img_02398.png,F,120.0,Pubertad temprana
+img_00566.png,M,150.0,Pubertad temprana
+img_02981.png,F,94.0,Pubertad temprana
+img_04101.png,F,106.0,Pubertad temprana
+img_02680.png,F,132.0,Pubertad temprana
+img_00360.png,F,96.0,Pubertad temprana
+img_04380.png,M,32.0,Infancia
+img_02030.png,F,120.0,Pubertad temprana
+img_05329.png,F,168.0,Pubertad tardia
+img_00727.png,M,156.0,Pubertad temprana
+img_02421.png,M,168.0,Pubertad tardia
+img_02819.png,F,120.0,Pubertad temprana
+img_05475.png,M,54.0,Prepubertad
+img_05736.png,F,82.0,Prepubertad
+img_03497.png,M,180.0,Pubertad tardia
+img_04274.png,M,138.0,Pubertad temprana
+img_05629.png,M,93.0,Prepubertad
+img_01234.png,F,94.0,Pubertad temprana
+img_00586.png,M,150.0,Pubertad temprana
+img_00906.png,M,180.0,Pubertad tardia
+img_05499.png,M,132.0,Pubertad temprana
+img_02684.png,M,60.0,Prepubertad
+img_01491.png,F,94.0,Pubertad temprana
+img_02942.png,F,204.0,Pospubertad
+img_01040.png,M,186.0,Pubertad tardia
+img_00023.png,M,54.0,Prepubertad
+img_01422.png,M,138.0,Pubertad temprana
+img_05277.png,F,90.0,Pubertad temprana
+img_05010.png,M,132.0,Pubertad temprana
+img_04095.png,F,132.0,Pubertad temprana
+img_01211.png,M,168.0,Pubertad tardia
+img_01286.png,M,156.0,Pubertad temprana
+img_01514.png,F,144.0,Pubertad temprana
+img_05592.png,M,108.0,Pubertad temprana
+img_02901.png,F,106.0,Pubertad temprana
+img_03495.png,F,106.0,Pubertad temprana
+img_03720.png,F,94.0,Pubertad temprana
+img_02810.png,F,144.0,Pubertad temprana
+img_01489.png,F,180.0,Pospubertad
+img_01018.png,F,144.0,Pubertad temprana
+img_02808.png,M,168.0,Pubertad tardia
+img_02041.png,M,72.0,Prepubertad
+img_04573.png,M,24.0,Infancia
+img_01542.png,M,168.0,Pubertad tardia
+img_05985.png,F,106.0,Pubertad temprana
+img_01907.png,M,132.0,Pubertad temprana
+img_05338.png,M,120.0,Pubertad temprana
+img_05759.png,F,54.0,Prepubertad
+img_02702.png,F,144.0,Pubertad temprana
+img_00011.png,M,156.0,Pubertad temprana
+img_02549.png,F,132.0,Pubertad temprana
+img_01341.png,F,132.0,Pubertad temprana
+img_00780.png,F,69.0,Prepubertad
+img_02164.png,M,216.0,Pospubertad
+img_02640.png,F,82.0,Prepubertad
+img_01757.png,F,106.0,Pubertad temprana
+img_02468.png,M,120.0,Pubertad temprana
+img_01715.png,M,120.0,Pubertad temprana
+img_02261.png,F,180.0,Pospubertad
+img_03030.png,F,156.0,Pubertad tardia
+img_00194.png,M,168.0,Pubertad tardia
+img_05048.png,F,84.0,Pubertad temprana
+img_02492.png,F,132.0,Pubertad temprana
+img_00493.png,F,94.0,Pubertad temprana
+img_04972.png,F,132.0,Pubertad temprana
+img_02094.png,M,84.0,Prepubertad
+img_04893.png,M,192.0,Pubertad tardia
+img_03605.png,M,108.0,Pubertad temprana
+img_02229.png,F,94.0,Pubertad temprana
+img_04464.png,M,150.0,Pubertad temprana
+img_04793.png,F,156.0,Pubertad tardia
+img_04277.png,M,156.0,Pubertad temprana
+img_03038.png,F,168.0,Pubertad tardia
+img_01971.png,M,108.0,Pubertad temprana
+img_03201.png,F,132.0,Pubertad temprana
+img_04967.png,F,72.0,Prepubertad
+img_01871.png,M,138.0,Pubertad temprana
+img_04080.png,F,108.0,Pubertad temprana
+img_05068.png,M,96.0,Prepubertad
+img_02333.png,M,150.0,Pubertad temprana
+img_05607.png,M,162.0,Pubertad temprana
+img_02157.png,M,108.0,Pubertad temprana
+img_04401.png,F,132.0,Pubertad temprana
+img_04166.png,F,132.0,Pubertad temprana
+img_04694.png,F,156.0,Pubertad tardia
+img_00119.png,M,120.0,Pubertad temprana
+img_04677.png,F,94.0,Pubertad temprana
+img_00582.png,M,96.0,Prepubertad
+img_03488.png,M,96.0,Prepubertad
+img_02661.png,F,132.0,Pubertad temprana
+img_04900.png,M,102.0,Prepubertad
+img_05278.png,F,82.0,Prepubertad
+img_00020.png,F,82.0,Prepubertad
+img_04139.png,F,180.0,Pospubertad
+img_05021.png,M,108.0,Pubertad temprana
+img_03453.png,F,60.0,Prepubertad
+img_00639.png,F,50.0,Prepubertad
+img_00423.png,F,132.0,Pubertad temprana
+img_05111.png,F,132.0,Pubertad temprana
+img_02892.png,F,168.0,Pubertad tardia
+img_01007.png,M,162.0,Pubertad temprana
+img_05800.png,F,94.0,Pubertad temprana
+img_00704.png,M,132.0,Pubertad temprana
+img_01654.png,M,60.0,Prepubertad
+img_02144.png,M,96.0,Prepubertad
+img_00575.png,M,192.0,Pubertad tardia
+img_00995.png,F,144.0,Pubertad temprana
+img_01276.png,M,120.0,Pubertad temprana
+img_00319.png,M,156.0,Pubertad temprana
+img_00220.png,F,132.0,Pubertad temprana
+img_01382.png,F,106.0,Pubertad temprana
+img_00535.png,F,156.0,Pubertad tardia
+img_01323.png,M,156.0,Pubertad temprana
+img_00577.png,F,94.0,Pubertad temprana
+img_00867.png,F,36.0,Prepubertad
+img_00196.png,F,69.0,Prepubertad
+img_05164.png,F,162.0,Pubertad tardia
+img_04953.png,F,132.0,Pubertad temprana
+img_05365.png,F,132.0,Pubertad temprana
+img_03767.png,F,144.0,Pubertad temprana
+img_04513.png,F,82.0,Prepubertad
+img_03595.png,F,156.0,Pubertad tardia
+img_02902.png,M,144.0,Pubertad temprana
+img_04678.png,F,132.0,Pubertad temprana
+img_04265.png,F,120.0,Pubertad temprana
+img_02495.png,M,168.0,Pubertad tardia
+img_04431.png,F,132.0,Pubertad temprana
+img_03359.png,F,132.0,Pubertad temprana
+img_02400.png,M,96.0,Prepubertad
+img_00476.png,M,96.0,Prepubertad
+img_03063.png,M,132.0,Pubertad temprana
+img_00031.png,F,106.0,Pubertad temprana
+img_04991.png,F,162.0,Pubertad tardia
+img_04852.png,M,150.0,Pubertad temprana
+img_05844.png,F,120.0,Pubertad temprana
+img_00086.png,F,82.0,Prepubertad
+img_04057.png,M,132.0,Pubertad temprana
+img_02905.png,F,106.0,Pubertad temprana
+img_01818.png,F,180.0,Pospubertad
+img_05912.png,F,84.0,Pubertad temprana
+img_03423.png,M,150.0,Pubertad temprana
+img_04392.png,F,120.0,Pubertad temprana
+img_00818.png,M,180.0,Pubertad tardia
+img_03777.png,M,168.0,Pubertad tardia
+img_00720.png,M,96.0,Prepubertad
+img_02766.png,F,50.0,Prepubertad
+img_03908.png,M,84.0,Prepubertad
+img_03202.png,F,132.0,Pubertad temprana
+img_03462.png,M,60.0,Prepubertad
+img_02649.png,F,144.0,Pubertad temprana
+img_00680.png,M,156.0,Pubertad temprana
+img_00333.png,F,82.0,Prepubertad
+img_02109.png,F,106.0,Pubertad temprana
+img_05619.png,M,60.0,Prepubertad
+img_02794.png,F,180.0,Pospubertad
+img_03671.png,M,162.0,Pubertad temprana
+img_00439.png,M,120.0,Pubertad temprana
+img_03048.png,M,192.0,Pubertad tardia
+img_03111.png,F,96.0,Pubertad temprana
+img_01533.png,M,168.0,Pubertad tardia
+img_02631.png,F,132.0,Pubertad temprana
+img_02106.png,F,94.0,Pubertad temprana
+img_01371.png,F,168.0,Pubertad tardia
+img_03261.png,M,204.0,Pospubertad
+img_00385.png,F,36.0,Prepubertad
+img_01626.png,F,106.0,Pubertad temprana
+img_02060.png,M,78.0,Prepubertad
+img_05130.png,M,72.0,Prepubertad
+img_02225.png,M,186.0,Pubertad tardia
+img_00974.png,M,204.0,Pospubertad
+img_03910.png,M,180.0,Pubertad tardia
+img_01245.png,F,94.0,Pubertad temprana
+img_02514.png,F,132.0,Pubertad temprana
+img_05617.png,F,106.0,Pubertad temprana
+img_04796.png,F,106.0,Pubertad temprana
+img_00154.png,F,132.0,Pubertad temprana
+img_04140.png,M,168.0,Pubertad tardia
+img_01449.png,F,94.0,Pubertad temprana
+img_03606.png,M,60.0,Prepubertad
+img_02778.png,F,156.0,Pubertad tardia
+img_00231.png,M,132.0,Pubertad temprana
+img_05854.png,F,132.0,Pubertad temprana
+img_05103.png,F,94.0,Pubertad temprana
+img_05972.png,F,96.0,Pubertad temprana
+img_06099.png,F,84.0,Pubertad temprana
+img_01025.png,M,180.0,Pubertad tardia
+img_02173.png,M,138.0,Pubertad temprana
+img_02873.png,M,60.0,Prepubertad
+img_04603.png,F,144.0,Pubertad temprana
+img_01063.png,F,144.0,Pubertad temprana
+img_01844.png,F,18.0,Infancia
+img_01014.png,M,228.0,Pospubertad
+img_03739.png,M,79.0,Prepubertad
+img_04639.png,M,32.0,Infancia
+img_01384.png,M,162.0,Pubertad temprana
+img_01952.png,M,60.0,Prepubertad
+img_03351.png,F,132.0,Pubertad temprana
+img_04235.png,M,168.0,Pubertad tardia
+img_00359.png,M,162.0,Pubertad temprana
+img_01184.png,M,54.0,Prepubertad
+img_03635.png,M,204.0,Pospubertad
+img_00860.png,F,144.0,Pubertad temprana
+img_02559.png,M,96.0,Prepubertad
+img_03946.png,M,72.0,Prepubertad
+img_02983.png,M,150.0,Pubertad temprana
+img_00301.png,M,156.0,Pubertad temprana
+img_03952.png,F,132.0,Pubertad temprana
+img_05374.png,M,156.0,Pubertad temprana
+img_04289.png,F,120.0,Pubertad temprana
+img_02396.png,M,150.0,Pubertad temprana
+img_04466.png,M,192.0,Pubertad tardia
+img_04320.png,F,132.0,Pubertad temprana
+img_03803.png,M,156.0,Pubertad temprana
+img_04327.png,F,132.0,Pubertad temprana
+img_01860.png,F,106.0,Pubertad temprana
+img_04118.png,M,168.0,Pubertad tardia
+img_05610.png,M,144.0,Pubertad temprana
+img_04519.png,F,94.0,Pubertad temprana
+img_06039.png,F,192.0,Pospubertad
+img_05030.png,F,94.0,Pubertad temprana
+img_02278.png,F,94.0,Pubertad temprana
+img_01943.png,F,106.0,Pubertad temprana
+img_03492.png,M,132.0,Pubertad temprana
+img_00299.png,M,120.0,Pubertad temprana
+img_03313.png,M,156.0,Pubertad temprana
+img_05419.png,M,84.0,Prepubertad
+img_04919.png,F,132.0,Pubertad temprana
+img_02202.png,F,69.0,Prepubertad
+img_00166.png,F,144.0,Pubertad temprana
+img_05271.png,M,162.0,Pubertad temprana
+img_02636.png,M,144.0,Pubertad temprana
+img_05904.png,F,132.0,Pubertad temprana
+img_04272.png,M,108.0,Pubertad temprana
+img_05579.png,M,168.0,Pubertad tardia
+img_01100.png,M,24.0,Infancia
+img_03214.png,M,168.0,Pubertad tardia
+img_03511.png,F,108.0,Pubertad temprana
+img_00524.png,M,138.0,Pubertad temprana
+img_02929.png,F,94.0,Pubertad temprana
+img_02570.png,F,156.0,Pubertad tardia
+img_04979.png,M,150.0,Pubertad temprana
+img_00007.png,M,186.0,Pubertad tardia
+img_01253.png,M,132.0,Pubertad temprana
+img_04708.png,F,192.0,Pospubertad
+img_02479.png,F,168.0,Pubertad tardia
+img_05960.png,F,94.0,Pubertad temprana
+img_00621.png,M,84.0,Prepubertad
+img_03068.png,F,120.0,Pubertad temprana
+img_01351.png,M,138.0,Pubertad temprana
+img_04405.png,M,150.0,Pubertad temprana
+img_06041.png,F,120.0,Pubertad temprana
+img_04680.png,M,90.0,Prepubertad
+img_02342.png,F,96.0,Pubertad temprana
+img_03406.png,M,96.0,Prepubertad
+img_01863.png,F,120.0,Pubertad temprana
+img_05129.png,M,84.0,Prepubertad
+img_04959.png,F,156.0,Pubertad tardia
+img_02698.png,M,228.0,Pospubertad
+img_01377.png,F,120.0,Pubertad temprana
+img_03515.png,M,162.0,Pubertad temprana
+img_01525.png,F,180.0,Pospubertad
+img_02277.png,M,60.0,Prepubertad
+img_01218.png,F,84.0,Pubertad temprana
+img_02605.png,M,180.0,Pubertad tardia
+img_03920.png,F,96.0,Pubertad temprana
+img_06204.png,F,94.0,Pubertad temprana
+img_01821.png,F,106.0,Pubertad temprana
+img_02946.png,M,120.0,Pubertad temprana
+img_05227.png,F,162.0,Pubertad tardia
+img_03073.png,F,132.0,Pubertad temprana
+img_00985.png,F,132.0,Pubertad temprana
+img_02457.png,M,150.0,Pubertad temprana
+img_03146.png,F,144.0,Pubertad temprana
+img_03212.png,M,138.0,Pubertad temprana
+img_04645.png,M,150.0,Pubertad temprana
+img_05158.png,F,120.0,Pubertad temprana
+img_04529.png,M,168.0,Pubertad tardia
+img_00263.png,M,216.0,Pospubertad
+img_05093.png,M,120.0,Pubertad temprana
+img_00958.png,M,120.0,Pubertad temprana
+img_03079.png,F,156.0,Pubertad tardia
+img_02347.png,M,120.0,Pubertad temprana
+img_04138.png,M,204.0,Pospubertad
+img_03444.png,F,168.0,Pubertad tardia
+img_01607.png,M,32.0,Infancia
+img_05095.png,M,156.0,Pubertad temprana
+img_01623.png,M,42.0,Prepubertad
+img_03224.png,M,132.0,Pubertad temprana
+img_01644.png,M,132.0,Pubertad temprana
+img_06049.png,M,192.0,Pubertad tardia
+img_02182.png,F,120.0,Pubertad temprana
+img_01944.png,F,94.0,Pubertad temprana
+img_00013.png,F,120.0,Pubertad temprana
+img_04363.png,M,132.0,Pubertad temprana
+img_02397.png,F,144.0,Pubertad temprana
+img_02462.png,M,84.0,Prepubertad
+img_03507.png,F,192.0,Pospubertad
+img_05179.png,M,96.0,Prepubertad
+img_05071.png,M,156.0,Pubertad temprana
+img_01135.png,M,54.0,Prepubertad
+img_04498.png,M,72.0,Prepubertad
+img_01976.png,M,72.0,Prepubertad
+img_00295.png,F,106.0,Pubertad temprana
+img_01520.png,F,120.0,Pubertad temprana
+img_03679.png,M,72.0,Prepubertad
+img_00428.png,F,144.0,Pubertad temprana
+img_03928.png,F,106.0,Pubertad temprana
+img_04027.png,F,144.0,Pubertad temprana
+img_02904.png,F,120.0,Pubertad temprana
+img_05597.png,F,120.0,Pubertad temprana
+img_00536.png,M,36.0,Prepubertad
+img_06150.png,F,94.0,Pubertad temprana
+img_01393.png,F,120.0,Pubertad temprana
+img_02699.png,M,204.0,Pospubertad
+img_01490.png,F,106.0,Pubertad temprana
+img_06191.png,F,120.0,Pubertad temprana
+img_01672.png,M,162.0,Pubertad temprana
+img_04816.png,M,138.0,Pubertad temprana
+img_06032.png,F,96.0,Pubertad temprana
+img_01284.png,F,132.0,Pubertad temprana
+img_01621.png,M,32.0,Infancia
+img_06057.png,F,82.0,Prepubertad
+img_00431.png,F,94.0,Pubertad temprana
+img_04146.png,F,108.0,Pubertad temprana
+img_02524.png,M,156.0,Pubertad temprana
+img_05144.png,M,84.0,Prepubertad
+img_04372.png,M,204.0,Pospubertad
+img_02788.png,F,132.0,Pubertad temprana
+img_01401.png,F,94.0,Pubertad temprana
+img_03125.png,M,156.0,Pubertad temprana
+img_05879.png,F,132.0,Pubertad temprana
+img_02292.png,F,106.0,Pubertad temprana
+img_03752.png,M,32.0,Infancia
+img_01123.png,F,69.0,Prepubertad
+img_01807.png,M,24.0,Infancia
+img_01500.png,F,168.0,Pubertad tardia
+img_04035.png,F,120.0,Pubertad temprana
+img_01127.png,F,156.0,Pubertad tardia
+img_00896.png,M,54.0,Prepubertad
+img_05500.png,M,18.0,Infancia
+img_05672.png,F,180.0,Pospubertad
+img_02133.png,M,108.0,Pubertad temprana
+img_00837.png,F,132.0,Pubertad temprana
+img_00006.png,M,162.0,Pubertad temprana
+img_01229.png,M,96.0,Prepubertad
+img_00781.png,M,144.0,Pubertad temprana
+img_04002.png,M,96.0,Prepubertad
+img_05451.png,F,94.0,Pubertad temprana
+img_02235.png,M,120.0,Pubertad temprana
+img_03987.png,F,48.0,Prepubertad
+img_01744.png,F,120.0,Pubertad temprana
+img_00356.png,F,36.0,Prepubertad
+img_04198.png,F,120.0,Pubertad temprana
+img_04177.png,F,94.0,Pubertad temprana
+img_04342.png,F,192.0,Pospubertad
+img_01400.png,F,132.0,Pubertad temprana
+img_02921.png,F,132.0,Pubertad temprana
+img_04409.png,F,132.0,Pubertad temprana
+img_04238.png,F,120.0,Pubertad temprana
+img_00393.png,M,150.0,Pubertad temprana
+img_02218.png,F,144.0,Pubertad temprana
+img_03133.png,F,82.0,Prepubertad
+img_06148.png,F,132.0,Pubertad temprana
+img_01922.png,M,108.0,Pubertad temprana
+img_02052.png,F,132.0,Pubertad temprana
+img_01979.png,M,150.0,Pubertad temprana
+img_00878.png,M,18.0,Infancia
+img_04545.png,F,36.0,Prepubertad
+img_01427.png,M,162.0,Pubertad temprana
+img_00033.png,M,60.0,Prepubertad
+img_01880.png,F,94.0,Pubertad temprana
+img_04447.png,M,150.0,Pubertad temprana
+img_01661.png,M,54.0,Prepubertad
+img_04482.png,M,108.0,Pubertad temprana
+img_03715.png,F,90.0,Pubertad temprana
+img_04549.png,F,150.0,Pubertad temprana
+img_01224.png,M,150.0,Pubertad temprana
+img_05503.png,M,54.0,Prepubertad
+img_01355.png,F,42.0,Prepubertad
+img_04017.png,F,120.0,Pubertad temprana
+img_01325.png,F,69.0,Prepubertad
+img_04183.png,F,156.0,Pubertad tardia
+img_00707.png,F,120.0,Pubertad temprana
+img_06146.png,M,60.0,Prepubertad
+img_05993.png,F,144.0,Pubertad temprana
+img_02410.png,F,120.0,Pubertad temprana
+img_01157.png,M,180.0,Pubertad tardia
+img_00537.png,F,120.0,Pubertad temprana
+img_04253.png,M,168.0,Pubertad tardia
+img_04864.png,M,132.0,Pubertad temprana
+img_02821.png,F,132.0,Pubertad temprana
+img_02826.png,F,144.0,Pubertad temprana
+img_04388.png,F,24.0,Prepubertad
+img_02091.png,F,120.0,Pubertad temprana
+img_03129.png,M,84.0,Prepubertad
+img_02166.png,F,168.0,Pubertad tardia
+img_05183.png,F,106.0,Pubertad temprana
+img_03704.png,F,120.0,Pubertad temprana
+img_01322.png,M,150.0,Pubertad temprana
+img_03221.png,M,84.0,Prepubertad
+img_02021.png,M,162.0,Pubertad temprana
+img_05237.png,F,106.0,Pubertad temprana
+img_02527.png,F,192.0,Pospubertad
+img_02212.png,F,82.0,Prepubertad
+img_05669.png,M,216.0,Pospubertad
+img_02303.png,F,120.0,Pubertad temprana
+img_03572.png,F,120.0,Pubertad temprana
+img_04863.png,F,120.0,Pubertad temprana
+img_00390.png,M,180.0,Pubertad tardia
+img_05742.png,M,156.0,Pubertad temprana
+img_05752.png,M,150.0,Pubertad temprana
+img_02668.png,F,120.0,Pubertad temprana
+img_05812.png,F,168.0,Pubertad tardia
+img_02377.png,F,94.0,Pubertad temprana
+img_04103.png,M,150.0,Pubertad temprana
+img_02677.png,M,72.0,Prepubertad
+img_00120.png,M,138.0,Pubertad temprana
+img_05094.png,F,82.0,Prepubertad
+img_01213.png,M,138.0,Pubertad temprana
+img_05128.png,M,156.0,Pubertad temprana
+img_06187.png,M,150.0,Pubertad temprana
+img_03390.png,F,120.0,Pubertad temprana
+img_03355.png,F,120.0,Pubertad temprana
+img_05126.png,F,132.0,Pubertad temprana
+img_01256.png,F,132.0,Pubertad temprana
+img_05850.png,F,69.0,Prepubertad
+img_00744.png,M,96.0,Prepubertad
+img_00118.png,F,82.0,Prepubertad
+img_03972.png,F,156.0,Pubertad tardia
+img_03746.png,F,36.0,Prepubertad
+img_01487.png,M,216.0,Pospubertad
+img_05945.png,M,96.0,Prepubertad
+img_05443.png,M,48.0,Prepubertad
+img_01346.png,M,72.0,Prepubertad
+img_03042.png,M,84.0,Prepubertad
+img_00342.png,M,84.0,Prepubertad
+img_03594.png,F,168.0,Pubertad tardia
+img_01368.png,M,150.0,Pubertad temprana
+img_04378.png,F,132.0,Pubertad temprana
+img_01998.png,M,72.0,Prepubertad
+img_02936.png,F,94.0,Pubertad temprana
+img_00018.png,M,96.0,Prepubertad
+img_05787.png,F,120.0,Pubertad temprana
+img_04435.png,M,162.0,Pubertad temprana
+img_00853.png,M,162.0,Pubertad temprana
+img_01052.png,F,18.0,Infancia
+img_06149.png,F,82.0,Prepubertad
+img_03352.png,M,162.0,Pubertad temprana
+img_05895.png,M,216.0,Pospubertad
+img_00241.png,F,106.0,Pubertad temprana
+img_03109.png,M,120.0,Pubertad temprana
+img_00402.png,F,144.0,Pubertad temprana
+img_03154.png,M,132.0,Pubertad temprana
+img_04107.png,M,132.0,Pubertad temprana
+img_00304.png,M,108.0,Pubertad temprana
+img_00832.png,M,156.0,Pubertad temprana
+img_00157.png,F,82.0,Prepubertad
+img_03478.png,F,144.0,Pubertad temprana
+img_01024.png,F,120.0,Pubertad temprana
+img_04650.png,M,120.0,Pubertad temprana
+img_03168.png,F,60.0,Prepubertad
+img_03246.png,F,108.0,Pubertad temprana
+img_04048.png,M,156.0,Pubertad temprana
+img_02245.png,M,72.0,Prepubertad
+img_04870.png,F,156.0,Pubertad tardia
+img_01008.png,M,150.0,Pubertad temprana
+img_04605.png,F,82.0,Prepubertad
+img_00315.png,M,120.0,Pubertad temprana
+img_02224.png,F,36.0,Prepubertad
+img_04242.png,F,82.0,Prepubertad
+img_04217.png,M,72.0,Prepubertad
+img_05745.png,M,120.0,Pubertad temprana
+img_05998.png,F,84.0,Pubertad temprana
+img_04300.png,F,156.0,Pubertad tardia
+img_01554.png,M,168.0,Pubertad tardia
+img_03037.png,F,12.0,Infancia
+img_04393.png,F,94.0,Pubertad temprana
+img_01565.png,M,156.0,Pubertad temprana
+img_00634.png,F,36.0,Prepubertad
+img_00097.png,F,42.0,Prepubertad
+img_04339.png,M,60.0,Prepubertad
+img_04833.png,M,216.0,Pospubertad
+img_04627.png,F,106.0,Pubertad temprana
+img_02013.png,F,180.0,Pospubertad
+img_05790.png,F,180.0,Pospubertad
+img_03055.png,M,60.0,Prepubertad
+img_05313.png,M,180.0,Pubertad tardia
+img_04856.png,F,106.0,Pubertad temprana
+img_04858.png,M,156.0,Pubertad temprana
+img_01633.png,F,162.0,Pubertad tardia
+img_04576.png,M,156.0,Pubertad temprana
+img_02090.png,F,120.0,Pubertad temprana
+img_05043.png,M,108.0,Pubertad temprana
+img_00222.png,F,132.0,Pubertad temprana
+img_01867.png,M,126.0,Pubertad temprana
+img_03311.png,M,120.0,Pubertad temprana
+img_04267.png,F,144.0,Pubertad temprana
+img_03519.png,M,138.0,Pubertad temprana
+img_01120.png,F,94.0,Pubertad temprana
+img_06023.png,F,94.0,Pubertad temprana
+img_01084.png,M,132.0,Pubertad temprana
+img_04291.png,M,32.0,Infancia
+img_03569.png,M,156.0,Pubertad temprana
+img_00696.png,F,120.0,Pubertad temprana
+img_00327.png,F,120.0,Pubertad temprana
+img_04920.png,M,162.0,Pubertad temprana
+img_01468.png,F,132.0,Pubertad temprana
+img_04175.png,F,69.0,Prepubertad
+img_05537.png,M,60.0,Prepubertad
+img_03979.png,M,150.0,Pubertad temprana
+img_01050.png,M,156.0,Pubertad temprana
+img_04568.png,F,144.0,Pubertad temprana
+img_04206.png,F,132.0,Pubertad temprana
+img_00824.png,M,138.0,Pubertad temprana
+img_03783.png,M,168.0,Pubertad tardia
+img_02478.png,M,32.0,Infancia
+img_03064.png,M,192.0,Pubertad tardia
+img_00895.png,M,156.0,Pubertad temprana
+img_01279.png,F,156.0,Pubertad tardia
+img_04483.png,M,156.0,Pubertad temprana
+img_04535.png,M,168.0,Pubertad tardia
+img_04428.png,F,144.0,Pubertad temprana
+img_05039.png,F,132.0,Pubertad temprana
+img_04596.png,M,156.0,Pubertad temprana
+img_00580.png,F,162.0,Pubertad tardia
+img_02613.png,M,168.0,Pubertad tardia
+img_01328.png,F,132.0,Pubertad temprana
+img_03510.png,M,168.0,Pubertad tardia
+img_00171.png,M,132.0,Pubertad temprana
+img_01557.png,F,84.0,Pubertad temprana
+img_03574.png,M,162.0,Pubertad temprana
+img_00619.png,F,168.0,Pubertad tardia
+img_01413.png,F,106.0,Pubertad temprana
+img_01859.png,M,204.0,Pospubertad
+img_03371.png,F,132.0,Pubertad temprana
+img_04942.png,F,144.0,Pubertad temprana
+img_04662.png,F,96.0,Pubertad temprana
+img_05638.png,F,132.0,Pubertad temprana
+img_02780.png,M,150.0,Pubertad temprana
+img_02937.png,F,144.0,Pubertad temprana
+img_00492.png,M,204.0,Pospubertad
+img_05250.png,F,132.0,Pubertad temprana
+img_03559.png,F,132.0,Pubertad temprana
+img_03770.png,F,156.0,Pubertad tardia
+img_03050.png,F,106.0,Pubertad temprana
+img_04821.png,F,106.0,Pubertad temprana
+img_04255.png,M,108.0,Pubertad temprana
+img_03877.png,M,204.0,Pospubertad
+img_02546.png,F,132.0,Pubertad temprana
+img_01689.png,M,156.0,Pubertad temprana
+img_04945.png,M,106.0,Prepubertad
+img_05006.png,M,84.0,Prepubertad
+img_05635.png,F,24.0,Prepubertad
+img_04675.png,F,36.0,Prepubertad
+img_01254.png,F,120.0,Pubertad temprana
+img_03768.png,M,156.0,Pubertad temprana
+img_05215.png,F,106.0,Pubertad temprana
+img_02746.png,M,108.0,Pubertad temprana
+img_02366.png,F,144.0,Pubertad temprana
+img_00637.png,M,180.0,Pubertad tardia
+img_03103.png,F,120.0,Pubertad temprana
+img_02266.png,M,150.0,Pubertad temprana
+img_02440.png,M,150.0,Pubertad temprana
+img_03599.png,F,144.0,Pubertad temprana
+img_01783.png,F,36.0,Prepubertad
+img_01632.png,F,204.0,Pospubertad
+img_02852.png,M,84.0,Prepubertad
+img_04241.png,F,156.0,Pubertad tardia
+img_04996.png,F,94.0,Pubertad temprana
+img_04860.png,M,72.0,Prepubertad
+img_01706.png,M,84.0,Prepubertad
+img_01740.png,M,162.0,Pubertad temprana
+img_06127.png,F,42.0,Prepubertad
+img_00202.png,M,204.0,Pospubertad
+img_01750.png,F,132.0,Pubertad temprana
+img_01442.png,F,94.0,Pubertad temprana
+img_02399.png,M,108.0,Pubertad temprana
+img_02046.png,F,144.0,Pubertad temprana
+img_02088.png,M,156.0,Pubertad temprana
+img_00863.png,F,132.0,Pubertad temprana
+img_00806.png,M,120.0,Pubertad temprana
+img_06177.png,F,120.0,Pubertad temprana
+img_03634.png,F,96.0,Pubertad temprana
+img_02590.png,F,144.0,Pubertad temprana
+img_02071.png,M,192.0,Pubertad tardia
+img_05867.png,M,138.0,Pubertad temprana
+img_03083.png,M,108.0,Pubertad temprana
+img_03754.png,M,138.0,Pubertad temprana
+img_02434.png,F,106.0,Pubertad temprana
+img_01444.png,M,120.0,Pubertad temprana
+img_03743.png,F,180.0,Pospubertad
+img_05392.png,M,72.0,Prepubertad
+img_02534.png,M,138.0,Pubertad temprana
+img_01075.png,F,120.0,Pubertad temprana
+img_01469.png,M,156.0,Pubertad temprana
+img_03134.png,F,106.0,Pubertad temprana
+img_01839.png,F,180.0,Pospubertad
+img_02969.png,F,42.0,Prepubertad
+img_00757.png,F,106.0,Pubertad temprana
+img_01703.png,F,120.0,Pubertad temprana
+img_06046.png,M,108.0,Pubertad temprana
+img_03169.png,M,114.0,Pubertad temprana
+img_03956.png,M,138.0,Pubertad temprana
+img_01498.png,M,168.0,Pubertad tardia
+img_02811.png,M,192.0,Pubertad tardia
+img_03950.png,F,120.0,Pubertad temprana
+img_00844.png,M,138.0,Pubertad temprana
+img_00851.png,M,186.0,Pubertad tardia
+img_03669.png,F,120.0,Pubertad temprana
+img_05693.png,F,50.0,Prepubertad
+img_05781.png,F,138.0,Pubertad temprana
+img_04835.png,F,12.0,Infancia
+img_03380.png,F,82.0,Prepubertad
+img_01614.png,M,138.0,Pubertad temprana
+img_01492.png,M,96.0,Prepubertad
+img_01908.png,M,192.0,Pubertad tardia
+img_00849.png,F,150.0,Pubertad temprana
+img_05533.png,M,204.0,Pospubertad
+img_00176.png,F,120.0,Pubertad temprana
+img_02002.png,F,106.0,Pubertad temprana
+img_03388.png,F,82.0,Prepubertad
+img_01471.png,F,120.0,Pubertad temprana
+img_04507.png,F,168.0,Pubertad tardia
+img_02989.png,F,106.0,Pubertad temprana
+img_05112.png,F,168.0,Pubertad tardia
+img_02798.png,F,144.0,Pubertad temprana
+img_02862.png,M,156.0,Pubertad temprana
+img_00372.png,M,156.0,Pubertad temprana
+img_01389.png,F,42.0,Prepubertad
+img_02082.png,M,156.0,Pubertad temprana
+img_00132.png,F,108.0,Pubertad temprana
+img_00362.png,F,18.0,Infancia
+img_01198.png,M,174.0,Pubertad tardia
+img_04729.png,F,180.0,Pospubertad
+img_01854.png,M,108.0,Pubertad temprana
+img_03747.png,F,94.0,Pubertad temprana
+img_04594.png,F,96.0,Pubertad temprana
+img_03937.png,M,162.0,Pubertad temprana
+img_03486.png,F,144.0,Pubertad temprana
+img_00062.png,M,180.0,Pubertad tardia
+img_00072.png,M,186.0,Pubertad tardia
+img_00434.png,M,96.0,Prepubertad
+img_01566.png,F,216.0,Pospubertad
+img_00343.png,F,132.0,Pubertad temprana
+img_00468.png,M,168.0,Pubertad tardia
+img_05495.png,F,144.0,Pubertad temprana
+img_02662.png,F,84.0,Pubertad temprana
+img_05084.png,F,120.0,Pubertad temprana
+img_01262.png,F,132.0,Pubertad temprana
+img_03859.png,F,132.0,Pubertad temprana
+img_03195.png,F,120.0,Pubertad temprana
+img_01561.png,M,192.0,Pubertad tardia
+img_04381.png,M,162.0,Pubertad temprana
+img_04618.png,M,216.0,Pospubertad
+img_01302.png,F,162.0,Pubertad tardia
+img_05331.png,F,144.0,Pubertad temprana
+img_03274.png,M,228.0,Pospubertad
+img_03270.png,F,106.0,Pubertad temprana
+img_03421.png,M,168.0,Pubertad tardia
+img_02023.png,M,54.0,Prepubertad
+img_03991.png,M,150.0,Pubertad temprana
+img_01136.png,M,108.0,Pubertad temprana
+img_06113.png,F,162.0,Pubertad tardia
+img_04669.png,F,82.0,Prepubertad
+img_03903.png,F,168.0,Pubertad tardia
+img_03287.png,M,120.0,Pubertad temprana
+img_05711.png,M,156.0,Pubertad temprana
+img_05566.png,F,180.0,Pospubertad
+img_01003.png,F,50.0,Prepubertad
+img_06077.png,M,72.0,Prepubertad
+img_01337.png,F,180.0,Pospubertad
+img_03469.png,M,138.0,Pubertad temprana
+img_01017.png,M,162.0,Pubertad temprana
+img_03954.png,F,50.0,Prepubertad
+img_04418.png,F,132.0,Pubertad temprana
+img_01779.png,M,156.0,Pubertad temprana
+img_04790.png,F,144.0,Pubertad temprana
+img_05169.png,M,120.0,Pubertad temprana
+img_05022.png,F,106.0,Pubertad temprana
+img_00964.png,M,150.0,Pubertad temprana
+img_04492.png,F,132.0,Pubertad temprana
+img_02949.png,M,168.0,Pubertad tardia
+img_02530.png,F,132.0,Pubertad temprana
+img_05596.png,F,120.0,Pubertad temprana
+img_03112.png,F,132.0,Pubertad temprana
+img_01252.png,M,132.0,Pubertad temprana
+img_00557.png,F,144.0,Pubertad temprana
+img_00498.png,F,82.0,Prepubertad
+img_03466.png,F,94.0,Pubertad temprana
+img_01856.png,F,132.0,Pubertad temprana
+img_01199.png,F,106.0,Pubertad temprana
+img_05173.png,M,150.0,Pubertad temprana
+img_01759.png,M,114.0,Pubertad temprana
+img_00339.png,M,138.0,Pubertad temprana
+img_00821.png,F,106.0,Pubertad temprana
+img_01638.png,M,132.0,Pubertad temprana
+img_06036.png,M,168.0,Pubertad tardia
+img_04270.png,M,180.0,Pubertad tardia
+img_05494.png,M,132.0,Pubertad temprana
+img_05209.png,F,132.0,Pubertad temprana
+img_02112.png,F,144.0,Pubertad temprana
+img_02062.png,M,108.0,Pubertad temprana
+img_00652.png,F,94.0,Pubertad temprana
+img_04916.png,F,144.0,Pubertad temprana
+img_01321.png,F,162.0,Pubertad tardia
+img_00184.png,F,94.0,Pubertad temprana
+img_01457.png,F,24.0,Prepubertad
+img_01505.png,F,144.0,Pubertad temprana
+img_05403.png,M,162.0,Pubertad temprana
+img_05732.png,F,94.0,Pubertad temprana
+img_02174.png,M,132.0,Pubertad temprana
+img_00835.png,M,156.0,Pubertad temprana
+img_05427.png,F,156.0,Pubertad tardia
+img_04697.png,M,180.0,Pubertad tardia
+img_01466.png,F,96.0,Pubertad temprana
+img_05688.png,F,94.0,Pubertad temprana
+img_03619.png,F,156.0,Pubertad tardia
+img_02555.png,M,150.0,Pubertad temprana
+img_02520.png,F,132.0,Pubertad temprana
+img_03029.png,F,192.0,Pospubertad
+img_00555.png,F,132.0,Pubertad temprana
+img_00560.png,F,132.0,Pubertad temprana
+img_05699.png,F,120.0,Pubertad temprana
+img_02758.png,F,106.0,Pubertad temprana
+img_04344.png,F,106.0,Pubertad temprana
+img_03537.png,F,156.0,Pubertad tardia
+img_03057.png,F,144.0,Pubertad temprana
+img_06065.png,M,120.0,Pubertad temprana
+img_05613.png,M,132.0,Pubertad temprana
+img_03101.png,M,120.0,Pubertad temprana
+img_05788.png,F,204.0,Pospubertad
+img_04248.png,F,94.0,Pubertad temprana
+img_02167.png,F,96.0,Pubertad temprana
+img_05898.png,F,94.0,Pubertad temprana
+img_04823.png,M,84.0,Prepubertad
+img_05108.png,M,132.0,Pubertad temprana
+img_00675.png,M,156.0,Pubertad temprana
+img_00215.png,F,96.0,Pubertad temprana
+img_01691.png,M,138.0,Pubertad temprana
+img_02809.png,M,132.0,Pubertad temprana
+img_02569.png,M,168.0,Pubertad tardia
+img_04840.png,M,132.0,Pubertad temprana
+img_05110.png,F,192.0,Pospubertad
+img_03384.png,M,150.0,Pubertad temprana
+img_04624.png,F,106.0,Pubertad temprana
+img_05301.png,M,180.0,Pubertad tardia
+img_04374.png,F,24.0,Prepubertad
+img_00040.png,F,82.0,Prepubertad
+img_03324.png,F,15.0,Infancia
+img_00167.png,F,144.0,Pubertad temprana
+img_01754.png,F,82.0,Prepubertad
+img_05315.png,M,162.0,Pubertad temprana
+img_03005.png,M,32.0,Infancia
+img_03969.png,M,120.0,Pubertad temprana
+img_00199.png,F,94.0,Pubertad temprana
+img_01817.png,M,144.0,Pubertad temprana
+img_03949.png,M,138.0,Pubertad temprana
+img_02667.png,F,168.0,Pubertad tardia
+img_05051.png,F,84.0,Pubertad temprana
+img_03234.png,M,150.0,Pubertad temprana
+img_01835.png,F,106.0,Pubertad temprana
+img_05834.png,F,132.0,Pubertad temprana
+img_00240.png,F,132.0,Pubertad temprana
+img_04258.png,F,150.0,Pubertad temprana
+img_05217.png,F,162.0,Pubertad tardia
+img_05491.png,F,159.0,Pubertad tardia
+img_04468.png,M,156.0,Pubertad temprana
+img_03067.png,M,144.0,Pubertad temprana
+img_03426.png,F,42.0,Prepubertad
+img_03471.png,F,120.0,Pubertad temprana
+img_01814.png,F,144.0,Pubertad temprana
+img_04626.png,F,108.0,Pubertad temprana
+img_04728.png,M,48.0,Prepubertad
+img_00309.png,M,192.0,Pubertad tardia
+img_00126.png,F,132.0,Pubertad temprana
+img_05869.png,M,132.0,Pubertad temprana
+img_01212.png,F,132.0,Pubertad temprana
+img_00882.png,M,186.0,Pubertad tardia
+img_04480.png,M,162.0,Pubertad temprana
+img_00278.png,F,168.0,Pubertad tardia
+img_02290.png,M,72.0,Prepubertad
+img_05757.png,F,120.0,Pubertad temprana
+img_02461.png,M,150.0,Pubertad temprana
+img_03376.png,M,204.0,Pospubertad
+img_04240.png,F,132.0,Pubertad temprana
+img_02076.png,M,180.0,Pubertad tardia
+img_06116.png,F,120.0,Pubertad temprana
+img_01338.png,F,144.0,Pubertad temprana
+img_03248.png,F,94.0,Pubertad temprana
+img_01364.png,M,120.0,Pubertad temprana
+img_04612.png,F,106.0,Pubertad temprana
+img_00705.png,F,204.0,Pospubertad
+img_04366.png,M,168.0,Pubertad tardia
+img_03592.png,F,94.0,Pubertad temprana
+img_04495.png,F,120.0,Pubertad temprana
+img_02836.png,F,144.0,Pubertad temprana
+img_04174.png,F,106.0,Pubertad temprana
+img_05442.png,F,156.0,Pubertad tardia
+img_02601.png,F,120.0,Pubertad temprana
+img_03454.png,F,106.0,Pubertad temprana
+img_03947.png,F,180.0,Pospubertad
+img_05819.png,M,150.0,Pubertad temprana
+img_03632.png,F,132.0,Pubertad temprana
+img_00426.png,M,72.0,Prepubertad
+img_03302.png,M,120.0,Pubertad temprana
+img_02391.png,F,144.0,Pubertad temprana
+img_05521.png,M,54.0,Prepubertad
+img_03837.png,M,180.0,Pubertad tardia
+img_03812.png,F,126.0,Pubertad temprana
+img_00366.png,M,96.0,Prepubertad
+img_05493.png,F,132.0,Pubertad temprana
+img_00789.png,M,120.0,Pubertad temprana
+img_01707.png,F,138.0,Pubertad temprana
+img_01164.png,F,106.0,Pubertad temprana
+img_00944.png,F,120.0,Pubertad temprana
+img_05741.png,F,132.0,Pubertad temprana
+img_05865.png,M,120.0,Pubertad temprana
+img_03551.png,F,132.0,Pubertad temprana
+img_04530.png,M,60.0,Prepubertad
+img_00616.png,F,120.0,Pubertad temprana
+img_05376.png,F,144.0,Pubertad temprana
+img_02387.png,F,24.0,Prepubertad
+img_01405.png,F,132.0,Pubertad temprana
+img_00105.png,F,48.0,Prepubertad
+img_03171.png,F,120.0,Pubertad temprana
+img_00173.png,M,84.0,Prepubertad
+img_00068.png,M,138.0,Pubertad temprana
+img_00602.png,F,132.0,Pubertad temprana
+img_01683.png,F,94.0,Pubertad temprana
+img_02591.png,F,94.0,Pubertad temprana
+img_03331.png,F,96.0,Pubertad temprana
+img_00162.png,F,94.0,Pubertad temprana
+img_02027.png,M,150.0,Pubertad temprana
+img_02774.png,F,106.0,Pubertad temprana
+img_05325.png,F,82.0,Prepubertad
+img_03136.png,F,150.0,Pubertad temprana
+img_05078.png,M,48.0,Prepubertad
+img_00942.png,M,54.0,Prepubertad
+img_02709.png,F,69.0,Prepubertad
+img_05792.png,M,24.0,Infancia
+img_00766.png,F,106.0,Pubertad temprana
+img_01884.png,M,168.0,Pubertad tardia
+img_06166.png,F,30.0,Prepubertad
+img_00296.png,M,168.0,Pubertad tardia
+img_06037.png,F,144.0,Pubertad temprana
+img_00510.png,F,144.0,Pubertad temprana
+img_03155.png,F,162.0,Pubertad tardia
+img_06120.png,F,120.0,Pubertad temprana
+img_03267.png,F,69.0,Prepubertad
+img_01209.png,M,60.0,Prepubertad
+img_00003.png,M,180.0,Pubertad tardia
+img_01690.png,M,132.0,Pubertad temprana
+img_04348.png,M,108.0,Pubertad temprana
+img_05916.png,F,132.0,Pubertad temprana
+img_02646.png,F,132.0,Pubertad temprana
+img_06178.png,F,120.0,Pubertad temprana
+img_04247.png,M,162.0,Pubertad temprana
+img_05920.png,F,132.0,Pubertad temprana
+img_05381.png,M,156.0,Pubertad temprana
+img_05708.png,F,162.0,Pubertad tardia
+img_00471.png,F,120.0,Pubertad temprana
+img_02573.png,M,138.0,Pubertad temprana
+img_02827.png,F,120.0,Pubertad temprana
+img_05100.png,M,186.0,Pubertad tardia
+img_05997.png,F,42.0,Prepubertad
+img_01735.png,M,84.0,Prepubertad
+img_01042.png,F,132.0,Pubertad temprana
+img_00990.png,F,82.0,Prepubertad
+img_01946.png,F,94.0,Pubertad temprana
+img_00892.png,M,192.0,Pubertad tardia
+img_01528.png,M,36.0,Prepubertad
+img_03759.png,F,144.0,Pubertad temprana
+img_01765.png,F,192.0,Pospubertad
+img_03693.png,F,144.0,Pubertad temprana
+img_00706.png,F,126.0,Pubertad temprana
+img_01360.png,F,94.0,Pubertad temprana
+img_03448.png,M,162.0,Pubertad temprana
+img_01732.png,F,144.0,Pubertad temprana
+img_01780.png,M,96.0,Prepubertad
+img_05216.png,F,106.0,Pubertad temprana
+img_05457.png,F,120.0,Pubertad temprana
+img_02455.png,M,132.0,Pubertad temprana
+img_05778.png,M,96.0,Prepubertad
+img_04872.png,F,192.0,Pospubertad
+img_05249.png,M,138.0,Pubertad temprana
+img_01897.png,F,94.0,Pubertad temprana
+img_04345.png,M,66.0,Prepubertad
+img_02427.png,F,168.0,Pubertad tardia
+img_05906.png,M,138.0,Pubertad temprana
+img_04263.png,F,106.0,Pubertad temprana
+img_05197.png,F,144.0,Pubertad temprana
+img_02159.png,F,132.0,Pubertad temprana
+img_01925.png,M,132.0,Pubertad temprana
+img_05207.png,M,168.0,Pubertad tardia
+img_04631.png,M,168.0,Pubertad tardia
+img_05716.png,F,120.0,Pubertad temprana
+img_01129.png,M,132.0,Pubertad temprana
+img_01571.png,M,72.0,Prepubertad
+img_05725.png,F,82.0,Prepubertad
+img_04191.png,F,72.0,Prepubertad
+img_05180.png,M,138.0,Pubertad temprana
+img_03501.png,M,69.0,Prepubertad
+img_04704.png,F,162.0,Pubertad tardia
+img_02950.png,F,132.0,Pubertad temprana
+img_04990.png,M,150.0,Pubertad temprana
+img_03866.png,F,108.0,Pubertad temprana
+img_01556.png,F,168.0,Pubertad tardia
+img_04324.png,M,60.0,Prepubertad
+img_01916.png,F,132.0,Pubertad temprana
+img_01267.png,M,48.0,Prepubertad
+img_05715.png,F,82.0,Prepubertad
+img_01857.png,M,120.0,Pubertad temprana
+img_04566.png,M,120.0,Pubertad temprana
+img_00532.png,F,106.0,Pubertad temprana
+img_03960.png,F,106.0,Pubertad temprana
+img_01317.png,M,168.0,Pubertad tardia
+img_05175.png,M,150.0,Pubertad temprana
+img_03718.png,M,84.0,Prepubertad
+img_05139.png,M,24.0,Infancia
+img_00730.png,M,72.0,Prepubertad
+img_05154.png,M,120.0,Pubertad temprana
+img_05701.png,M,96.0,Prepubertad
+img_06190.png,F,144.0,Pubertad temprana
+img_02619.png,F,126.0,Pubertad temprana
+img_02026.png,F,162.0,Pubertad tardia
+img_00996.png,F,120.0,Pubertad temprana
+img_02035.png,M,54.0,Prepubertad
+img_05734.png,F,60.0,Prepubertad
+img_03433.png,F,144.0,Pubertad temprana
+img_00009.png,F,94.0,Pubertad temprana
+img_00375.png,M,204.0,Pospubertad
+img_04063.png,M,60.0,Prepubertad
+img_04210.png,M,150.0,Pubertad temprana
+img_02578.png,M,186.0,Pubertad tardia
+img_01385.png,F,59.0,Prepubertad
+img_04144.png,M,132.0,Pubertad temprana
+img_02792.png,M,54.0,Prepubertad
+img_05188.png,M,72.0,Prepubertad
+img_04429.png,F,132.0,Pubertad temprana
+img_01711.png,F,162.0,Pubertad tardia
+img_03045.png,F,82.0,Prepubertad
+img_01758.png,F,132.0,Pubertad temprana
+img_03553.png,M,72.0,Prepubertad
+img_03967.png,M,138.0,Pubertad temprana
+img_05423.png,F,94.0,Pubertad temprana
+img_04038.png,F,94.0,Pubertad temprana
+img_00500.png,F,108.0,Pubertad temprana
+img_01243.png,M,192.0,Pubertad tardia
+img_03110.png,F,132.0,Pubertad temprana
+img_00595.png,F,120.0,Pubertad temprana
+img_01966.png,M,60.0,Prepubertad
+img_03320.png,F,120.0,Pubertad temprana
+img_01005.png,F,144.0,Pubertad temprana
+img_02931.png,F,132.0,Pubertad temprana
+img_05055.png,M,132.0,Pubertad temprana
+img_01308.png,F,120.0,Pubertad temprana
+img_03369.png,F,144.0,Pubertad temprana
+img_01465.png,F,60.0,Prepubertad
+img_05370.png,F,94.0,Pubertad temprana
+img_04585.png,F,106.0,Pubertad temprana
+img_01752.png,F,216.0,Pospubertad
+img_00285.png,F,132.0,Pubertad temprana
+img_01974.png,F,106.0,Pubertad temprana
+img_03660.png,M,138.0,Pubertad temprana
+img_00460.png,F,120.0,Pubertad temprana
+img_00868.png,F,144.0,Pubertad temprana
+img_05393.png,M,126.0,Pubertad temprana
+img_01143.png,M,204.0,Pospubertad
+img_00421.png,M,84.0,Prepubertad
+img_04454.png,F,132.0,Pubertad temprana
+img_04642.png,M,108.0,Pubertad temprana
+img_02313.png,M,192.0,Pubertad tardia
+img_00786.png,M,150.0,Pubertad temprana
+img_04416.png,F,106.0,Pubertad temprana
+img_02508.png,M,96.0,Prepubertad
+img_00219.png,M,162.0,Pubertad temprana
+img_01893.png,M,84.0,Prepubertad
+img_04161.png,M,204.0,Pospubertad
+img_01425.png,F,168.0,Pubertad tardia
+img_02482.png,F,107.0,Pubertad temprana
+img_02539.png,M,24.0,Infancia
+img_03362.png,M,60.0,Prepubertad
+img_05524.png,F,132.0,Pubertad temprana
+img_04065.png,F,94.0,Pubertad temprana
+img_01805.png,M,42.0,Prepubertad
+img_02361.png,F,138.0,Pubertad temprana
+img_04445.png,F,132.0,Pubertad temprana
+img_05959.png,F,24.0,Prepubertad
+img_04119.png,F,120.0,Pubertad temprana
+img_01296.png,F,180.0,Pospubertad
+img_03432.png,F,144.0,Pubertad temprana
+img_03844.png,F,132.0,Pubertad temprana
+img_03506.png,M,204.0,Pospubertad
+img_05473.png,M,150.0,Pubertad temprana
+img_04216.png,F,132.0,Pubertad temprana
+img_05547.png,F,132.0,Pubertad temprana
+img_00630.png,M,150.0,Pubertad temprana
+img_03381.png,F,120.0,Pubertad temprana
+img_02096.png,M,54.0,Prepubertad
+img_05165.png,F,106.0,Pubertad temprana
+img_00994.png,M,132.0,Pubertad temprana
+img_04812.png,F,132.0,Pubertad temprana
+img_03053.png,F,120.0,Pubertad temprana
+img_04701.png,F,144.0,Pubertad temprana
+img_05917.png,F,180.0,Pospubertad
+img_01036.png,F,132.0,Pubertad temprana
+img_04802.png,F,180.0,Pospubertad
+img_02197.png,F,42.0,Prepubertad
+img_06083.png,F,132.0,Pubertad temprana
+img_05429.png,F,84.0,Pubertad temprana
+img_02783.png,M,60.0,Prepubertad
+img_02025.png,F,156.0,Pubertad tardia
+img_02687.png,F,126.0,Pubertad temprana
+img_02061.png,M,156.0,Pubertad temprana
+img_00079.png,M,120.0,Pubertad temprana
+img_00901.png,F,18.0,Infancia
+img_03583.png,F,36.0,Prepubertad
+img_02252.png,F,132.0,Pubertad temprana
+img_00659.png,F,144.0,Pubertad temprana
+img_04581.png,M,162.0,Pubertad temprana
+img_03016.png,M,108.0,Pubertad temprana
+img_04782.png,M,54.0,Prepubertad
+img_00350.png,F,72.0,Prepubertad
+img_01244.png,F,72.0,Prepubertad
+img_02445.png,F,36.0,Prepubertad
+img_02620.png,M,138.0,Pubertad temprana
+img_04936.png,M,186.0,Pubertad tardia
+img_05121.png,F,144.0,Pubertad temprana
+img_00760.png,F,132.0,Pubertad temprana
+img_02388.png,M,168.0,Pubertad tardia
+img_00889.png,F,78.0,Prepubertad
+img_05449.png,F,132.0,Pubertad temprana
+img_03982.png,F,120.0,Pubertad temprana
+img_03729.png,M,168.0,Pubertad tardia
+img_03825.png,F,96.0,Pubertad temprana
+img_03356.png,F,63.0,Prepubertad
+img_00361.png,M,204.0,Pospubertad
+img_05599.png,F,106.0,Pubertad temprana
+img_05234.png,F,120.0,Pubertad temprana
+img_00081.png,F,36.0,Prepubertad
+img_00484.png,F,120.0,Pubertad temprana
+img_04689.png,M,156.0,Pubertad temprana
+img_01627.png,M,168.0,Pubertad tardia
+img_03470.png,F,120.0,Pubertad temprana
+img_04706.png,M,144.0,Pubertad temprana
+img_02855.png,F,156.0,Pubertad tardia
+img_01687.png,M,120.0,Pubertad temprana
+img_00179.png,F,106.0,Pubertad temprana
+img_05894.png,M,150.0,Pubertad temprana
+img_06203.png,F,66.0,Prepubertad
+img_02761.png,M,120.0,Pubertad temprana
+img_04439.png,M,150.0,Pubertad temprana
+img_05200.png,F,156.0,Pubertad tardia
+img_04988.png,M,132.0,Pubertad temprana
+img_02952.png,F,106.0,Pubertad temprana
+img_05177.png,F,94.0,Pubertad temprana
+img_02700.png,F,69.0,Prepubertad
+img_05908.png,M,108.0,Pubertad temprana
+img_05548.png,M,180.0,Pubertad tardia
+img_01441.png,F,132.0,Pubertad temprana
+img_01072.png,M,48.0,Prepubertad
+img_01452.png,M,54.0,Prepubertad
+img_00785.png,F,144.0,Pubertad temprana
+img_02679.png,F,94.0,Pubertad temprana
+img_03863.png,F,132.0,Pubertad temprana
+img_05117.png,F,106.0,Pubertad temprana
+img_04433.png,F,69.0,Prepubertad
+img_02759.png,M,150.0,Pubertad temprana
+img_04398.png,M,150.0,Pubertad temprana
+img_00358.png,F,132.0,Pubertad temprana
+img_03394.png,F,120.0,Pubertad temprana
+img_01020.png,M,216.0,Pospubertad
+img_05390.png,M,120.0,Pubertad temprana
+img_01874.png,F,132.0,Pubertad temprana
+img_01917.png,F,82.0,Prepubertad
+img_05194.png,F,24.0,Prepubertad
+img_03959.png,F,144.0,Pubertad temprana
+img_05018.png,F,96.0,Pubertad temprana
+img_01603.png,M,156.0,Pubertad temprana
+img_05774.png,M,108.0,Pubertad temprana
+img_05737.png,F,36.0,Prepubertad
+img_04474.png,M,138.0,Pubertad temprana
+img_01887.png,M,162.0,Pubertad temprana
+img_00161.png,M,108.0,Pubertad temprana
+img_00087.png,F,94.0,Pubertad temprana
+img_03314.png,M,150.0,Pubertad temprana
+img_05574.png,M,156.0,Pubertad temprana
+img_03159.png,F,120.0,Pubertad temprana
+img_04913.png,F,144.0,Pubertad temprana
+img_04836.png,F,42.0,Prepubertad
+img_05957.png,M,84.0,Prepubertad
+img_01153.png,M,108.0,Pubertad temprana
+img_01292.png,F,94.0,Pubertad temprana
+img_04361.png,F,132.0,Pubertad temprana
+img_00691.png,M,108.0,Pubertad temprana
+img_05123.png,F,72.0,Prepubertad
+img_01594.png,M,120.0,Pubertad temprana
+img_00629.png,F,106.0,Pubertad temprana
+img_03341.png,F,132.0,Pubertad temprana
+img_00038.png,M,60.0,Prepubertad
+img_01926.png,F,144.0,Pubertad temprana
+img_00758.png,M,48.0,Prepubertad
+img_05431.png,F,94.0,Pubertad temprana
+img_03745.png,M,15.0,Infancia
+img_00109.png,M,90.0,Prepubertad
+img_05679.png,F,69.0,Prepubertad
+img_04268.png,F,94.0,Pubertad temprana
+img_02550.png,F,180.0,Pospubertad
+img_03613.png,F,94.0,Pubertad temprana
+img_04224.png,M,120.0,Pubertad temprana
+img_04114.png,F,82.0,Prepubertad
+img_03350.png,F,156.0,Pubertad tardia
+img_00152.png,M,48.0,Prepubertad
+img_03722.png,F,106.0,Pubertad temprana
+img_06180.png,F,132.0,Pubertad temprana
+img_00270.png,F,144.0,Pubertad temprana
+img_01388.png,F,168.0,Pubertad tardia
+img_06185.png,M,180.0,Pubertad tardia
+img_04868.png,F,132.0,Pubertad temprana
+img_04668.png,F,144.0,Pubertad temprana
+img_02374.png,F,60.0,Prepubertad
+img_05772.png,F,69.0,Prepubertad
+img_00904.png,F,82.0,Prepubertad
+img_00547.png,F,156.0,Pubertad tardia
+img_00394.png,F,120.0,Pubertad temprana
+img_04443.png,M,24.0,Infancia
+img_05977.png,F,144.0,Pubertad temprana
+img_05628.png,F,106.0,Pubertad temprana
+img_05696.png,F,15.0,Infancia
+img_02130.png,F,108.0,Pubertad temprana
+img_00012.png,F,106.0,Pubertad temprana
+img_02531.png,F,132.0,Pubertad temprana
+img_05833.png,M,150.0,Pubertad temprana
+img_04192.png,F,180.0,Pospubertad
+img_02299.png,F,132.0,Pubertad temprana
+img_04214.png,F,162.0,Pubertad tardia
+img_04756.png,F,120.0,Pubertad temprana
+img_01456.png,F,120.0,Pubertad temprana
+img_01022.png,F,36.0,Prepubertad
+img_00028.png,M,204.0,Pospubertad
+img_01477.png,F,132.0,Pubertad temprana
+img_05653.png,M,216.0,Pospubertad
+img_05511.png,M,72.0,Prepubertad
+img_00972.png,F,144.0,Pubertad temprana
+img_01770.png,F,132.0,Pubertad temprana
+img_01838.png,M,42.0,Prepubertad
+img_04541.png,F,106.0,Pubertad temprana
+img_03932.png,M,186.0,Pubertad tardia
+img_06014.png,M,72.0,Prepubertad
+img_05799.png,F,120.0,Pubertad temprana
+img_05893.png,M,168.0,Pubertad tardia
+img_04402.png,F,168.0,Pubertad tardia
+img_00124.png,F,144.0,Pubertad temprana
+img_00527.png,F,144.0,Pubertad temprana
+img_02595.png,F,24.0,Prepubertad
+img_06167.png,F,132.0,Pubertad temprana
+img_03523.png,F,120.0,Pubertad temprana
+img_00747.png,F,94.0,Pubertad temprana
+img_04798.png,M,54.0,Prepubertad
+img_02340.png,F,132.0,Pubertad temprana
+img_03407.png,M,228.0,Pospubertad
+img_01282.png,M,150.0,Pubertad temprana
+img_00910.png,F,156.0,Pubertad tardia
+img_05114.png,M,156.0,Pubertad temprana
+img_05000.png,F,94.0,Pubertad temprana
+img_01799.png,F,132.0,Pubertad temprana
+img_04854.png,M,204.0,Pospubertad
+img_02385.png,M,108.0,Pubertad temprana
+img_02685.png,M,120.0,Pubertad temprana
+img_00741.png,M,150.0,Pubertad temprana
+img_03636.png,F,132.0,Pubertad temprana
+img_03225.png,M,108.0,Pubertad temprana
+img_05013.png,M,156.0,Pubertad temprana
+img_02447.png,F,106.0,Pubertad temprana
+img_05421.png,M,162.0,Pubertad temprana
+img_00526.png,F,132.0,Pubertad temprana
+img_04658.png,F,82.0,Prepubertad
+img_04827.png,M,168.0,Pubertad tardia
+img_02923.png,M,72.0,Prepubertad
+img_05272.png,M,96.0,Prepubertad
+img_04764.png,F,120.0,Pubertad temprana
+img_03577.png,F,204.0,Pospubertad
+img_03408.png,F,132.0,Pubertad temprana
+img_05919.png,F,144.0,Pubertad temprana
+img_00743.png,M,144.0,Pubertad temprana
+img_03976.png,M,162.0,Pubertad temprana
+img_05047.png,F,144.0,Pubertad temprana
+img_04628.png,F,132.0,Pubertad temprana
+img_03621.png,F,138.0,Pubertad temprana
+img_01161.png,M,96.0,Prepubertad
+img_01704.png,F,132.0,Pubertad temprana
+img_04659.png,M,96.0,Prepubertad
+img_02828.png,F,180.0,Pospubertad
+img_01055.png,F,120.0,Pubertad temprana
+img_02381.png,F,180.0,Pospubertad
+img_01046.png,M,132.0,Pubertad temprana
+img_00076.png,F,120.0,Pubertad temprana
+img_00909.png,F,156.0,Pubertad tardia
+img_06038.png,F,120.0,Pubertad temprana
+img_00201.png,M,168.0,Pubertad tardia
+img_05254.png,F,82.0,Prepubertad
+img_00826.png,M,144.0,Pubertad temprana
+img_01685.png,M,150.0,Pubertad temprana
+img_02703.png,M,18.0,Infancia
+img_02908.png,M,108.0,Pubertad temprana
+img_01331.png,M,108.0,Pubertad temprana
+img_04572.png,F,180.0,Pospubertad
+img_03013.png,M,72.0,Prepubertad
+img_05713.png,M,120.0,Pubertad temprana
+img_00473.png,M,132.0,Pubertad temprana
+img_03306.png,M,120.0,Pubertad temprana
+img_00883.png,M,162.0,Pubertad temprana
+img_01082.png,F,180.0,Pospubertad
+img_00275.png,F,144.0,Pubertad temprana
+img_02248.png,F,106.0,Pubertad temprana
+img_04792.png,F,180.0,Pospubertad
+img_01911.png,M,120.0,Pubertad temprana
+img_03873.png,F,132.0,Pubertad temprana
+img_03801.png,M,24.0,Infancia
+img_04866.png,M,150.0,Pubertad temprana
+img_02970.png,F,50.0,Prepubertad
+img_05517.png,F,94.0,Pubertad temprana
+img_00450.png,F,156.0,Pubertad tardia
+img_05323.png,F,120.0,Pubertad temprana
+img_03550.png,M,162.0,Pubertad temprana
+img_01303.png,M,108.0,Pubertad temprana
+img_02500.png,M,192.0,Pubertad tardia
+img_05636.png,F,128.0,Pubertad temprana
+img_03336.png,F,156.0,Pubertad tardia
+img_03082.png,M,138.0,Pubertad temprana
+img_02160.png,F,94.0,Pubertad temprana
+img_05718.png,F,106.0,Pubertad temprana
+img_03172.png,F,60.0,Prepubertad
+img_01544.png,F,66.0,Prepubertad
+img_03223.png,F,120.0,Pubertad temprana
+img_05285.png,M,108.0,Pubertad temprana
+img_01150.png,F,30.0,Prepubertad
+img_01903.png,F,69.0,Prepubertad
+img_02528.png,F,94.0,Pubertad temprana
+img_02255.png,F,120.0,Pubertad temprana
+img_00763.png,M,108.0,Pubertad temprana
+img_03436.png,M,132.0,Pubertad temprana
+img_05822.png,F,180.0,Pospubertad
+img_00551.png,M,192.0,Pubertad tardia
+img_03450.png,M,150.0,Pubertad temprana
+img_05877.png,M,132.0,Pubertad temprana
+img_04321.png,F,106.0,Pubertad temprana
+img_00887.png,M,120.0,Pubertad temprana
+img_03927.png,F,132.0,Pubertad temprana
+img_03997.png,F,120.0,Pubertad temprana
+img_00770.png,M,84.0,Prepubertad
+img_01238.png,M,150.0,Pubertad temprana
+img_00722.png,F,156.0,Pubertad tardia
+img_03974.png,M,156.0,Pubertad temprana
+img_00229.png,M,156.0,Pubertad temprana
+img_01415.png,F,72.0,Prepubertad
+img_00290.png,F,106.0,Pubertad temprana
+img_04475.png,M,108.0,Pubertad temprana
+img_05389.png,M,150.0,Pubertad temprana
+img_04554.png,M,180.0,Pubertad tardia
+img_05567.png,M,180.0,Pubertad tardia
+img_02053.png,F,126.0,Pubertad temprana
+img_00151.png,F,69.0,Prepubertad
+img_04994.png,F,132.0,Pubertad temprana
+img_04532.png,M,108.0,Pubertad temprana
+img_02264.png,F,120.0,Pubertad temprana
+img_00954.png,F,156.0,Pubertad tardia
+img_04299.png,M,156.0,Pubertad temprana
+img_05871.png,F,132.0,Pubertad temprana
+img_05445.png,F,120.0,Pubertad temprana
+img_01885.png,M,96.0,Prepubertad
+img_05196.png,F,132.0,Pubertad temprana
+img_03588.png,F,180.0,Pospubertad
+img_00267.png,F,144.0,Pubertad temprana
+img_02343.png,M,138.0,Pubertad temprana
+img_00599.png,M,156.0,Pubertad temprana
+img_01193.png,F,168.0,Pubertad tardia
+img_03440.png,F,120.0,Pubertad temprana
+img_01119.png,F,120.0,Pubertad temprana
+img_03917.png,M,24.0,Infancia
+img_04684.png,M,156.0,Pubertad temprana
+img_00138.png,F,120.0,Pubertad temprana
+img_02990.png,F,106.0,Pubertad temprana
+img_01890.png,F,24.0,Prepubertad
+img_02853.png,F,144.0,Pubertad temprana
+img_01091.png,F,162.0,Pubertad tardia
+img_01642.png,F,144.0,Pubertad temprana
+img_00674.png,M,168.0,Pubertad tardia
+img_00213.png,F,99.0,Pubertad temprana
+img_02841.png,F,106.0,Pubertad temprana
+img_02442.png,F,144.0,Pubertad temprana
+img_02511.png,M,168.0,Pubertad tardia
+img_02779.png,F,162.0,Pubertad tardia
+img_04100.png,M,132.0,Pubertad temprana
+img_05661.png,M,36.0,Prepubertad
+img_03186.png,M,204.0,Pospubertad
+img_03851.png,F,132.0,Pubertad temprana
+img_05204.png,F,96.0,Pubertad temprana
+img_02323.png,F,132.0,Pubertad temprana
+img_02443.png,M,156.0,Pubertad temprana
+img_03614.png,M,150.0,Pubertad temprana
+img_05395.png,M,132.0,Pubertad temprana
+img_00277.png,F,42.0,Prepubertad
+img_03775.png,F,144.0,Pubertad temprana
+img_04978.png,M,36.0,Prepubertad
+img_01659.png,M,180.0,Pubertad tardia
+img_04328.png,F,138.0,Pubertad temprana
+img_06115.png,F,144.0,Pubertad temprana
+img_00710.png,F,106.0,Pubertad temprana
+img_03249.png,M,138.0,Pubertad temprana
+img_04308.png,F,106.0,Pubertad temprana
+img_05962.png,F,94.0,Pubertad temprana
+img_01768.png,F,132.0,Pubertad temprana
+img_04710.png,M,120.0,Pubertad temprana
+img_05764.png,F,144.0,Pubertad temprana
+img_03961.png,M,138.0,Pubertad temprana
+img_00735.png,M,156.0,Pubertad temprana
+img_02652.png,F,94.0,Pubertad temprana
+img_00410.png,F,106.0,Pubertad temprana
+img_02845.png,F,60.0,Prepubertad
+img_00559.png,M,192.0,Pubertad tardia
+img_03449.png,M,42.0,Prepubertad
+img_03911.png,F,72.0,Prepubertad
+img_04204.png,F,132.0,Pubertad temprana
+img_01640.png,M,96.0,Prepubertad
+img_05032.png,M,162.0,Pubertad temprana
+img_01041.png,M,150.0,Pubertad temprana
+img_01929.png,M,162.0,Pubertad temprana
+img_06193.png,F,94.0,Pubertad temprana
+img_02900.png,M,84.0,Prepubertad
+img_03190.png,F,94.0,Pubertad temprana
+img_01726.png,M,120.0,Pubertad temprana
+img_03039.png,M,192.0,Pubertad tardia
+img_00050.png,M,168.0,Pubertad tardia
+img_04053.png,F,82.0,Prepubertad
+img_01333.png,M,60.0,Prepubertad
+img_03602.png,F,180.0,Pospubertad
+img_02227.png,F,120.0,Pubertad temprana
+img_00523.png,F,72.0,Prepubertad
+img_01852.png,M,162.0,Pubertad temprana
+img_05646.png,F,120.0,Pubertad temprana
+img_02666.png,F,180.0,Pospubertad
+img_00565.png,F,150.0,Pubertad temprana
+img_02889.png,M,132.0,Pubertad temprana
+img_03300.png,F,156.0,Pubertad tardia
+img_04202.png,F,69.0,Prepubertad
+img_04543.png,M,138.0,Pubertad temprana
+img_05889.png,F,156.0,Pubertad tardia
+img_03096.png,F,162.0,Pubertad tardia
+img_04785.png,F,132.0,Pubertad temprana
+img_05195.png,F,132.0,Pubertad temprana
+img_04158.png,M,162.0,Pubertad temprana
+img_00456.png,F,69.0,Prepubertad
+img_00310.png,F,132.0,Pubertad temprana
+img_04617.png,F,82.0,Prepubertad
+img_02622.png,M,150.0,Pubertad temprana
+img_01958.png,M,120.0,Pubertad temprana
+img_05034.png,F,180.0,Pospubertad
+img_03216.png,F,94.0,Pubertad temprana
+img_01327.png,F,132.0,Pubertad temprana
+img_02186.png,F,132.0,Pubertad temprana
+img_05967.png,M,150.0,Pubertad temprana
+img_05900.png,M,192.0,Pubertad tardia
+img_03256.png,F,106.0,Pubertad temprana
+img_04918.png,M,132.0,Pubertad temprana
+img_02365.png,M,162.0,Pubertad temprana
+img_00952.png,F,94.0,Pubertad temprana
+img_06100.png,M,72.0,Prepubertad
+img_02216.png,M,108.0,Pubertad temprana
+img_04189.png,M,48.0,Prepubertad
+img_04430.png,M,168.0,Pubertad tardia
+img_02648.png,F,126.0,Pubertad temprana
+img_01176.png,F,94.0,Pubertad temprana
+img_04018.png,M,186.0,Pubertad tardia
+img_04894.png,M,24.0,Infancia
+img_05241.png,M,84.0,Prepubertad
+img_01359.png,F,82.0,Prepubertad
+img_04377.png,M,54.0,Prepubertad
+img_04770.png,F,108.0,Pubertad temprana
+img_02485.png,M,150.0,Pubertad temprana
+img_06058.png,M,108.0,Pubertad temprana
+img_03571.png,M,96.0,Prepubertad
+img_04544.png,F,144.0,Pubertad temprana
+img_04809.png,F,144.0,Pubertad temprana
+img_02633.png,M,108.0,Pubertad temprana
+img_03017.png,F,132.0,Pubertad temprana
+img_02317.png,F,156.0,Pubertad tardia
+img_04132.png,F,106.0,Pubertad temprana
+img_02125.png,F,106.0,Pubertad temprana
+img_00437.png,M,138.0,Pubertad temprana
+img_00136.png,F,42.0,Prepubertad
+img_03914.png,F,162.0,Pubertad tardia
+img_03869.png,M,84.0,Prepubertad
+img_04124.png,M,132.0,Pubertad temprana
+img_00737.png,F,192.0,Pospubertad
+img_04062.png,F,144.0,Pubertad temprana
+img_03582.png,F,132.0,Pubertad temprana
+img_01524.png,F,180.0,Pospubertad
+img_05532.png,F,82.0,Prepubertad
+img_02384.png,M,150.0,Pubertad temprana
+img_00195.png,M,60.0,Prepubertad
+img_01318.png,F,180.0,Pospubertad
+img_01738.png,M,138.0,Pubertad temprana
+img_05605.png,M,120.0,Pubertad temprana
+img_00026.png,M,162.0,Pubertad temprana
+img_00528.png,F,132.0,Pubertad temprana
+img_00017.png,M,84.0,Prepubertad
+img_05808.png,F,192.0,Pospubertad
+img_00951.png,F,192.0,Pospubertad
+img_04871.png,F,82.0,Prepubertad
+img_02332.png,F,144.0,Pubertad temprana
+img_01478.png,F,126.0,Pubertad temprana
+img_03809.png,F,162.0,Pubertad tardia
+img_00759.png,M,216.0,Pospubertad
+img_03642.png,F,180.0,Pospubertad
+img_00158.png,F,120.0,Pubertad temprana
+img_04232.png,M,108.0,Pubertad temprana
+img_02441.png,M,150.0,Pubertad temprana
+img_01849.png,M,168.0,Pubertad tardia
+img_01079.png,F,132.0,Pubertad temprana
+img_05773.png,M,138.0,Pubertad temprana
+img_02532.png,F,120.0,Pubertad temprana
+img_05608.png,F,94.0,Pubertad temprana
+img_05652.png,M,84.0,Prepubertad
+img_02162.png,M,108.0,Pubertad temprana
+img_03508.png,M,108.0,Pubertad temprana
+img_03939.png,M,96.0,Prepubertad
+img_00550.png,M,144.0,Pubertad temprana
+img_04902.png,M,156.0,Pubertad temprana
+img_01646.png,M,84.0,Prepubertad
+img_02258.png,M,84.0,Prepubertad
+img_03179.png,F,106.0,Pubertad temprana
+img_02993.png,M,204.0,Pospubertad
+img_05651.png,M,168.0,Pubertad tardia
+img_05378.png,M,120.0,Pubertad temprana
+img_00106.png,M,162.0,Pubertad temprana
+img_03862.png,M,96.0,Prepubertad
+img_05502.png,F,126.0,Pubertad temprana
+img_01592.png,M,192.0,Pubertad tardia
+img_00246.png,F,82.0,Prepubertad
+img_02465.png,M,156.0,Pubertad temprana
+img_03757.png,M,108.0,Pubertad temprana
+img_03011.png,M,120.0,Pubertad temprana
+img_05206.png,M,36.0,Prepubertad
+img_05268.png,F,132.0,Pubertad temprana
+img_01216.png,F,132.0,Pubertad temprana
+img_03389.png,M,108.0,Pubertad temprana
+img_03611.png,F,120.0,Pubertad temprana
+img_02460.png,F,144.0,Pubertad temprana
+img_05706.png,M,96.0,Prepubertad
+img_03047.png,M,162.0,Pubertad temprana
+img_02641.png,F,120.0,Pubertad temprana
+img_04941.png,M,150.0,Pubertad temprana
+img_01658.png,F,106.0,Pubertad temprana
+img_01537.png,F,168.0,Pubertad tardia
+img_03516.png,M,108.0,Pubertad temprana
+img_05807.png,F,120.0,Pubertad temprana
+img_04757.png,M,156.0,Pubertad temprana
+img_00647.png,M,48.0,Prepubertad
+img_06188.png,F,106.0,Pubertad temprana
+img_03415.png,F,156.0,Pubertad tardia
+img_00509.png,M,174.0,Pubertad tardia
+img_00398.png,F,168.0,Pubertad tardia
+img_00792.png,M,156.0,Pubertad temprana
+img_05907.png,F,168.0,Pubertad tardia
+img_05240.png,F,156.0,Pubertad tardia
+img_05786.png,F,120.0,Pubertad temprana
+img_03106.png,F,144.0,Pubertad temprana
+img_01093.png,F,72.0,Prepubertad
+img_02723.png,F,120.0,Pubertad temprana
+img_02390.png,F,132.0,Pubertad temprana
+img_05228.png,M,228.0,Pospubertad
+img_05122.png,M,168.0,Pubertad tardia
+img_01983.png,M,96.0,Prepubertad
+img_03386.png,M,138.0,Pubertad temprana
+img_02488.png,F,132.0,Pubertad temprana
+img_02604.png,F,50.0,Prepubertad
+img_01155.png,M,168.0,Pubertad tardia
+img_00729.png,F,42.0,Prepubertad
+img_03686.png,M,108.0,Pubertad temprana
+img_04795.png,F,72.0,Prepubertad
+img_04874.png,F,192.0,Pospubertad
+img_04749.png,M,204.0,Pospubertad
+img_02581.png,M,156.0,Pubertad temprana
+img_02483.png,F,150.0,Pubertad temprana
+img_04271.png,M,150.0,Pubertad temprana
+img_02184.png,M,120.0,Pubertad temprana
+img_01593.png,M,54.0,Prepubertad
+img_03532.png,F,156.0,Pubertad tardia
+img_03288.png,M,48.0,Prepubertad
+img_00939.png,M,150.0,Pubertad temprana
+img_00049.png,F,41.0,Prepubertad
+img_02198.png,F,120.0,Pubertad temprana
+img_06172.png,F,82.0,Prepubertad
+img_03115.png,F,180.0,Pospubertad
+img_02142.png,F,216.0,Pospubertad
+img_00653.png,F,144.0,Pubertad temprana
+img_04451.png,F,96.0,Pubertad temprana
+img_00869.png,F,180.0,Pospubertad
+img_00999.png,F,168.0,Pubertad tardia
+img_05616.png,F,144.0,Pubertad temprana
+img_05247.png,F,132.0,Pubertad temprana
+img_06114.png,F,50.0,Prepubertad
+img_01993.png,F,120.0,Pubertad temprana
+img_01147.png,F,156.0,Pubertad tardia
+img_05994.png,F,132.0,Pubertad temprana
+img_02713.png,M,156.0,Pubertad temprana
+img_01390.png,M,60.0,Prepubertad
+img_05804.png,F,94.0,Pubertad temprana
+img_04229.png,M,150.0,Pubertad temprana
+img_02589.png,F,36.0,Prepubertad
+img_02919.png,F,132.0,Pubertad temprana
+img_05497.png,F,162.0,Pubertad tardia
+img_06085.png,F,162.0,Pubertad tardia
+img_00822.png,F,120.0,Pubertad temprana
+img_03480.png,F,144.0,Pubertad temprana
+img_05484.png,F,144.0,Pubertad temprana
+img_05534.png,M,120.0,Pubertad temprana
+img_02490.png,M,216.0,Pospubertad
+img_02588.png,F,120.0,Pubertad temprana
+img_00422.png,M,120.0,Pubertad temprana
+img_04720.png,F,108.0,Pubertad temprana
+img_00113.png,M,180.0,Pubertad tardia
+img_04744.png,M,168.0,Pubertad tardia
+img_00008.png,F,192.0,Pospubertad
+img_05970.png,F,132.0,Pubertad temprana
+img_04185.png,F,132.0,Pubertad temprana
+img_01169.png,M,84.0,Prepubertad
+img_04343.png,M,96.0,Prepubertad
+img_01311.png,M,204.0,Pospubertad
+img_00794.png,M,144.0,Pubertad temprana
+img_05601.png,M,60.0,Prepubertad
+img_05452.png,M,192.0,Pubertad tardia
+img_00198.png,M,168.0,Pubertad tardia
+img_00308.png,M,156.0,Pubertad temprana
+img_00959.png,M,204.0,Pospubertad
+img_05793.png,F,114.0,Pubertad temprana
+img_05981.png,F,132.0,Pubertad temprana
+img_03653.png,F,94.0,Pubertad temprana
+img_06047.png,F,126.0,Pubertad temprana
+img_01350.png,F,120.0,Pubertad temprana
+img_04116.png,M,168.0,Pubertad tardia
+img_00419.png,M,72.0,Prepubertad
+img_03326.png,F,180.0,Pospubertad
+img_02984.png,M,156.0,Pubertad temprana
+img_04783.png,F,132.0,Pubertad temprana
+img_02435.png,M,54.0,Prepubertad
+img_02603.png,F,120.0,Pubertad temprana
+img_01274.png,M,48.0,Prepubertad
+img_02357.png,F,168.0,Pubertad tardia
+img_02352.png,M,120.0,Pubertad temprana
+img_02784.png,F,94.0,Pubertad temprana
+img_05726.png,M,108.0,Pubertad temprana
+img_04683.png,F,120.0,Pubertad temprana
+img_01702.png,M,120.0,Pubertad temprana
+img_05753.png,F,144.0,Pubertad temprana
+img_01366.png,M,108.0,Pubertad temprana
+img_04767.png,F,144.0,Pubertad temprana
+img_02750.png,M,84.0,Prepubertad
+img_02010.png,F,156.0,Pubertad tardia
+img_04111.png,F,144.0,Pubertad temprana
+img_00032.png,M,96.0,Prepubertad
+img_05012.png,F,132.0,Pubertad temprana
+img_06171.png,F,168.0,Pubertad tardia
+img_03001.png,M,192.0,Pubertad tardia
+img_05025.png,M,216.0,Pospubertad
+img_05052.png,M,156.0,Pubertad temprana
+img_06040.png,F,94.0,Pubertad temprana
+img_02670.png,M,192.0,Pubertad tardia
+img_03769.png,F,144.0,Pubertad temprana
+img_02823.png,F,84.0,Pubertad temprana
+img_06125.png,F,162.0,Pubertad tardia
+img_02953.png,F,120.0,Pubertad temprana
+img_01698.png,M,192.0,Pubertad tardia
+img_04489.png,F,144.0,Pubertad temprana
+img_02426.png,F,50.0,Prepubertad
+img_00289.png,F,144.0,Pubertad temprana
+img_02920.png,F,162.0,Pubertad tardia
+img_03479.png,M,168.0,Pubertad tardia
+img_01310.png,F,94.0,Pubertad temprana
+img_00991.png,F,106.0,Pubertad temprana
+img_00174.png,F,132.0,Pubertad temprana
+img_04985.png,M,32.0,Infancia
+img_02928.png,F,156.0,Pubertad tardia
+img_00989.png,M,180.0,Pubertad tardia
+img_06003.png,F,82.0,Prepubertad
+img_03412.png,M,82.0,Prepubertad
+img_05779.png,F,94.0,Pubertad temprana
+img_02587.png,F,132.0,Pubertad temprana
+img_05307.png,M,144.0,Pubertad temprana
+img_00412.png,F,106.0,Pubertad temprana
+img_02220.png,M,156.0,Pubertad temprana
+img_06068.png,F,94.0,Pubertad temprana
+img_00549.png,F,144.0,Pubertad temprana
+img_03735.png,F,132.0,Pubertad temprana
+img_00430.png,F,82.0,Prepubertad
+img_01165.png,M,32.0,Infancia
+img_00169.png,F,144.0,Pubertad temprana
+img_02276.png,F,132.0,Pubertad temprana
+img_05003.png,M,204.0,Pospubertad
+img_02614.png,F,120.0,Pubertad temprana
+img_03893.png,F,94.0,Pubertad temprana
+img_03468.png,F,106.0,Pubertad temprana
+img_00690.png,M,204.0,Pospubertad
+img_00903.png,F,132.0,Pubertad temprana
+img_02878.png,M,168.0,Pubertad tardia
+img_04325.png,F,168.0,Pubertad tardia
+img_05479.png,M,108.0,Pubertad temprana
+img_05259.png,F,132.0,Pubertad temprana
+img_05309.png,F,106.0,Pubertad temprana
+img_00881.png,F,30.0,Prepubertad
+img_01910.png,F,120.0,Pubertad temprana
+img_01429.png,F,120.0,Pubertad temprana
+img_01964.png,F,106.0,Pubertad temprana
+img_02165.png,F,82.0,Prepubertad
+img_04773.png,M,162.0,Pubertad temprana
+img_05633.png,M,132.0,Pubertad temprana
+img_00056.png,M,150.0,Pubertad temprana
+img_01266.png,F,144.0,Pubertad temprana
+img_05686.png,F,94.0,Pubertad temprana
+img_05771.png,F,106.0,Pubertad temprana
+img_03452.png,M,120.0,Pubertad temprana
+img_04501.png,F,72.0,Prepubertad
+img_00632.png,M,72.0,Prepubertad
+img_05902.png,F,156.0,Pubertad tardia
+img_01501.png,M,168.0,Pubertad tardia
+img_00144.png,F,34.0,Prepubertad
+img_03373.png,F,42.0,Prepubertad
+img_04441.png,M,156.0,Pubertad temprana
+img_00921.png,F,144.0,Pubertad temprana
+img_05334.png,F,162.0,Pubertad tardia
+img_04213.png,F,156.0,Pubertad tardia
+img_04657.png,M,84.0,Prepubertad
+img_05852.png,F,106.0,Pubertad temprana
+img_02493.png,M,108.0,Pubertad temprana
+img_05408.png,M,228.0,Pospubertad
+img_00415.png,F,132.0,Pubertad temprana
+img_01605.png,F,120.0,Pubertad temprana
+img_06086.png,F,162.0,Pubertad tardia
+img_05731.png,M,156.0,Pubertad temprana
+img_04190.png,M,96.0,Prepubertad
+img_04021.png,F,96.0,Pubertad temprana
+img_03814.png,M,108.0,Pubertad temprana
+img_02958.png,F,168.0,Pubertad tardia
+img_02538.png,F,144.0,Pubertad temprana
+img_02367.png,M,204.0,Pospubertad
+img_04273.png,F,144.0,Pubertad temprana
+img_03020.png,F,94.0,Pubertad temprana
+img_03541.png,M,132.0,Pubertad temprana
+img_02222.png,M,42.0,Prepubertad
+img_01298.png,F,120.0,Pubertad temprana
+img_05529.png,F,168.0,Pubertad tardia
+img_04218.png,F,156.0,Pubertad tardia
+img_01172.png,F,106.0,Pubertad temprana
+img_06197.png,F,162.0,Pubertad tardia
+img_04527.png,F,144.0,Pubertad temprana
+img_02428.png,F,120.0,Pubertad temprana
+img_03650.png,M,132.0,Pubertad temprana
+img_01110.png,M,48.0,Prepubertad
+img_05184.png,F,30.0,Prepubertad
+img_05956.png,F,82.0,Prepubertad
+img_03231.png,M,60.0,Prepubertad
+img_05035.png,F,132.0,Pubertad temprana
+img_04927.png,F,82.0,Prepubertad
+img_03994.png,M,120.0,Pubertad temprana
+img_00288.png,M,108.0,Pubertad temprana
+img_03542.png,M,156.0,Pubertad temprana
+img_03035.png,F,60.0,Prepubertad
+img_00665.png,F,162.0,Pubertad tardia
+img_05640.png,F,120.0,Pubertad temprana
+img_04346.png,F,120.0,Pubertad temprana
+img_01197.png,F,120.0,Pubertad temprana
+img_01840.png,M,120.0,Pubertad temprana
+img_04615.png,F,50.0,Prepubertad
+img_05677.png,F,144.0,Pubertad temprana
+img_01158.png,F,108.0,Pubertad temprana
+img_04921.png,F,82.0,Prepubertad
+img_02512.png,F,144.0,Pubertad temprana
+img_00754.png,M,168.0,Pubertad tardia
+img_00956.png,F,94.0,Pubertad temprana
+img_01746.png,M,42.0,Prepubertad
+img_04811.png,F,42.0,Prepubertad
+img_02031.png,M,138.0,Pubertad temprana
+img_01357.png,F,30.0,Prepubertad
+img_03963.png,F,132.0,Pubertad temprana
+img_03403.png,M,204.0,Pospubertad
+img_05842.png,M,78.0,Prepubertad
+img_02496.png,M,162.0,Pubertad temprana
+img_03654.png,F,132.0,Pubertad temprana
+img_02955.png,F,132.0,Pubertad temprana
+img_03209.png,F,82.0,Prepubertad
+img_03049.png,F,94.0,Pubertad temprana
+img_02153.png,F,162.0,Pubertad tardia
+img_04083.png,F,120.0,Pubertad temprana
+img_04041.png,F,132.0,Pubertad temprana
+img_03713.png,F,60.0,Prepubertad
+img_00908.png,F,105.0,Pubertad temprana
+img_05049.png,F,132.0,Pubertad temprana
+img_00649.png,F,168.0,Pubertad tardia
+img_05375.png,F,132.0,Pubertad temprana
+img_04817.png,F,106.0,Pubertad temprana
+img_05927.png,M,150.0,Pubertad temprana
+img_05214.png,F,94.0,Pubertad temprana
+img_02537.png,M,156.0,Pubertad temprana
+img_02437.png,M,150.0,Pubertad temprana
+img_01676.png,F,120.0,Pubertad temprana
+img_04187.png,F,106.0,Pubertad temprana
+img_02625.png,M,96.0,Prepubertad
+img_01935.png,F,69.0,Prepubertad
+img_02740.png,F,156.0,Pubertad tardia
+img_02138.png,M,84.0,Prepubertad
+img_05105.png,M,84.0,Prepubertad
+img_05404.png,F,132.0,Pubertad temprana
+img_03027.png,M,32.0,Infancia
+img_04682.png,F,132.0,Pubertad temprana
+img_03988.png,M,162.0,Pubertad temprana
+img_03958.png,F,144.0,Pubertad temprana
+img_02521.png,F,156.0,Pubertad tardia
+img_05223.png,M,72.0,Prepubertad
+img_02354.png,F,106.0,Pubertad temprana
+img_02932.png,M,96.0,Prepubertad
+img_02694.png,F,106.0,Pubertad temprana
+img_04695.png,M,150.0,Pubertad temprana
+img_01248.png,F,132.0,Pubertad temprana
+img_05065.png,M,72.0,Prepubertad
+img_00070.png,F,132.0,Pubertad temprana
+img_03889.png,F,82.0,Prepubertad
+img_05482.png,M,156.0,Pubertad temprana
+img_03716.png,F,120.0,Pubertad temprana
+img_02817.png,F,132.0,Pubertad temprana
+img_04182.png,M,180.0,Pubertad tardia
+img_03102.png,F,180.0,Pospubertad
+img_06153.png,F,106.0,Pubertad temprana
+img_02084.png,F,72.0,Prepubertad
+img_00354.png,M,96.0,Prepubertad
+img_05714.png,F,120.0,Pubertad temprana
+img_00395.png,F,162.0,Pubertad tardia
+img_04523.png,F,156.0,Pubertad tardia
+img_05717.png,M,60.0,Prepubertad
+img_01116.png,F,162.0,Pubertad tardia
+img_04188.png,M,168.0,Pubertad tardia
+img_00029.png,F,132.0,Pubertad temprana
+img_03503.png,F,132.0,Pubertad temprana
+img_05549.png,M,180.0,Pubertad tardia
+img_00585.png,M,96.0,Prepubertad
+img_04887.png,M,120.0,Pubertad temprana
+img_04948.png,M,162.0,Pubertad temprana
+img_01777.png,F,144.0,Pubertad temprana
+img_05785.png,M,24.0,Infancia
+img_03772.png,F,144.0,Pubertad temprana
+img_05388.png,F,132.0,Pubertad temprana
+img_04574.png,M,84.0,Prepubertad
+img_01650.png,M,144.0,Pubertad temprana
+img_02692.png,F,42.0,Prepubertad
+img_01784.png,F,94.0,Pubertad temprana
+img_04438.png,F,216.0,Pospubertad
+img_03052.png,F,106.0,Pubertad temprana
+img_03905.png,F,106.0,Pubertad temprana
+img_00775.png,F,106.0,Pubertad temprana
+img_03071.png,M,168.0,Pubertad tardia
+img_01934.png,M,156.0,Pubertad temprana
+img_03445.png,F,69.0,Prepubertad
+img_02609.png,F,60.0,Prepubertad
+img_02998.png,M,108.0,Pubertad temprana
+img_02310.png,F,106.0,Pubertad temprana
+img_04049.png,M,84.0,Prepubertad
+img_02814.png,M,132.0,Pubertad temprana
+img_02284.png,F,120.0,Pubertad temprana
+img_00917.png,F,156.0,Pubertad tardia
+img_03907.png,M,54.0,Prepubertad
+img_00019.png,F,132.0,Pubertad temprana
+img_00861.png,M,72.0,Prepubertad
+img_01053.png,F,120.0,Pubertad temprana
+img_02729.png,F,132.0,Pubertad temprana
+img_03482.png,F,106.0,Pubertad temprana
+img_06179.png,F,192.0,Pospubertad
+img_05516.png,F,106.0,Pubertad temprana
+img_01576.png,F,132.0,Pubertad temprana
+img_00693.png,F,132.0,Pubertad temprana
+img_05643.png,F,132.0,Pubertad temprana
+img_04104.png,M,168.0,Pubertad tardia
+img_02965.png,M,60.0,Prepubertad
+img_02318.png,M,138.0,Pubertad temprana
+img_04939.png,M,162.0,Pubertad temprana
+img_04358.png,F,120.0,Pubertad temprana
+img_01729.png,M,96.0,Prepubertad
+img_05989.png,M,96.0,Prepubertad
+img_01843.png,F,144.0,Pubertad temprana
+img_03962.png,F,94.0,Pubertad temprana
+img_03648.png,M,96.0,Prepubertad
+img_01959.png,M,60.0,Prepubertad
+img_01106.png,M,108.0,Pubertad temprana
+img_04971.png,F,132.0,Pubertad temprana
+img_00321.png,M,132.0,Pubertad temprana
+img_05202.png,M,120.0,Pubertad temprana
+img_02818.png,F,144.0,Pubertad temprana
+img_01226.png,M,72.0,Prepubertad
+img_00294.png,F,60.0,Prepubertad
+img_05269.png,M,168.0,Pubertad tardia
+img_00214.png,F,144.0,Pubertad temprana
+img_05326.png,F,156.0,Pubertad tardia
+img_05224.png,F,132.0,Pubertad temprana
+img_04905.png,M,150.0,Pubertad temprana
+img_03036.png,F,120.0,Pubertad temprana
+img_04227.png,F,132.0,Pubertad temprana
+img_01067.png,F,144.0,Pubertad temprana
+img_05943.png,F,156.0,Pubertad tardia
+img_01577.png,F,94.0,Pubertad temprana
+img_03317.png,F,144.0,Pubertad temprana
+img_02913.png,F,162.0,Pubertad tardia
+img_00496.png,M,120.0,Pubertad temprana
+img_03945.png,F,69.0,Prepubertad
+img_01523.png,F,192.0,Pospubertad
+img_02048.png,F,96.0,Pubertad temprana
+img_06175.png,F,50.0,Prepubertad
+img_05836.png,F,168.0,Pubertad tardia
+img_00803.png,M,60.0,Prepubertad
+img_05952.png,F,120.0,Pubertad temprana
+img_05949.png,M,108.0,Pubertad temprana
+img_05372.png,F,168.0,Pubertad tardia
+img_00955.png,M,96.0,Prepubertad
+img_06170.png,F,132.0,Pubertad temprana
+img_00355.png,F,106.0,Pubertad temprana
+img_03707.png,F,69.0,Prepubertad
+img_04442.png,M,96.0,Prepubertad
+img_01748.png,F,94.0,Pubertad temprana
+img_02914.png,M,186.0,Pubertad tardia
+img_01070.png,F,132.0,Pubertad temprana
+img_00481.png,F,126.0,Pubertad temprana
+img_04412.png,M,156.0,Pubertad temprana
+img_03849.png,F,120.0,Pubertad temprana
+img_03263.png,M,132.0,Pubertad temprana
+img_02481.png,F,120.0,Pubertad temprana
+img_05199.png,F,106.0,Pubertad temprana
+img_03199.png,F,168.0,Pubertad tardia
+img_01532.png,F,106.0,Pubertad temprana
+img_01107.png,F,132.0,Pubertad temprana
+img_05748.png,M,138.0,Pubertad temprana
+img_02747.png,F,82.0,Prepubertad
+img_01432.png,F,120.0,Pubertad temprana
+img_03338.png,F,144.0,Pubertad temprana
+img_05535.png,M,108.0,Pubertad temprana
+img_04233.png,F,106.0,Pubertad temprana
+img_03868.png,M,60.0,Prepubertad
+img_02287.png,F,108.0,Pubertad temprana
+img_04590.png,M,32.0,Infancia
+img_02848.png,F,144.0,Pubertad temprana
+img_00830.png,M,120.0,Pubertad temprana
+img_03167.png,M,156.0,Pubertad temprana
+img_01481.png,M,156.0,Pubertad temprana
+img_00834.png,F,162.0,Pubertad tardia
+img_00666.png,F,94.0,Pubertad temprana
+img_00847.png,F,94.0,Pubertad temprana
+img_05368.png,M,162.0,Pubertad temprana
+img_00938.png,F,120.0,Pubertad temprana
+img_03978.png,M,180.0,Pubertad tardia
+img_02765.png,M,60.0,Prepubertad
+img_03864.png,M,168.0,Pubertad tardia
+img_05498.png,F,144.0,Pubertad temprana
+img_05968.png,M,60.0,Prepubertad
+img_00661.png,F,36.0,Prepubertad
+img_05171.png,M,96.0,Prepubertad
+img_00799.png,M,150.0,Pubertad temprana
+img_02364.png,M,96.0,Prepubertad
+img_04982.png,M,150.0,Pubertad temprana
+img_06012.png,F,36.0,Prepubertad
+img_04536.png,M,228.0,Pospubertad
+img_04336.png,M,162.0,Pubertad temprana
+img_00200.png,F,144.0,Pubertad temprana
+img_05966.png,F,42.0,Prepubertad
+img_03160.png,F,192.0,Pospubertad
+img_00252.png,F,132.0,Pubertad temprana
+img_05851.png,M,120.0,Pubertad temprana
+img_00259.png,M,156.0,Pubertad temprana
+img_01791.png,F,156.0,Pubertad tardia
+img_05922.png,M,42.0,Prepubertad
+img_05143.png,F,48.0,Prepubertad
+img_00045.png,F,162.0,Pubertad tardia
+img_02356.png,F,144.0,Pubertad temprana
+img_01753.png,F,156.0,Pubertad tardia
+img_04479.png,F,106.0,Pubertad temprana
+img_01663.png,F,106.0,Pubertad temprana
+img_05884.png,F,18.0,Infancia
+img_03509.png,F,144.0,Pubertad temprana
+img_02135.png,M,48.0,Prepubertad
+img_04630.png,F,162.0,Pubertad tardia
+img_04925.png,M,186.0,Pubertad tardia
+img_03113.png,F,72.0,Prepubertad
+img_00583.png,M,48.0,Prepubertad
+img_02628.png,F,120.0,Pubertad temprana
+img_05853.png,M,120.0,Pubertad temprana
+img_04397.png,F,106.0,Pubertad temprana
+img_04257.png,F,36.0,Prepubertad
+img_06021.png,M,24.0,Infancia
+img_05531.png,M,84.0,Prepubertad
+img_05953.png,M,204.0,Pospubertad
+img_04458.png,M,54.0,Prepubertad
+img_03353.png,M,108.0,Pubertad temprana
+img_00839.png,F,144.0,Pubertad temprana
+img_03558.png,M,138.0,Pubertad temprana
+img_03703.png,F,69.0,Prepubertad
+img_03009.png,M,108.0,Pubertad temprana
+img_00755.png,M,156.0,Pubertad temprana
+img_04799.png,F,156.0,Pubertad tardia
+img_00825.png,F,168.0,Pubertad tardia
+img_02351.png,F,106.0,Pubertad temprana
+img_05552.png,F,132.0,Pubertad temprana
+img_03601.png,M,168.0,Pubertad tardia
+img_05399.png,F,32.0,Prepubertad
+img_05311.png,F,120.0,Pubertad temprana
+img_01168.png,M,138.0,Pubertad temprana
+img_01134.png,F,156.0,Pubertad tardia
+img_03935.png,M,108.0,Pubertad temprana
+img_05087.png,F,94.0,Pubertad temprana
+img_03227.png,M,204.0,Pospubertad
+img_02344.png,M,156.0,Pubertad temprana
+img_05487.png,F,60.0,Prepubertad
+img_04246.png,F,132.0,Pubertad temprana
+img_00657.png,M,84.0,Prepubertad
+img_00024.png,M,168.0,Pubertad tardia
+img_04989.png,F,144.0,Pubertad temprana
+img_04470.png,F,216.0,Pospubertad
+img_05864.png,M,162.0,Pubertad temprana
+img_02414.png,F,120.0,Pubertad temprana
+img_02535.png,F,82.0,Prepubertad
+img_04815.png,F,132.0,Pubertad temprana
+img_03786.png,F,120.0,Pubertad temprana
+img_05086.png,M,168.0,Pubertad tardia
+img_00190.png,M,162.0,Pubertad temprana
+img_01870.png,F,132.0,Pubertad temprana
+img_00925.png,F,180.0,Pospubertad
+img_00587.png,M,138.0,Pubertad temprana
+img_00268.png,M,120.0,Pubertad temprana
+img_05416.png,F,162.0,Pubertad tardia
+img_00778.png,M,78.0,Prepubertad
+img_03597.png,M,54.0,Prepubertad
+img_02951.png,M,138.0,Pubertad temprana
+img_00071.png,M,108.0,Pubertad temprana
+img_05354.png,F,168.0,Pubertad tardia
+img_01503.png,M,156.0,Pubertad temprana
+img_01906.png,F,132.0,Pubertad temprana
+img_05366.png,F,162.0,Pubertad tardia
+img_01260.png,M,120.0,Pubertad temprana
+img_02737.png,F,106.0,Pubertad temprana
+img_01728.png,F,106.0,Pubertad temprana
+img_04165.png,M,60.0,Prepubertad
+img_05590.png,F,156.0,Pubertad tardia
+img_04931.png,M,84.0,Prepubertad
+img_00449.png,M,150.0,Pubertad temprana
+img_04839.png,M,150.0,Pubertad temprana
+img_01154.png,M,168.0,Pubertad tardia
+img_00311.png,M,120.0,Pubertad temprana
+img_05847.png,M,138.0,Pubertad temprana
+img_02647.png,M,156.0,Pubertad temprana
+img_04837.png,M,204.0,Pospubertad
+img_05138.png,M,132.0,Pubertad temprana
+img_00804.png,F,144.0,Pubertad temprana
+img_01485.png,M,48.0,Prepubertad
+img_01094.png,F,106.0,Pubertad temprana
+img_05611.png,M,60.0,Prepubertad
+img_06056.png,F,94.0,Pubertad temprana
+img_01414.png,M,54.0,Prepubertad
+img_02995.png,M,168.0,Pubertad tardia
+img_03821.png,M,132.0,Pubertad temprana
+img_05928.png,F,82.0,Prepubertad
+img_04082.png,F,156.0,Pubertad tardia
+img_00205.png,M,48.0,Prepubertad
+img_03348.png,F,156.0,Pubertad tardia
+img_02371.png,M,96.0,Prepubertad
+img_05890.png,F,120.0,Pubertad temprana
+img_01736.png,M,168.0,Pubertad tardia
+img_02626.png,F,132.0,Pubertad temprana
+img_01516.png,F,106.0,Pubertad temprana
+img_02281.png,M,138.0,Pubertad temprana
+img_04888.png,M,72.0,Prepubertad
+img_04621.png,F,156.0,Pubertad tardia
+img_00648.png,F,180.0,Pospubertad
+img_00178.png,F,120.0,Pubertad temprana
+img_04262.png,M,132.0,Pubertad temprana
+img_01369.png,F,168.0,Pubertad tardia
+img_02776.png,F,144.0,Pubertad temprana
+img_05319.png,F,120.0,Pubertad temprana
+img_01104.png,F,82.0,Prepubertad
+img_05766.png,F,162.0,Pubertad tardia
+img_04917.png,M,156.0,Pubertad temprana
+img_00216.png,F,132.0,Pubertad temprana
+img_06034.png,M,60.0,Prepubertad
+img_03674.png,M,60.0,Prepubertad
+img_02416.png,M,96.0,Prepubertad
+img_03665.png,M,60.0,Prepubertad
+img_01631.png,M,153.0,Pubertad temprana
+img_03372.png,F,132.0,Pubertad temprana
+img_04592.png,M,54.0,Prepubertad
+img_00618.png,F,94.0,Pubertad temprana
+img_04091.png,F,180.0,Pospubertad
+img_03229.png,M,168.0,Pubertad tardia
+img_04806.png,F,94.0,Pubertad temprana
+img_02359.png,M,174.0,Pubertad tardia
+img_02449.png,F,106.0,Pubertad temprana
+img_02203.png,F,84.0,Pubertad temprana
+img_04316.png,M,36.0,Prepubertad
+img_00286.png,F,36.0,Prepubertad
+img_02781.png,M,72.0,Prepubertad
+img_03439.png,M,84.0,Prepubertad
+img_00967.png,M,108.0,Pubertad temprana
+img_04352.png,M,60.0,Prepubertad
+img_01109.png,M,168.0,Pubertad tardia
+img_05938.png,M,138.0,Pubertad temprana
+img_00165.png,M,156.0,Pubertad temprana
+img_00788.png,F,120.0,Pubertad temprana
+img_03309.png,M,180.0,Pubertad tardia
+img_02571.png,M,180.0,Pubertad tardia
+img_03006.png,M,108.0,Pubertad temprana
+img_05102.png,F,132.0,Pubertad temprana
+img_02517.png,F,120.0,Pubertad temprana
+img_04692.png,F,120.0,Pubertad temprana
+img_02146.png,F,132.0,Pubertad temprana
+img_02295.png,F,126.0,Pubertad temprana
+img_06192.png,F,120.0,Pubertad temprana
+img_00197.png,F,132.0,Pubertad temprana
+img_04525.png,F,144.0,Pubertad temprana
+img_00608.png,F,132.0,Pubertad temprana
+img_03522.png,F,120.0,Pubertad temprana
+img_04943.png,F,144.0,Pubertad temprana
+img_03900.png,M,108.0,Pubertad temprana
+img_03711.png,F,204.0,Pospubertad
+img_03547.png,M,156.0,Pubertad temprana
+img_03051.png,F,120.0,Pubertad temprana
+img_05104.png,F,162.0,Pubertad tardia
+img_05161.png,M,72.0,Prepubertad
+img_04160.png,M,168.0,Pubertad tardia
+img_03268.png,M,156.0,Pubertad temprana
+img_06162.png,M,138.0,Pubertad temprana
+img_02304.png,M,162.0,Pubertad temprana
+img_05478.png,M,32.0,Infancia
+img_06135.png,F,106.0,Pubertad temprana
+img_02994.png,F,132.0,Pubertad temprana
+img_02282.png,M,168.0,Pubertad tardia
+img_05700.png,F,144.0,Pubertad temprana
+img_04108.png,F,180.0,Pospubertad
+img_02867.png,F,162.0,Pubertad tardia
+img_04638.png,F,132.0,Pubertad temprana
+img_01521.png,M,138.0,Pubertad temprana
+img_01297.png,M,186.0,Pubertad tardia
+img_03776.png,M,96.0,Prepubertad
+img_04714.png,M,108.0,Pubertad temprana
+img_05921.png,M,108.0,Pubertad temprana
+img_03533.png,F,36.0,Prepubertad
+img_05008.png,F,69.0,Prepubertad
+img_01073.png,F,106.0,Pubertad temprana
+img_05371.png,M,120.0,Pubertad temprana
+img_05382.png,F,180.0,Pospubertad
+img_00529.png,F,192.0,Pospubertad
+img_02731.png,F,84.0,Pubertad temprana
+img_01006.png,F,60.0,Prepubertad
+img_02334.png,F,94.0,Pubertad temprana
+img_00688.png,F,120.0,Pubertad temprana
+img_05505.png,M,162.0,Pubertad temprana
+img_03097.png,F,132.0,Pubertad temprana
+img_02894.png,M,132.0,Pubertad temprana
+img_03845.png,M,204.0,Pospubertad
+img_04045.png,M,84.0,Prepubertad
+img_02118.png,F,162.0,Pubertad tardia
+img_01049.png,M,108.0,Pubertad temprana
+img_06174.png,F,162.0,Pubertad tardia
+img_04560.png,M,156.0,Pubertad temprana
+img_03335.png,M,192.0,Pubertad tardia
+img_01960.png,F,156.0,Pubertad tardia
+img_04564.png,F,144.0,Pubertad temprana
+img_01221.png,M,60.0,Prepubertad
+img_04652.png,F,106.0,Pubertad temprana
+img_00163.png,F,50.0,Prepubertad
+img_04181.png,F,120.0,Pubertad temprana
+img_03319.png,M,162.0,Pubertad temprana
+img_00604.png,M,132.0,Pubertad temprana
+img_03075.png,M,180.0,Pubertad tardia
+img_05828.png,F,106.0,Pubertad temprana
+img_03192.png,F,132.0,Pubertad temprana
+img_02487.png,F,132.0,Pubertad temprana
+img_05450.png,M,162.0,Pubertad temprana
+img_00932.png,F,168.0,Pubertad tardia
+img_00236.png,M,156.0,Pubertad temprana
+img_03347.png,F,82.0,Prepubertad
+img_05727.png,F,120.0,Pubertad temprana
+img_02682.png,F,144.0,Pubertad temprana
+img_04359.png,F,106.0,Pubertad temprana
+img_05361.png,M,60.0,Prepubertad
+img_05387.png,M,108.0,Pubertad temprana
+img_01433.png,M,180.0,Pubertad tardia
+img_00014.png,M,108.0,Pubertad temprana
+img_02188.png,M,204.0,Pospubertad
+img_01088.png,F,94.0,Pubertad temprana
+img_00172.png,M,168.0,Pubertad tardia
+img_02860.png,F,50.0,Prepubertad
+img_02832.png,M,48.0,Prepubertad
+img_05841.png,F,156.0,Pubertad tardia
+img_06007.png,F,144.0,Pubertad temprana
+img_01089.png,M,120.0,Pubertad temprana
+img_05252.png,F,132.0,Pubertad temprana
+img_04846.png,F,69.0,Prepubertad
+img_02238.png,M,162.0,Pubertad temprana
+img_00494.png,F,168.0,Pubertad tardia
+img_05225.png,F,120.0,Pubertad temprana
+img_04850.png,M,18.0,Infancia
+img_00274.png,F,120.0,Pubertad temprana
+img_00485.png,M,180.0,Pubertad tardia
+img_00133.png,F,120.0,Pubertad temprana
+img_01717.png,M,108.0,Pubertad temprana
+img_03744.png,M,108.0,Pubertad temprana
+img_01207.png,M,24.0,Infancia
+img_03604.png,M,15.0,Infancia
+img_05623.png,F,180.0,Pospubertad
+img_01625.png,M,60.0,Prepubertad
+img_03015.png,F,156.0,Pubertad tardia
+img_04061.png,M,180.0,Pubertad tardia
+img_03530.png,F,168.0,Pubertad tardia
+img_05002.png,M,132.0,Pubertad temprana
+img_00078.png,F,132.0,Pubertad temprana
+img_01851.png,F,94.0,Pubertad temprana
+img_00206.png,F,106.0,Pubertad temprana
+img_05132.png,M,168.0,Pubertad tardia
+img_00950.png,F,144.0,Pubertad temprana
+img_02561.png,F,36.0,Prepubertad
+img_02986.png,F,30.0,Prepubertad
+img_04469.png,F,90.0,Pubertad temprana
+img_04148.png,F,48.0,Prepubertad
+img_00650.png,F,132.0,Pubertad temprana
+img_02331.png,M,60.0,Prepubertad
+img_02403.png,M,138.0,Pubertad temprana
+img_03069.png,F,72.0,Prepubertad
+img_05875.png,F,132.0,Pubertad temprana
+img_04647.png,F,144.0,Pubertad temprana
+img_04505.png,M,138.0,Pubertad temprana
+img_04000.png,F,82.0,Prepubertad
+img_00829.png,F,69.0,Prepubertad
+img_00802.png,M,84.0,Prepubertad
+img_02718.png,F,94.0,Pubertad temprana
+img_05723.png,M,132.0,Pubertad temprana
+img_05892.png,F,132.0,Pubertad temprana
+img_00698.png,M,108.0,Pubertad temprana
+img_00734.png,F,120.0,Pubertad temprana
+img_04168.png,F,132.0,Pubertad temprana
+img_02020.png,M,50.0,Prepubertad
+img_05441.png,F,82.0,Prepubertad
+img_02066.png,F,106.0,Pubertad temprana
+img_05046.png,F,144.0,Pubertad temprana
+img_05667.png,M,96.0,Prepubertad
+img_03357.png,F,69.0,Prepubertad
+img_02961.png,F,180.0,Pospubertad
+img_00596.png,M,168.0,Pubertad tardia
+img_06168.png,F,94.0,Pubertad temprana
+img_02402.png,M,180.0,Pubertad tardia
+img_03330.png,M,138.0,Pubertad temprana
+img_04425.png,F,162.0,Pubertad tardia
+img_02632.png,F,132.0,Pubertad temprana
+img_01138.png,M,204.0,Pospubertad
+img_00694.png,M,132.0,Pubertad temprana
+img_02128.png,F,144.0,Pubertad temprana
+img_05486.png,F,132.0,Pubertad temprana
+img_04555.png,F,156.0,Pubertad tardia
+img_02267.png,M,24.0,Infancia
+img_03283.png,M,138.0,Pubertad temprana
+img_03985.png,F,168.0,Pubertad tardia
+img_00884.png,F,94.0,Pubertad temprana
+img_00897.png,F,94.0,Pubertad temprana
+img_05145.png,F,120.0,Pubertad temprana
+img_02004.png,F,132.0,Pubertad temprana
+img_00150.png,F,144.0,Pubertad temprana
+img_01977.png,F,144.0,Pubertad temprana
+img_05668.png,F,82.0,Prepubertad
+img_01697.png,F,144.0,Pubertad temprana
+img_00946.png,M,156.0,Pubertad temprana
+img_03996.png,M,84.0,Prepubertad
+img_06002.png,F,106.0,Pubertad temprana
+img_00870.png,M,108.0,Pubertad temprana
+img_02523.png,F,180.0,Pospubertad
+img_04338.png,M,72.0,Prepubertad
+img_04841.png,F,156.0,Pubertad tardia
+img_03451.png,F,50.0,Prepubertad
+img_02113.png,M,72.0,Prepubertad
+img_02733.png,M,60.0,Prepubertad
+img_00232.png,F,132.0,Pubertad temprana
+img_03584.png,M,114.0,Pubertad temprana
+img_01470.png,M,120.0,Pubertad temprana
+img_03368.png,F,69.0,Prepubertad
+img_01803.png,F,114.0,Pubertad temprana
+img_01796.png,M,54.0,Prepubertad
+img_03239.png,M,204.0,Pospubertad
+img_03841.png,F,156.0,Pubertad tardia
+img_05294.png,F,60.0,Prepubertad
+img_01527.png,F,180.0,Pospubertad
+img_05861.png,M,132.0,Pubertad temprana
+img_01841.png,M,96.0,Prepubertad
+img_00266.png,F,94.0,Pubertad temprana
+img_02092.png,M,84.0,Prepubertad
+img_05448.png,M,108.0,Pubertad temprana
+img_01953.png,F,106.0,Pubertad temprana
+img_04149.png,F,126.0,Pubertad temprana
+img_00764.png,M,60.0,Prepubertad
+img_02301.png,M,120.0,Pubertad temprana
+img_01085.png,F,120.0,Pubertad temprana
+img_03194.png,M,108.0,Pubertad temprana
+img_03906.png,F,132.0,Pubertad temprana
+img_04620.png,F,144.0,Pubertad temprana
+img_03398.png,M,162.0,Pubertad temprana
+img_05681.png,F,156.0,Pubertad tardia
+img_02800.png,F,30.0,Prepubertad
+img_04481.png,M,162.0,Pubertad temprana
+img_01428.png,M,96.0,Prepubertad
+img_01624.png,M,168.0,Pubertad tardia
+img_00983.png,F,82.0,Prepubertad
+img_03473.png,F,106.0,Pubertad temprana
+img_03882.png,F,156.0,Pubertad tardia
+img_00982.png,M,156.0,Pubertad temprana
+img_02624.png,F,120.0,Pubertad temprana
+img_01981.png,M,150.0,Pubertad temprana
+img_04417.png,F,126.0,Pubertad temprana
+img_03612.png,M,168.0,Pubertad tardia
+img_02466.png,M,84.0,Prepubertad
+img_03443.png,F,106.0,Pubertad temprana
+img_02870.png,M,168.0,Pubertad tardia
+img_01812.png,M,132.0,Pubertad temprana
+img_00733.png,F,162.0,Pubertad tardia
+img_00738.png,M,132.0,Pubertad temprana
+img_00257.png,F,204.0,Pospubertad
+img_02309.png,F,120.0,Pubertad temprana
+img_00210.png,F,132.0,Pubertad temprana
+img_01080.png,M,180.0,Pubertad tardia
+img_01610.png,F,156.0,Pubertad tardia
+img_04922.png,F,132.0,Pubertad temprana
+img_05480.png,M,150.0,Pubertad temprana
+img_01596.png,F,156.0,Pubertad tardia
+img_03085.png,M,96.0,Prepubertad
+img_01423.png,F,69.0,Prepubertad
+img_02551.png,F,106.0,Pubertad temprana
+img_00260.png,M,168.0,Pubertad tardia
+img_03700.png,M,180.0,Pubertad tardia
+img_05595.png,F,120.0,Pubertad temprana
+img_03534.png,M,192.0,Pubertad tardia
+img_04602.png,M,180.0,Pubertad tardia
+img_03472.png,F,69.0,Prepubertad
+img_03242.png,M,156.0,Pubertad temprana
+img_05344.png,F,120.0,Pubertad temprana
+img_05843.png,M,138.0,Pubertad temprana
+img_02594.png,M,108.0,Pubertad temprana
+img_05702.png,F,94.0,Pubertad temprana
+img_02456.png,F,156.0,Pubertad tardia
+img_01989.png,M,72.0,Prepubertad
+img_06183.png,F,94.0,Pubertad temprana
+img_05740.png,M,108.0,Pubertad temprana
+img_04553.png,F,132.0,Pubertad temprana
+img_00828.png,M,204.0,Pospubertad
+img_02123.png,M,168.0,Pubertad tardia
+img_05050.png,F,94.0,Pubertad temprana
+img_01878.png,F,120.0,Pubertad temprana
+img_02003.png,M,72.0,Prepubertad
+img_05809.png,F,180.0,Pospubertad
+img_00125.png,F,94.0,Pubertad temprana
+img_00010.png,M,108.0,Pubertad temprana
+img_03321.png,F,106.0,Pubertad temprana
+img_02196.png,F,94.0,Pubertad temprana
+img_05939.png,F,132.0,Pubertad temprana
+img_03502.png,M,54.0,Prepubertad
+img_05014.png,F,144.0,Pubertad temprana
+img_02616.png,F,132.0,Pubertad temprana
+img_03762.png,M,204.0,Pospubertad
+img_01637.png,M,72.0,Prepubertad
+img_03370.png,M,150.0,Pubertad temprana
+img_02480.png,M,84.0,Prepubertad
+img_02715.png,M,132.0,Pubertad temprana
+img_00051.png,F,120.0,Pubertad temprana
+img_06136.png,F,120.0,Pubertad temprana
+img_04317.png,M,156.0,Pubertad temprana
+img_04157.png,F,162.0,Pubertad tardia
+img_02526.png,M,186.0,Pubertad tardia
+img_05687.png,F,192.0,Pospubertad
+img_04411.png,M,192.0,Pubertad tardia
+img_01881.png,F,120.0,Pubertad temprana
+img_06159.png,F,162.0,Pubertad tardia
+img_01440.png,M,54.0,Prepubertad
+img_01936.png,F,126.0,Pubertad temprana
+img_03417.png,F,144.0,Pubertad temprana
+img_03211.png,F,144.0,Pubertad temprana
+img_05986.png,F,106.0,Pubertad temprana
+img_00521.png,M,174.0,Pubertad tardia
+img_00015.png,M,168.0,Pubertad tardia
+img_03872.png,F,162.0,Pubertad tardia
+img_03618.png,F,132.0,Pubertad temprana
+img_03897.png,F,94.0,Pubertad temprana
+img_01180.png,F,106.0,Pubertad temprana
+img_00827.png,M,138.0,Pubertad temprana
+img_03382.png,F,132.0,Pubertad temprana
+img_03127.png,M,150.0,Pubertad temprana
+img_03526.png,F,156.0,Pubertad tardia
+img_01755.png,F,168.0,Pubertad tardia
+img_05466.png,M,18.0,Infancia
+img_03807.png,F,94.0,Pubertad temprana
+img_00305.png,F,144.0,Pubertad temprana
+img_05751.png,M,42.0,Prepubertad
+img_05465.png,F,82.0,Prepubertad
+img_05954.png,F,144.0,Pubertad temprana
+img_02935.png,F,132.0,Pubertad temprana
+img_04741.png,F,156.0,Pubertad tardia
+img_00563.png,F,106.0,Pubertad temprana
+img_01195.png,M,162.0,Pubertad temprana
+img_03785.png,F,132.0,Pubertad temprana
+img_03033.png,M,84.0,Prepubertad
+img_01201.png,F,82.0,Prepubertad
+img_04066.png,F,108.0,Pubertad temprana
+img_03538.png,M,120.0,Pubertad temprana
+img_02875.png,F,126.0,Pubertad temprana
+img_04743.png,F,108.0,Pubertad temprana
+img_05245.png,M,156.0,Pubertad temprana
+img_00338.png,M,108.0,Pubertad temprana
+img_05353.png,F,106.0,Pubertad temprana
+img_03855.png,M,120.0,Pubertad temprana
+img_04865.png,F,144.0,Pubertad temprana
+img_00348.png,F,132.0,Pubertad temprana
+img_06030.png,M,156.0,Pubertad temprana
+img_02223.png,M,72.0,Prepubertad
+img_04373.png,M,168.0,Pubertad tardia
+img_01417.png,F,82.0,Prepubertad
+img_00253.png,M,150.0,Pubertad temprana
+img_01772.png,M,138.0,Pubertad temprana
+img_00139.png,F,132.0,Pubertad temprana
+img_01450.png,M,120.0,Pubertad temprana
+img_05187.png,M,72.0,Prepubertad
+img_03765.png,F,132.0,Pubertad temprana
+img_02890.png,F,82.0,Prepubertad
+img_04074.png,F,120.0,Pubertad temprana
+img_02671.png,M,132.0,Pubertad temprana
+img_01680.png,F,132.0,Pubertad temprana
+img_02425.png,M,72.0,Prepubertad
+img_05230.png,F,94.0,Pubertad temprana
+img_01045.png,F,106.0,Pubertad temprana
+img_05391.png,M,168.0,Pubertad tardia
+img_01923.png,M,138.0,Pubertad temprana
+img_02708.png,M,138.0,Pubertad temprana
+img_03156.png,F,60.0,Prepubertad
+img_03986.png,M,138.0,Pubertad temprana
+img_00687.png,M,96.0,Prepubertad
+img_00702.png,F,144.0,Pubertad temprana
+img_02859.png,F,132.0,Pubertad temprana
+img_04698.png,M,138.0,Pubertad temprana
+img_05862.png,F,192.0,Pospubertad
+img_01879.png,F,82.0,Prepubertad
+img_04283.png,F,94.0,Pubertad temprana
+img_01822.png,F,42.0,Prepubertad
+img_04404.png,F,50.0,Prepubertad
+img_03566.png,M,132.0,Pubertad temprana
+img_01092.png,F,168.0,Pubertad tardia
+img_02572.png,F,156.0,Pubertad tardia
+img_00435.png,F,120.0,Pubertad temprana
+img_00548.png,F,156.0,Pubertad tardia
+img_03219.png,M,156.0,Pubertad temprana
+img_02288.png,F,120.0,Pubertad temprana
+img_05336.png,M,150.0,Pubertad temprana
+img_00540.png,F,156.0,Pubertad tardia
+img_00381.png,M,168.0,Pubertad tardia
+img_00085.png,F,42.0,Prepubertad
+img_04212.png,F,156.0,Pubertad tardia
+img_01996.png,M,186.0,Pubertad tardia
+img_03748.png,F,144.0,Pubertad temprana
+img_03243.png,F,94.0,Pubertad temprana
+img_02187.png,M,138.0,Pubertad temprana
+img_03581.png,M,228.0,Pospubertad
+img_05824.png,F,162.0,Pubertad tardia
+img_04932.png,F,132.0,Pubertad temprana
+img_05276.png,F,132.0,Pubertad temprana
+img_03535.png,F,82.0,Prepubertad
+img_03230.png,F,180.0,Pospubertad
+img_02639.png,F,106.0,Pubertad temprana
+img_03957.png,F,72.0,Prepubertad
+img_04987.png,F,82.0,Prepubertad
+img_02243.png,M,132.0,Pubertad temprana
+img_02659.png,F,42.0,Prepubertad
+img_00035.png,F,94.0,Pubertad temprana
+img_05481.png,F,156.0,Pubertad tardia
+img_04014.png,F,69.0,Prepubertad
+img_04446.png,M,168.0,Pubertad tardia
+img_00573.png,F,132.0,Pubertad temprana
+img_01682.png,M,132.0,Pubertad temprana
+img_04387.png,F,180.0,Pospubertad
+img_03607.png,F,204.0,Pospubertad
+img_01010.png,M,72.0,Prepubertad
+img_00349.png,M,108.0,Pubertad temprana
+img_02105.png,M,66.0,Prepubertad
+img_01825.png,F,132.0,Pubertad temprana
+img_01285.png,M,72.0,Prepubertad
+img_02941.png,F,132.0,Pubertad temprana
+img_03278.png,F,156.0,Pubertad tardia
+img_01545.png,F,168.0,Pubertad tardia
+img_01781.png,M,156.0,Pubertad temprana
+img_05538.png,M,204.0,Pospubertad
+img_02100.png,M,162.0,Pubertad temprana
+img_04825.png,F,144.0,Pubertad temprana
+img_05925.png,M,108.0,Pubertad temprana
+img_03926.png,F,96.0,Pubertad temprana
+img_05659.png,F,84.0,Pubertad temprana
+img_05876.png,M,126.0,Pubertad temprana
+img_04633.png,F,120.0,Pubertad temprana
+img_02376.png,M,84.0,Prepubertad
+img_00090.png,F,132.0,Pubertad temprana
+img_02393.png,F,60.0,Prepubertad
+img_05663.png,F,118.0,Pubertad temprana
+img_03383.png,F,106.0,Pubertad temprana
+img_03751.png,F,120.0,Pubertad temprana
+img_02422.png,F,82.0,Prepubertad
+img_02851.png,F,106.0,Pubertad temprana
+img_02132.png,F,144.0,Pubertad temprana
+img_06145.png,F,204.0,Pospubertad
+img_03185.png,F,132.0,Pubertad temprana
+img_00298.png,M,162.0,Pubertad temprana
+img_05070.png,F,60.0,Prepubertad
+img_02099.png,F,84.0,Pubertad temprana
+img_04290.png,M,156.0,Pubertad temprana
+img_03623.png,F,180.0,Pospubertad
+img_05929.png,F,180.0,Pospubertad
+img_04981.png,F,132.0,Pubertad temprana
+img_03457.png,M,156.0,Pubertad temprana
+img_00413.png,M,132.0,Pubertad temprana
+img_00857.png,M,204.0,Pospubertad
+img_02122.png,F,132.0,Pubertad temprana
+img_01905.png,F,132.0,Pubertad temprana
+img_02548.png,M,156.0,Pubertad temprana
+img_01480.png,M,180.0,Pubertad tardia
+img_01114.png,F,120.0,Pubertad temprana
+img_05360.png,M,204.0,Pospubertad
+img_05156.png,M,84.0,Prepubertad
+img_03247.png,F,144.0,Pubertad temprana
+img_01408.png,F,144.0,Pubertad temprana
+img_00279.png,M,84.0,Prepubertad
+img_02947.png,M,150.0,Pubertad temprana
+img_05515.png,F,156.0,Pubertad tardia
+img_04279.png,M,150.0,Pubertad temprana
+img_03032.png,F,144.0,Pubertad temprana
+img_00318.png,F,94.0,Pubertad temprana
+img_03625.png,F,132.0,Pubertad temprana
+img_03062.png,M,32.0,Infancia
+img_00998.png,F,144.0,Pubertad temprana
+img_01727.png,F,132.0,Pubertad temprana
+img_02263.png,F,120.0,Pubertad temprana
+img_04754.png,F,120.0,Pubertad temprana
+img_04634.png,M,96.0,Prepubertad
+img_06103.png,M,150.0,Pubertad temprana
+img_00093.png,F,132.0,Pubertad temprana
+img_03975.png,F,24.0,Prepubertad
+img_02083.png,F,120.0,Pubertad temprana
+img_03941.png,F,42.0,Prepubertad
+img_02533.png,F,126.0,Pubertad temprana
+img_02183.png,F,150.0,Pubertad temprana
+img_02330.png,F,192.0,Pospubertad
+img_02513.png,F,94.0,Pubertad temprana
+img_03698.png,M,60.0,Prepubertad
+img_03301.png,F,82.0,Prepubertad
+img_03456.png,F,132.0,Pubertad temprana
+img_03505.png,M,162.0,Pubertad temprana
+img_02119.png,F,82.0,Prepubertad
+img_01578.png,M,168.0,Pubertad tardia
+img_02097.png,M,120.0,Pubertad temprana
+img_04861.png,F,120.0,Pubertad temprana
+img_00369.png,M,60.0,Prepubertad
+img_01343.png,F,132.0,Pubertad temprana
+img_00025.png,F,106.0,Pubertad temprana
+img_04721.png,F,94.0,Pubertad temprana
+img_00749.png,F,132.0,Pubertad temprana
+img_02042.png,M,72.0,Prepubertad
+img_02727.png,F,120.0,Pubertad temprana
+img_00845.png,F,132.0,Pubertad temprana
+img_00367.png,M,108.0,Pubertad temprana
+img_04220.png,F,132.0,Pubertad temprana
+img_02205.png,F,120.0,Pubertad temprana
+img_02525.png,F,132.0,Pubertad temprana
+img_03575.png,F,216.0,Pospubertad
+img_02771.png,M,48.0,Prepubertad
+img_02915.png,M,132.0,Pubertad temprana
+img_00092.png,F,132.0,Pubertad temprana
+img_04673.png,F,180.0,Pospubertad
+img_01641.png,F,180.0,Pospubertad
+img_04508.png,F,162.0,Pubertad tardia
+img_02597.png,F,144.0,Pubertad temprana
+img_02077.png,F,48.0,Prepubertad
+img_02553.png,M,168.0,Pubertad tardia
+img_05983.png,F,106.0,Pubertad temprana
+img_00099.png,M,82.0,Prepubertad
+img_05148.png,M,132.0,Pubertad temprana
+img_01087.png,F,144.0,Pubertad temprana
+img_03590.png,F,120.0,Pubertad temprana
+img_00660.png,F,156.0,Pubertad tardia
+img_00027.png,F,144.0,Pubertad temprana
+img_00043.png,M,150.0,Pubertad temprana
+img_04800.png,M,168.0,Pubertad tardia
+img_04109.png,F,168.0,Pubertad tardia
+img_01071.png,F,120.0,Pubertad temprana
+img_03059.png,F,106.0,Pubertad temprana
+img_01141.png,F,150.0,Pubertad temprana
+img_02073.png,F,132.0,Pubertad temprana
+img_02706.png,F,94.0,Pubertad temprana
+img_03240.png,F,144.0,Pubertad temprana
+img_00684.png,F,94.0,Pubertad temprana
+img_01061.png,F,132.0,Pubertad temprana
+img_01999.png,M,132.0,Pubertad temprana
+img_04254.png,F,106.0,Pubertad temprana
+img_04284.png,M,72.0,Prepubertad
+img_00208.png,M,102.0,Prepubertad
+img_01713.png,F,120.0,Pubertad temprana
+img_01065.png,F,132.0,Pubertad temprana
+img_00383.png,M,186.0,Pubertad tardia
+img_04938.png,F,94.0,Pubertad temprana
+img_01823.png,F,120.0,Pubertad temprana
+img_01412.png,F,132.0,Pubertad temprana
+img_05496.png,M,138.0,Pubertad temprana
+img_00511.png,F,126.0,Pubertad temprana
+img_01497.png,F,106.0,Pubertad temprana
+img_00739.png,F,94.0,Pubertad temprana
+img_00371.png,M,138.0,Pubertad temprana
+img_02154.png,F,132.0,Pubertad temprana
+img_05226.png,M,144.0,Pubertad temprana
+img_04385.png,M,54.0,Prepubertad
+img_04844.png,M,72.0,Prepubertad
+img_01718.png,M,72.0,Prepubertad
+img_02558.png,F,120.0,Pubertad temprana
+img_04884.png,F,106.0,Pubertad temprana
+img_03253.png,M,96.0,Prepubertad
+img_01324.png,F,120.0,Pubertad temprana
+img_00530.png,F,120.0,Pubertad temprana
+img_01004.png,F,144.0,Pubertad temprana
+img_00314.png,M,132.0,Pubertad temprana
+img_02898.png,F,30.0,Prepubertad
+img_03615.png,F,120.0,Pubertad temprana
+img_03210.png,F,82.0,Prepubertad
+img_03238.png,M,156.0,Pubertad temprana
+img_05951.png,M,168.0,Pubertad tardia
+img_02413.png,F,204.0,Pospubertad
+img_00850.png,F,82.0,Prepubertad
+img_01016.png,F,106.0,Pubertad temprana
+img_03222.png,F,106.0,Pubertad temprana
+img_04260.png,M,60.0,Prepubertad
+img_02389.png,M,42.0,Prepubertad
+img_05565.png,M,168.0,Pubertad tardia
+img_01431.png,F,82.0,Prepubertad
+img_01115.png,M,108.0,Pubertad temprana
+img_02423.png,M,144.0,Pubertad temprana
+img_03161.png,F,144.0,Pubertad temprana
+img_05265.png,M,36.0,Prepubertad
+img_00177.png,M,108.0,Pubertad temprana
+img_05167.png,M,168.0,Pubertad tardia
+img_02256.png,M,150.0,Pubertad temprana
+img_00626.png,F,120.0,Pubertad temprana
+img_05458.png,M,144.0,Pubertad temprana
+img_00469.png,F,204.0,Pospubertad
+img_00987.png,M,72.0,Prepubertad
+img_00544.png,F,144.0,Pubertad temprana
+img_02170.png,M,36.0,Prepubertad
+img_01947.png,M,120.0,Pubertad temprana
+img_02634.png,F,144.0,Pubertad temprana
+img_05837.png,M,108.0,Pubertad temprana
+img_02803.png,M,120.0,Pubertad temprana
+img_00094.png,F,156.0,Pubertad tardia
+img_03099.png,M,156.0,Pubertad temprana
+img_00644.png,M,24.0,Infancia
+img_04700.png,M,150.0,Pubertad temprana
+img_05447.png,F,106.0,Pubertad temprana
+img_01162.png,F,132.0,Pubertad temprana
+img_06094.png,F,132.0,Pubertad temprana
+img_00055.png,F,60.0,Prepubertad
+img_05520.png,M,162.0,Pubertad temprana
+img_01688.png,M,168.0,Pubertad tardia
+img_02368.png,F,144.0,Pubertad temprana
+img_02296.png,F,132.0,Pubertad temprana
+img_01837.png,F,120.0,Pubertad temprana
+img_03965.png,M,120.0,Pubertad temprana
+img_05789.png,M,72.0,Prepubertad
+img_05147.png,M,96.0,Prepubertad
+img_05077.png,M,84.0,Prepubertad
+img_04424.png,F,144.0,Pubertad temprana
+img_05810.png,F,41.0,Prepubertad
+img_01616.png,F,106.0,Pubertad temprana
+img_05924.png,F,132.0,Pubertad temprana
+img_00306.png,F,132.0,Pubertad temprana
+img_01038.png,M,204.0,Pospubertad
+img_01670.png,F,132.0,Pubertad temprana
+img_04946.png,F,144.0,Pubertad temprana
+img_04998.png,M,50.0,Prepubertad
+img_00948.png,M,144.0,Pubertad temprana
+img_01301.png,M,204.0,Pospubertad
+img_02463.png,M,168.0,Pubertad tardia
+img_01928.png,M,48.0,Prepubertad
+img_00668.png,M,108.0,Pubertad temprana
+img_01804.png,F,94.0,Pubertad temprana
+img_04973.png,F,144.0,Pubertad temprana
+img_00489.png,F,94.0,Pubertad temprana
+img_02001.png,F,60.0,Prepubertad
+img_04717.png,F,106.0,Pubertad temprana
+img_03010.png,M,84.0,Prepubertad
+img_02293.png,M,138.0,Pubertad temprana
+img_01231.png,M,84.0,Prepubertad
+img_00337.png,F,96.0,Pubertad temprana
+img_05999.png,M,132.0,Pubertad temprana
+img_04314.png,F,156.0,Pubertad tardia
+img_05873.png,F,156.0,Pubertad tardia
+img_01872.png,M,168.0,Pubertad tardia
+img_05712.png,F,82.0,Prepubertad
+img_03687.png,M,150.0,Pubertad temprana
+img_01853.png,F,120.0,Pubertad temprana
+img_03549.png,F,36.0,Prepubertad
+img_04236.png,M,192.0,Pubertad tardia
+img_02161.png,M,15.0,Infancia
+img_02168.png,F,120.0,Pubertad temprana
+img_05978.png,M,132.0,Pubertad temprana
+img_02040.png,F,94.0,Pubertad temprana
+img_04200.png,F,162.0,Pubertad tardia
+img_01246.png,M,204.0,Pospubertad
+img_02956.png,M,96.0,Prepubertad
+img_03349.png,M,132.0,Pubertad temprana
+img_03981.png,F,36.0,Prepubertad
+img_04784.png,M,204.0,Pospubertad
+img_06129.png,F,106.0,Pubertad temprana
+img_00776.png,F,82.0,Prepubertad
+img_03902.png,F,192.0,Pospubertad
+img_04415.png,F,132.0,Pubertad temprana
+img_04031.png,F,60.0,Prepubertad
+img_05541.png,F,132.0,Pubertad temprana
+img_05963.png,F,94.0,Pubertad temprana
+img_04410.png,F,120.0,Pubertad temprana
+img_03723.png,F,144.0,Pubertad temprana
+img_02450.png,M,204.0,Pospubertad
+img_05992.png,M,108.0,Pubertad temprana
+img_02644.png,F,156.0,Pubertad tardia
+img_05027.png,F,132.0,Pubertad temprana
+img_03392.png,F,132.0,Pubertad temprana
+img_00283.png,F,132.0,Pubertad temprana
+img_02194.png,F,126.0,Pubertad temprana
+img_01402.png,F,94.0,Pubertad temprana
+img_04869.png,M,108.0,Pubertad temprana
+img_00977.png,M,162.0,Pubertad temprana
+img_04133.png,M,108.0,Pubertad temprana
+img_02741.png,M,72.0,Prepubertad
+img_00242.png,F,138.0,Pubertad temprana
+img_03022.png,F,122.0,Pubertad temprana
+img_05756.png,M,108.0,Pubertad temprana
+img_03784.png,F,180.0,Pospubertad
+img_05282.png,M,192.0,Pubertad tardia
+img_06151.png,F,132.0,Pubertad temprana
+img_04219.png,F,132.0,Pubertad temprana
+img_05551.png,M,120.0,Pubertad temprana
+img_03998.png,F,162.0,Pubertad tardia
+img_05281.png,M,192.0,Pubertad tardia
+img_05550.png,M,60.0,Prepubertad
+img_02782.png,M,150.0,Pubertad temprana
+img_05116.png,F,132.0,Pubertad temprana
+img_06000.png,F,192.0,Pospubertad
+img_00248.png,F,132.0,Pubertad temprana
+img_01287.png,M,120.0,Pubertad temprana
+img_00713.png,M,96.0,Prepubertad
+img_02893.png,F,82.0,Prepubertad
+img_03128.png,M,108.0,Pubertad temprana
+img_01156.png,M,108.0,Pubertad temprana
+img_04515.png,F,144.0,Pubertad temprana
+img_03828.png,F,106.0,Pubertad temprana
+img_04716.png,F,144.0,Pubertad temprana
+img_02476.png,F,144.0,Pubertad temprana
+img_02883.png,M,138.0,Pubertad temprana
+img_01776.png,F,132.0,Pubertad temprana
+img_03217.png,M,96.0,Prepubertad
+img_02880.png,F,120.0,Pubertad temprana
+img_01409.png,F,156.0,Pubertad tardia
+img_01705.png,F,120.0,Pubertad temprana
+img_01105.png,F,30.0,Prepubertad
+img_04184.png,F,120.0,Pubertad temprana
+img_03135.png,M,60.0,Prepubertad
+img_05587.png,F,162.0,Pubertad tardia
+img_05698.png,M,156.0,Pubertad temprana
+img_06111.png,F,144.0,Pubertad temprana
+img_06126.png,F,106.0,Pubertad temprana
+img_00724.png,F,132.0,Pubertad temprana
+img_03598.png,F,120.0,Pubertad temprana
+img_03121.png,F,144.0,Pubertad temprana
+img_01330.png,M,36.0,Prepubertad
+img_00324.png,F,156.0,Pubertad tardia
+img_05827.png,M,96.0,Prepubertad
+img_05292.png,M,72.0,Prepubertad
+img_02720.png,F,144.0,Pubertad temprana
+img_02253.png,M,168.0,Pubertad tardia
+img_01504.png,M,108.0,Pubertad temprana
+img_00584.png,M,192.0,Pubertad tardia
+img_00217.png,F,132.0,Pubertad temprana
+img_01968.png,M,132.0,Pubertad temprana
+img_01247.png,M,150.0,Pubertad temprana
+img_02767.png,F,106.0,Pubertad temprana
+img_00075.png,F,42.0,Prepubertad
+img_04699.png,F,144.0,Pubertad temprana
+img_03714.png,F,120.0,Pubertad temprana
+img_05642.png,F,120.0,Pubertad temprana
+img_01600.png,M,36.0,Prepubertad
+img_00054.png,M,138.0,Pubertad temprana
+img_03562.png,M,108.0,Pubertad temprana
+img_00969.png,F,192.0,Pospubertad
+img_05887.png,M,84.0,Prepubertad
+img_03737.png,M,54.0,Prepubertad
+img_01965.png,M,138.0,Pubertad temprana
+img_05818.png,F,144.0,Pubertad temprana
+img_02645.png,M,84.0,Prepubertad
+img_01990.png,M,138.0,Pubertad temprana
+img_01048.png,F,144.0,Pubertad temprana
+img_02232.png,F,132.0,Pubertad temprana
+img_04472.png,F,132.0,Pubertad temprana
+img_02627.png,F,132.0,Pubertad temprana
+img_05868.png,M,96.0,Prepubertad
+img_03773.png,F,108.0,Pubertad temprana
+img_02971.png,F,94.0,Pubertad temprana
+img_03404.png,M,192.0,Pubertad tardia
+img_01117.png,F,69.0,Prepubertad
+img_02543.png,F,106.0,Pubertad temprana
+img_01081.png,M,180.0,Pubertad tardia
+img_02854.png,M,120.0,Pubertad temprana
+img_04252.png,F,84.0,Pubertad temprana
+img_02140.png,F,120.0,Pubertad temprana
+img_01090.png,F,106.0,Pubertad temprana
+img_01361.png,F,168.0,Pubertad tardia
+img_01694.png,F,82.0,Prepubertad
+img_03563.png,F,180.0,Pospubertad
+img_06069.png,M,132.0,Pubertad temprana
+img_03993.png,M,120.0,Pubertad temprana
+img_00519.png,M,42.0,Prepubertad
+img_00401.png,F,69.0,Prepubertad
+img_00443.png,F,162.0,Pubertad tardia
+img_03481.png,M,96.0,Prepubertad
+img_01083.png,M,96.0,Prepubertad
+img_05136.png,F,132.0,Pubertad temprana
+img_06028.png,M,108.0,Pubertad temprana
+img_02068.png,F,132.0,Pubertad temprana
+img_01710.png,M,18.0,Infancia
+img_00475.png,M,180.0,Pubertad tardia
+img_04882.png,F,144.0,Pubertad temprana
+img_00836.png,F,120.0,Pubertad temprana
+img_02171.png,F,144.0,Pubertad temprana
+img_00636.png,F,120.0,Pubertad temprana
+img_05937.png,F,132.0,Pubertad temprana
+img_00228.png,F,132.0,Pubertad temprana
+img_03346.png,F,192.0,Pospubertad
+img_03609.png,F,94.0,Pubertad temprana
+img_06105.png,F,144.0,Pubertad temprana
+img_00292.png,F,132.0,Pubertad temprana
+img_01443.png,M,168.0,Pubertad tardia
+img_05205.png,M,150.0,Pubertad temprana
+img_03236.png,F,132.0,Pubertad temprana
+img_05288.png,M,60.0,Prepubertad
+img_03092.png,F,156.0,Pubertad tardia
+img_04610.png,F,156.0,Pubertad tardia
+img_03944.png,F,42.0,Prepubertad
+img_00682.png,F,108.0,Pubertad temprana
+img_04794.png,M,120.0,Pubertad temprana
+img_00890.png,M,60.0,Prepubertad
+img_04506.png,M,132.0,Pubertad temprana
+img_01786.png,M,120.0,Pubertad temprana
+img_05747.png,F,69.0,Prepubertad
+img_02190.png,M,216.0,Pospubertad
+img_00937.png,F,144.0,Pubertad temprana
+img_00635.png,M,228.0,Pospubertad
+img_00651.png,M,96.0,Prepubertad
+img_02608.png,F,120.0,Pubertad temprana
+img_03148.png,F,144.0,Pubertad temprana
+img_03088.png,M,204.0,Pospubertad
+img_02383.png,F,120.0,Pubertad temprana
+img_05324.png,F,60.0,Prepubertad
+img_00976.png,F,82.0,Prepubertad
+img_02319.png,M,150.0,Pubertad temprana
+img_00774.png,F,120.0,Pubertad temprana
+img_02131.png,F,162.0,Pubertad tardia
+img_01313.png,F,106.0,Pubertad temprana
+img_00271.png,M,36.0,Prepubertad
+img_05575.png,F,144.0,Pubertad temprana
+img_04685.png,M,192.0,Pubertad tardia
+img_03196.png,M,162.0,Pubertad temprana
+img_05897.png,F,69.0,Prepubertad
+img_00408.png,F,156.0,Pubertad tardia
+img_01370.png,M,162.0,Pubertad temprana
+img_04611.png,F,144.0,Pubertad temprana
+img_04509.png,M,120.0,Pubertad temprana
+img_00461.png,M,162.0,Pubertad temprana
+img_02103.png,F,94.0,Pubertad temprana
+img_05017.png,F,144.0,Pubertad temprana
+img_01208.png,M,150.0,Pubertad temprana
+img_02386.png,F,144.0,Pubertad temprana
+img_04947.png,F,106.0,Pubertad temprana
+img_00723.png,M,60.0,Prepubertad
+img_02372.png,F,192.0,Pospubertad
+img_04629.png,M,108.0,Pubertad temprana
+img_02688.png,M,96.0,Prepubertad
+img_02185.png,F,82.0,Prepubertad
+img_05582.png,M,84.0,Prepubertad
+img_00843.png,M,204.0,Pospubertad
+img_03176.png,M,120.0,Pubertad temprana
+img_01787.png,F,132.0,Pubertad temprana
+img_02289.png,M,156.0,Pubertad temprana
+img_01101.png,M,131.0,Pubertad temprana
+img_01294.png,F,132.0,Pubertad temprana
+img_00525.png,M,168.0,Pubertad tardia
+img_03178.png,M,84.0,Prepubertad
+img_01455.png,M,168.0,Pubertad tardia
+img_01573.png,F,132.0,Pubertad temprana
+img_04569.png,F,132.0,Pubertad temprana
+img_02341.png,F,132.0,Pubertad temprana
+img_02055.png,F,144.0,Pubertad temprana
+img_05881.png,F,180.0,Pospubertad
+img_02506.png,M,108.0,Pubertad temprana
+img_04772.png,F,82.0,Prepubertad
+img_01749.png,F,106.0,Pubertad temprana
+img_00039.png,M,96.0,Prepubertad
+img_03342.png,M,48.0,Prepubertad
+img_05023.png,F,132.0,Pubertad temprana
+img_04926.png,F,180.0,Pospubertad
+img_03817.png,F,180.0,Pospubertad
+img_03848.png,M,132.0,Pubertad temprana
+img_03525.png,M,168.0,Pubertad tardia
+img_01054.png,M,120.0,Pubertad temprana
+img_03475.png,M,120.0,Pubertad temprana
+img_03391.png,M,144.0,Pubertad temprana
+img_04512.png,F,114.0,Pubertad temprana
+img_02259.png,M,228.0,Pospubertad
+img_02575.png,F,132.0,Pubertad temprana
+img_03788.png,F,156.0,Pubertad tardia
+img_03296.png,F,106.0,Pubertad temprana
+img_04005.png,F,72.0,Prepubertad
+img_02874.png,F,106.0,Pubertad temprana
+img_00613.png,M,72.0,Prepubertad
+img_04761.png,M,156.0,Pubertad temprana
+img_04420.png,F,120.0,Pubertad temprana
+img_05941.png,M,156.0,Pubertad temprana
+img_00924.png,M,180.0,Pubertad tardia
+img_06025.png,F,120.0,Pubertad temprana
+img_05720.png,F,132.0,Pubertad temprana
+img_03672.png,F,144.0,Pubertad temprana
+img_01192.png,M,24.0,Infancia
+img_04122.png,M,36.0,Prepubertad
+img_05863.png,M,32.0,Infancia
+img_03676.png,M,90.0,Prepubertad
+img_03726.png,F,180.0,Pospubertad
+img_02380.png,M,96.0,Prepubertad
+img_00576.png,F,132.0,Pubertad temprana
+img_04461.png,F,156.0,Pubertad tardia
+img_06110.png,F,120.0,Pubertad temprana
+img_02607.png,M,156.0,Pubertad temprana
+img_00865.png,M,72.0,Prepubertad
+img_01289.png,F,156.0,Pubertad tardia
+img_03736.png,F,168.0,Pubertad tardia
+img_00862.png,M,162.0,Pubertad temprana
+img_06045.png,F,94.0,Pubertad temprana
+img_04286.png,F,60.0,Prepubertad
+img_00129.png,F,180.0,Pospubertad
+img_02231.png,F,156.0,Pubertad tardia
+img_03734.png,M,18.0,Infancia
+img_03818.png,F,106.0,Pubertad temprana
+img_01957.png,M,72.0,Prepubertad
+img_04162.png,M,24.0,Infancia
+img_02829.png,F,120.0,Pubertad temprana
+img_05690.png,M,180.0,Pubertad tardia
+img_02752.png,M,156.0,Pubertad temprana
+img_02134.png,F,69.0,Prepubertad
+img_05469.png,M,150.0,Pubertad temprana
+img_06123.png,F,144.0,Pubertad temprana
+img_02693.png,F,132.0,Pubertad temprana
+img_02121.png,F,60.0,Prepubertad
+img_01241.png,M,150.0,Pubertad temprana
+img_03081.png,F,132.0,Pubertad temprana
+img_04303.png,F,162.0,Pubertad tardia
+img_01649.png,M,42.0,Prepubertad
+img_00655.png,F,108.0,Pubertad temprana
+img_03310.png,M,32.0,Infancia
+img_03579.png,F,132.0,Pubertad temprana
+img_00406.png,M,132.0,Pubertad temprana
+img_00457.png,F,82.0,Prepubertad
+img_02838.png,F,69.0,Prepubertad
+img_01673.png,M,228.0,Pospubertad
+img_01223.png,F,132.0,Pubertad temprana
+img_01774.png,F,132.0,Pubertad temprana
+img_05797.png,F,106.0,Pubertad temprana
+img_03250.png,M,138.0,Pubertad temprana
+img_03552.png,F,192.0,Pospubertad
+img_01560.png,F,132.0,Pubertad temprana
+img_03838.png,F,120.0,Pubertad temprana
+img_02768.png,F,94.0,Pubertad temprana
+img_05899.png,F,180.0,Pospubertad
+img_03839.png,F,144.0,Pubertad temprana
+img_06079.png,F,144.0,Pubertad temprana
+img_06121.png,F,144.0,Pubertad temprana
+img_04396.png,F,120.0,Pubertad temprana
+img_05680.png,F,156.0,Pubertad tardia
+img_02315.png,F,162.0,Pubertad tardia
+img_02254.png,F,82.0,Prepubertad
+img_05942.png,F,144.0,Pubertad temprana
+img_00364.png,M,168.0,Pubertad tardia
+img_01778.png,M,120.0,Pubertad temprana
+img_01011.png,M,60.0,Prepubertad
+img_01349.png,F,132.0,Pubertad temprana
+img_04567.png,M,96.0,Prepubertad
+img_04829.png,F,120.0,Pubertad temprana
+img_00961.png,F,82.0,Prepubertad
+img_05820.png,F,144.0,Pubertad temprana
+img_04562.png,F,132.0,Pubertad temprana
+img_03429.png,M,156.0,Pubertad temprana
+img_05801.png,M,60.0,Prepubertad
+img_00397.png,F,132.0,Pubertad temprana
+img_00812.png,F,168.0,Pubertad tardia
+img_01076.png,F,132.0,Pubertad temprana
+img_03646.png,F,144.0,Pubertad temprana
+img_02816.png,M,150.0,Pubertad temprana
+img_03437.png,F,120.0,Pubertad temprana
+img_00558.png,F,36.0,Prepubertad
+img_03878.png,F,126.0,Pubertad temprana
+img_04295.png,M,120.0,Pubertad temprana
+img_01855.png,F,94.0,Pubertad temprana
+img_00579.png,M,108.0,Pubertad temprana
+img_03297.png,M,84.0,Prepubertad
+img_04807.png,M,72.0,Prepubertad
+img_05471.png,F,120.0,Pubertad temprana
+img_03782.png,M,216.0,Pospubertad
+img_05931.png,M,138.0,Pubertad temprana
+img_01613.png,M,84.0,Prepubertad
+img_00673.png,F,94.0,Pubertad temprana
+img_05318.png,F,84.0,Pubertad temprana
+img_01575.png,M,72.0,Prepubertad
+img_05615.png,M,54.0,Prepubertad
+img_05464.png,M,156.0,Pubertad temprana
+img_02472.png,F,42.0,Prepubertad
+img_05508.png,M,120.0,Pubertad temprana
+img_02690.png,M,162.0,Pubertad temprana
+img_01381.png,M,114.0,Pubertad temprana
+img_01183.png,F,144.0,Pubertad temprana
+img_06011.png,M,162.0,Pubertad temprana
+img_02207.png,F,82.0,Prepubertad
+img_04172.png,M,138.0,Pubertad temprana
+img_00064.png,M,72.0,Prepubertad
+img_01940.png,M,54.0,Prepubertad
+img_05632.png,F,106.0,Pubertad temprana
+img_05888.png,M,216.0,Pospubertad
+img_03041.png,M,144.0,Pubertad temprana
+img_03876.png,F,144.0,Pubertad temprana
+img_01365.png,M,132.0,Pubertad temprana
+img_00842.png,M,138.0,Pubertad temprana
+img_05626.png,M,150.0,Pubertad temprana
+img_00940.png,M,156.0,Pubertad temprana
+img_03805.png,F,106.0,Pubertad temprana
+img_05044.png,F,132.0,Pubertad temprana
+img_01868.png,M,150.0,Pubertad temprana
+img_00796.png,F,69.0,Prepubertad
+img_00554.png,M,156.0,Pubertad temprana
+img_03152.png,M,84.0,Prepubertad
+img_02015.png,F,120.0,Pubertad temprana
+img_04911.png,F,204.0,Pospubertad
+img_05220.png,M,120.0,Pubertad temprana
+img_01801.png,M,180.0,Pubertad tardia
+img_05577.png,F,120.0,Pubertad temprana
+img_00188.png,M,168.0,Pubertad tardia
+img_03046.png,F,144.0,Pubertad temprana
+img_00234.png,F,60.0,Prepubertad
+img_05242.png,F,162.0,Pubertad tardia
+img_03708.png,F,82.0,Prepubertad
+img_03333.png,M,108.0,Pubertad temprana
+img_05791.png,M,108.0,Pubertad temprana
+img_04362.png,F,156.0,Pubertad tardia
+img_03484.png,F,106.0,Pubertad temprana
+img_04322.png,F,180.0,Pospubertad
+img_05029.png,M,42.0,Prepubertad
+img_01739.png,M,132.0,Pubertad temprana
+img_01187.png,F,84.0,Pubertad temprana
+img_03774.png,F,132.0,Pubertad temprana
+img_04096.png,M,84.0,Prepubertad
+img_02063.png,F,162.0,Pubertad tardia
+img_02940.png,M,108.0,Pubertad temprana
+img_06164.png,M,204.0,Pospubertad
+img_06053.png,F,180.0,Pospubertad
+img_04879.png,M,162.0,Pubertad temprana
+img_00623.png,F,106.0,Pubertad temprana
+img_00425.png,F,132.0,Pubertad temprana
+img_01275.png,F,132.0,Pubertad temprana
+img_02424.png,F,120.0,Pubertad temprana
+img_02865.png,F,144.0,Pubertad temprana
+img_05178.png,M,132.0,Pubertad temprana
+img_00030.png,M,132.0,Pubertad temprana
+img_03265.png,M,54.0,Prepubertad
+img_05762.png,F,132.0,Pubertad temprana
+img_04294.png,F,168.0,Pubertad tardia
+img_03518.png,F,144.0,Pubertad temprana
+img_06024.png,M,32.0,Infancia
+img_01716.png,F,42.0,Prepubertad
+img_05411.png,M,60.0,Prepubertad
+img_02812.png,M,138.0,Pubertad temprana
+img_03544.png,M,156.0,Pubertad temprana
+img_06202.png,M,96.0,Prepubertad
+img_00470.png,F,144.0,Pubertad temprana
+img_00464.png,M,120.0,Pubertad temprana
+img_00209.png,F,69.0,Prepubertad
+img_01824.png,M,150.0,Pubertad temprana
+img_00879.png,F,156.0,Pubertad tardia
+img_02155.png,F,144.0,Pubertad temprana
+img_00581.png,F,94.0,Pubertad temprana
+img_03709.png,F,144.0,Pubertad temprana
+img_04460.png,M,42.0,Prepubertad
+img_00790.png,F,144.0,Pubertad temprana
+img_04518.png,F,180.0,Pospubertad
+img_03385.png,F,192.0,Pospubertad
+img_01773.png,M,108.0,Pubertad temprana
+img_00272.png,F,144.0,Pubertad temprana
+img_02545.png,F,120.0,Pubertad temprana
+img_05509.png,F,120.0,Pubertad temprana
+img_00181.png,M,156.0,Pubertad temprana
+img_03725.png,F,132.0,Pubertad temprana
+img_02655.png,M,72.0,Prepubertad
+img_01864.png,M,204.0,Pospubertad
+img_01269.png,F,30.0,Prepubertad
+img_00472.png,M,168.0,Pubertad tardia
+img_01295.png,F,120.0,Pubertad temprana
+img_04194.png,M,132.0,Pubertad temprana
+img_00502.png,F,106.0,Pubertad temprana
+img_03860.png,F,132.0,Pubertad temprana
+img_00400.png,F,96.0,Pubertad temprana
+img_02221.png,M,120.0,Pubertad temprana
+img_05923.png,M,132.0,Pubertad temprana
+img_03916.png,F,108.0,Pubertad temprana
+img_01078.png,M,132.0,Pubertad temprana
+img_04636.png,M,84.0,Prepubertad
+img_00740.png,F,94.0,Pubertad temprana
+img_04769.png,F,120.0,Pubertad temprana
+img_02126.png,F,32.0,Prepubertad
+img_01352.png,M,132.0,Pubertad temprana
+img_02710.png,M,156.0,Pubertad temprana
+img_05339.png,M,168.0,Pubertad tardia
+img_05262.png,F,180.0,Pospubertad
+img_00351.png,M,60.0,Prepubertad
+img_03345.png,F,120.0,Pubertad temprana
+img_00303.png,F,162.0,Pubertad tardia
+img_05384.png,F,144.0,Pubertad temprana
+img_01668.png,M,150.0,Pubertad temprana
+img_02629.png,F,156.0,Pubertad tardia
+img_05648.png,F,60.0,Prepubertad
+img_03973.png,F,120.0,Pubertad temprana
+img_02012.png,M,15.0,Infancia
+img_05589.png,F,132.0,Pubertad temprana
+img_05260.png,M,72.0,Prepubertad
+img_02275.png,F,144.0,Pubertad temprana
+img_02273.png,M,138.0,Pubertad temprana
+img_00854.png,F,120.0,Pubertad temprana
+img_03299.png,M,60.0,Prepubertad
+img_05397.png,M,204.0,Pospubertad
+img_02177.png,F,60.0,Prepubertad
+img_02452.png,M,120.0,Pubertad temprana
+img_03374.png,M,60.0,Prepubertad
+img_02249.png,M,120.0,Pubertad temprana
+img_01751.png,F,144.0,Pubertad temprana
+img_02163.png,M,72.0,Prepubertad
+img_04163.png,F,168.0,Pubertad tardia
+img_05097.png,F,36.0,Prepubertad
+img_03520.png,M,60.0,Prepubertad
+img_02954.png,F,144.0,Pubertad temprana
+img_04969.png,M,138.0,Pubertad temprana
+img_04702.png,M,84.0,Prepubertad
+img_01848.png,F,106.0,Pubertad temprana
+img_04351.png,M,168.0,Pubertad tardia
+img_02610.png,M,120.0,Pubertad temprana
+img_00840.png,F,132.0,Pubertad temprana
+img_00140.png,F,132.0,Pubertad temprana
+img_04791.png,M,150.0,Pubertad temprana
+img_05901.png,M,216.0,Pospubertad
+img_04993.png,M,42.0,Prepubertad
+img_02008.png,M,204.0,Pospubertad
+img_00871.png,M,60.0,Prepubertad
+img_01263.png,F,144.0,Pubertad temprana
+img_05124.png,F,120.0,Pubertad temprana
+img_00082.png,F,156.0,Pubertad tardia
+img_02054.png,F,96.0,Pubertad temprana
+img_05280.png,F,120.0,Pubertad temprana
+img_01259.png,M,204.0,Pospubertad
+img_00852.png,M,156.0,Pubertad temprana
+img_02244.png,M,150.0,Pubertad temprana
+img_02762.png,F,120.0,Pubertad temprana
+img_05303.png,F,162.0,Pubertad tardia
+img_01984.png,F,94.0,Pubertad temprana
+img_02409.png,F,120.0,Pubertad temprana
+img_02863.png,M,132.0,Pubertad temprana
+img_01358.png,F,120.0,Pubertad temprana
+img_04292.png,M,120.0,Pubertad temprana
+img_02864.png,F,82.0,Prepubertad
+img_00798.png,M,72.0,Prepubertad
+img_05765.png,F,106.0,Pubertad temprana
+img_05710.png,F,144.0,Pubertad temprana
+img_05796.png,F,132.0,Pubertad temprana
+img_00717.png,F,168.0,Pubertad tardia
+img_02019.png,M,108.0,Pubertad temprana
+img_01982.png,F,132.0,Pubertad temprana
+img_04043.png,F,132.0,Pubertad temprana
+img_02683.png,F,106.0,Pubertad temprana
+img_01588.png,F,156.0,Pubertad tardia
+img_04347.png,M,108.0,Pubertad temprana
+img_01472.png,F,156.0,Pubertad tardia
+img_04813.png,M,132.0,Pubertad temprana
+img_02363.png,M,108.0,Pubertad temprana
+img_04093.png,F,168.0,Pubertad tardia
+img_05064.png,F,18.0,Infancia
+img_00379.png,M,156.0,Pubertad temprana
+img_03252.png,M,26.0,Infancia
+img_02592.png,M,168.0,Pubertad tardia
+img_00700.png,F,94.0,Pubertad temprana
+img_02115.png,M,120.0,Pubertad temprana
+img_02777.png,F,132.0,Pubertad temprana
+img_02665.png,M,150.0,Pubertad temprana
+img_02881.png,M,84.0,Prepubertad
+img_03603.png,F,132.0,Pubertad temprana
+img_03119.png,F,106.0,Pubertad temprana
+img_02857.png,M,180.0,Pubertad tardia
+img_02711.png,F,94.0,Pubertad temprana
+img_00041.png,F,156.0,Pubertad tardia
+img_00191.png,M,120.0,Pubertad temprana
+img_01696.png,M,48.0,Prepubertad
+img_02322.png,F,106.0,Pubertad temprana
+img_03363.png,M,132.0,Pubertad temprana
+img_01447.png,M,60.0,Prepubertad
+img_00376.png,F,94.0,Pubertad temprana
+img_00499.png,F,120.0,Pubertad temprana
+img_01051.png,F,132.0,Pubertad temprana
+img_00751.png,M,180.0,Pubertad tardia
+img_05984.png,F,30.0,Prepubertad
+img_04929.png,M,96.0,Prepubertad
+img_04215.png,M,96.0,Prepubertad
+img_05409.png,F,106.0,Pubertad temprana
+img_05909.png,F,132.0,Pubertad temprana
+img_04490.png,F,106.0,Pubertad temprana
+img_04054.png,F,192.0,Pospubertad
+img_00689.png,F,180.0,Pospubertad
+img_06196.png,M,120.0,Pubertad temprana
+img_05806.png,F,82.0,Prepubertad
+img_01701.png,M,108.0,Pubertad temprana
+img_01793.png,F,144.0,Pubertad temprana
+img_02992.png,M,204.0,Pospubertad
+img_02104.png,M,180.0,Pubertad tardia
+img_02621.png,F,132.0,Pubertad temprana
+img_03543.png,F,120.0,Pubertad temprana
+img_05975.png,F,106.0,Pubertad temprana
+img_02562.png,F,82.0,Prepubertad
+img_05343.png,M,120.0,Pubertad temprana
+img_06070.png,F,144.0,Pubertad temprana
+img_01581.png,M,42.0,Prepubertad
+img_05321.png,F,82.0,Prepubertad
+img_01963.png,F,72.0,Prepubertad
+img_00156.png,F,132.0,Pubertad temprana
+img_03696.png,M,120.0,Pubertad temprana
+img_03670.png,F,106.0,Pubertad temprana
+img_02926.png,F,132.0,Pubertad temprana
+img_02446.png,F,30.0,Prepubertad
+img_02016.png,F,120.0,Pubertad temprana
+img_05058.png,F,162.0,Pubertad tardia
+img_05543.png,M,216.0,Pospubertad
+img_02226.png,F,168.0,Pubertad tardia
+img_00192.png,F,42.0,Prepubertad
+img_02401.png,F,120.0,Pubertad temprana
+img_01445.png,F,120.0,Pubertad temprana
+img_05256.png,F,69.0,Prepubertad
+img_02431.png,M,204.0,Pospubertad
+img_03901.png,F,132.0,Pubertad temprana
+img_01000.png,F,180.0,Pospubertad
+img_01202.png,M,156.0,Pubertad temprana
+img_00061.png,M,156.0,Pubertad temprana
+img_05113.png,M,78.0,Prepubertad
+img_03494.png,M,138.0,Pubertad temprana
+img_05159.png,M,84.0,Prepubertad
+img_04169.png,M,24.0,Infancia
+img_04110.png,F,144.0,Pubertad temprana
+img_05512.png,F,106.0,Pubertad temprana
+img_04780.png,F,120.0,Pubertad temprana
+img_03766.png,F,144.0,Pubertad temprana
+img_00047.png,M,60.0,Prepubertad
+img_05536.png,F,180.0,Pospubertad
+img_03626.png,M,168.0,Pubertad tardia
+img_01479.png,M,108.0,Pubertad temprana
+img_04671.png,F,168.0,Pubertad tardia
+img_04390.png,F,132.0,Pubertad temprana
+img_01686.png,F,120.0,Pubertad temprana
+img_00089.png,F,106.0,Pubertad temprana
+img_04040.png,M,36.0,Prepubertad
+img_05476.png,M,108.0,Pubertad temprana
+img_01969.png,F,144.0,Pubertad temprana
+img_05472.png,M,72.0,Prepubertad
+img_01539.png,M,36.0,Prepubertad
+img_04736.png,M,108.0,Pubertad temprana
+img_03890.png,F,144.0,Pubertad temprana
+img_01883.png,F,156.0,Pubertad tardia
+img_04440.png,F,94.0,Pubertad temprana
+img_04600.png,M,30.0,Infancia
+img_02175.png,F,156.0,Pubertad tardia
+img_04999.png,F,132.0,Pubertad temprana
+img_05775.png,M,108.0,Pubertad temprana
+img_01914.png,F,132.0,Pubertad temprana
+img_03740.png,M,180.0,Pubertad tardia
+img_03755.png,M,96.0,Prepubertad
+img_04112.png,F,94.0,Pubertad temprana
+img_00823.png,M,228.0,Pospubertad
+img_02098.png,M,54.0,Prepubertad
+img_00841.png,M,156.0,Pubertad temprana
+img_04580.png,M,120.0,Pubertad temprana
+img_02963.png,M,156.0,Pubertad temprana
+img_05602.png,F,156.0,Pubertad tardia
+img_03858.png,M,150.0,Pubertad temprana
+img_05554.png,F,132.0,Pubertad temprana
+img_02412.png,F,106.0,Pubertad temprana
+img_04423.png,F,192.0,Pospubertad
+img_00562.png,M,168.0,Pubertad tardia
+img_03153.png,M,120.0,Pubertad temprana
+img_01709.png,M,138.0,Pubertad temprana
+img_05539.png,M,150.0,Pubertad temprana
+img_04822.png,F,69.0,Prepubertad
+img_04607.png,M,156.0,Pubertad temprana
+img_03098.png,F,132.0,Pubertad temprana
+img_04517.png,F,180.0,Pospubertad
+img_02895.png,F,144.0,Pubertad temprana
+img_03992.png,M,150.0,Pubertad temprana
+img_00258.png,F,120.0,Pubertad temprana
+img_01692.png,F,132.0,Pubertad temprana
+img_00784.png,F,24.0,Prepubertad
+img_03576.png,F,156.0,Pubertad tardia
+img_04022.png,F,94.0,Pubertad temprana
+img_04030.png,M,72.0,Prepubertad
+img_05302.png,F,144.0,Pubertad temprana
+img_05490.png,F,132.0,Pubertad temprana
+img_02504.png,F,156.0,Pubertad tardia
+img_02337.png,M,42.0,Prepubertad
+img_02563.png,M,186.0,Pubertad tardia
+img_05134.png,F,120.0,Pubertad temprana
+img_03434.png,F,69.0,Prepubertad
+img_03570.png,M,84.0,Prepubertad
+img_04726.png,F,106.0,Pubertad temprana
+img_03800.png,F,132.0,Pubertad temprana
+img_02964.png,M,60.0,Prepubertad
+img_02712.png,M,72.0,Prepubertad
+img_01612.png,F,144.0,Pubertad temprana
+img_04478.png,F,60.0,Prepubertad
+img_02056.png,M,168.0,Pubertad tardia
+img_04570.png,M,72.0,Prepubertad
+img_02574.png,F,132.0,Pubertad temprana
+img_03226.png,F,108.0,Pubertad temprana
+img_00063.png,M,174.0,Pubertad tardia
+img_04055.png,F,120.0,Pubertad temprana
+img_01418.png,M,94.0,Prepubertad
+img_02791.png,M,156.0,Pubertad temprana
+img_02850.png,M,132.0,Pubertad temprana
+img_01306.png,F,106.0,Pubertad temprana
+img_01795.png,M,150.0,Pubertad temprana
+img_05614.png,M,108.0,Pubertad temprana
+img_04115.png,M,108.0,Pubertad temprana
+img_00885.png,F,96.0,Pubertad temprana
+img_03608.png,F,42.0,Prepubertad
+img_00520.png,F,82.0,Prepubertad
+img_00970.png,M,96.0,Prepubertad
+img_02300.png,M,150.0,Pubertad temprana
+img_01924.png,M,204.0,Pospubertad
+img_04788.png,M,120.0,Pubertad temprana
+img_01951.png,F,106.0,Pubertad temprana
+img_01098.png,F,36.0,Prepubertad
+img_03753.png,M,30.0,Infancia
+img_04758.png,M,138.0,Pubertad temprana
+img_01391.png,F,132.0,Pubertad temprana
+img_05694.png,F,106.0,Pubertad temprana
+img_01451.png,M,156.0,Pubertad temprana
+img_03007.png,F,180.0,Pospubertad
+img_04353.png,M,72.0,Prepubertad
+img_00391.png,M,150.0,Pubertad temprana
+img_06071.png,M,151.0,Pubertad temprana
+img_02210.png,F,156.0,Pubertad tardia
+img_03813.png,F,132.0,Pubertad temprana
+img_05300.png,M,120.0,Pubertad temprana
+img_04951.png,M,84.0,Prepubertad
+img_00855.png,F,106.0,Pubertad temprana
+img_03823.png,M,42.0,Prepubertad
+img_01232.png,F,120.0,Pubertad temprana
+img_01398.png,M,54.0,Prepubertad
+img_01312.png,M,192.0,Pubertad tardia
+img_04234.png,F,106.0,Pubertad temprana
+img_02069.png,F,72.0,Prepubertad
+img_02751.png,F,94.0,Pubertad temprana
+img_05347.png,F,106.0,Pubertad temprana
+img_02373.png,M,132.0,Pubertad temprana
+img_04964.png,F,106.0,Pubertad temprana
+img_05728.png,F,132.0,Pubertad temprana
+img_01900.png,F,82.0,Prepubertad
+img_02420.png,F,120.0,Pubertad temprana
+img_01695.png,F,120.0,Pubertad temprana
+img_05386.png,M,96.0,Prepubertad
+img_04889.png,M,162.0,Pubertad temprana
+img_04330.png,F,30.0,Prepubertad
+img_01128.png,F,82.0,Prepubertad
+img_01265.png,F,144.0,Pubertad temprana
+img_01494.png,F,50.0,Prepubertad
+img_06087.png,M,108.0,Pubertad temprana
+img_04597.png,F,50.0,Prepubertad
+img_04370.png,F,120.0,Pubertad temprana
+img_04997.png,M,150.0,Pubertad temprana
+img_03644.png,M,72.0,Prepubertad
+img_01130.png,F,104.0,Pubertad temprana
+img_03235.png,F,69.0,Prepubertad
+img_03790.png,M,120.0,Pubertad temprana
+img_02886.png,F,106.0,Pubertad temprana
+img_02660.png,F,132.0,Pubertad temprana
+img_06176.png,F,94.0,Pubertad temprana
+img_05581.png,M,120.0,Pubertad temprana
+img_01517.png,M,162.0,Pubertad temprana
+img_01392.png,M,36.0,Prepubertad
+img_03884.png,F,144.0,Pubertad temprana
+img_00745.png,M,150.0,Pubertad temprana
+img_05995.png,M,132.0,Pubertad temprana
+img_01973.png,F,120.0,Pubertad temprana
+img_04497.png,F,69.0,Prepubertad
+img_02316.png,F,168.0,Pubertad tardia
+img_05019.png,F,180.0,Pospubertad
+img_01994.png,M,132.0,Pubertad temprana
+img_03485.png,F,144.0,Pubertad temprana
+img_00915.png,M,156.0,Pubertad temprana
+img_02968.png,F,69.0,Prepubertad
+img_00805.png,F,120.0,Pubertad temprana
+img_00249.png,M,84.0,Prepubertad
+img_04705.png,F,132.0,Pubertad temprana
+img_04071.png,F,106.0,Pubertad temprana
+img_03833.png,F,144.0,Pubertad temprana
+img_01634.png,F,94.0,Pubertad temprana
+img_01891.png,F,102.0,Pubertad temprana
+img_03808.png,F,132.0,Pubertad temprana
+img_00641.png,F,94.0,Pubertad temprana
+img_01831.png,F,69.0,Prepubertad
+img_03856.png,M,96.0,Prepubertad
+img_04486.png,F,106.0,Pubertad temprana
+img_00127.png,M,120.0,Pubertad temprana
+img_02169.png,M,192.0,Pubertad tardia
+img_04028.png,F,162.0,Pubertad tardia
+img_03909.png,F,180.0,Pospubertad
+img_00971.png,F,192.0,Pospubertad
+img_04578.png,F,82.0,Prepubertad
+img_00873.png,F,144.0,Pubertad temprana
+img_01657.png,M,204.0,Pospubertad
+img_06044.png,M,156.0,Pubertad temprana
+img_02439.png,M,132.0,Pubertad temprana
+img_01534.png,F,132.0,Pubertad temprana
+img_05407.png,M,96.0,Prepubertad
+img_04264.png,F,180.0,Pospubertad
+img_04389.png,M,168.0,Pubertad tardia
+img_00223.png,M,150.0,Pubertad temprana
+img_05279.png,M,120.0,Pubertad temprana
+img_05235.png,M,150.0,Pubertad temprana
+img_05380.png,F,120.0,Pubertad temprana
+img_00809.png,F,180.0,Pospubertad
+img_04075.png,M,174.0,Pubertad tardia
+img_00004.png,F,132.0,Pubertad temprana
+img_00594.png,M,120.0,Pubertad temprana
+img_00907.png,M,78.0,Prepubertad
+img_04712.png,M,84.0,Prepubertad
+img_06061.png,F,132.0,Pubertad temprana
+img_01190.png,M,180.0,Pubertad tardia
+img_00965.png,F,156.0,Pubertad tardia
+img_00752.png,F,106.0,Pubertad temprana
+img_05413.png,F,132.0,Pubertad temprana
+img_01660.png,F,156.0,Pubertad tardia
+img_00598.png,F,94.0,Pubertad temprana
+img_02214.png,F,144.0,Pubertad temprana
+img_04655.png,M,120.0,Pubertad temprana
+img_02656.png,F,84.0,Pubertad temprana
+img_03504.png,M,108.0,Pubertad temprana
+img_00934.png,M,108.0,Pubertad temprana
+img_01882.png,F,120.0,Pubertad temprana
+img_02283.png,F,156.0,Pubertad tardia
+img_00914.png,F,120.0,Pubertad temprana
+img_04375.png,M,168.0,Pubertad tardia
+img_05176.png,F,144.0,Pubertad temprana
+img_05337.png,M,72.0,Prepubertad
+img_04737.png,F,132.0,Pubertad temprana
+img_02148.png,M,147.0,Pubertad temprana
+img_02270.png,F,132.0,Pubertad temprana
+img_04371.png,M,138.0,Pubertad temprana
+img_03292.png,M,120.0,Pubertad temprana
+img_05208.png,F,120.0,Pubertad temprana
+img_04383.png,M,192.0,Pubertad tardia
+img_00149.png,M,150.0,Pubertad temprana
+img_02701.png,F,94.0,Pubertad temprana
+img_03463.png,F,94.0,Pubertad temprana
+img_01585.png,F,82.0,Prepubertad
+img_03513.png,M,78.0,Prepubertad
+img_01583.png,M,60.0,Prepubertad
+img_02599.png,M,168.0,Pubertad tardia
+img_05340.png,F,132.0,Pubertad temprana
+img_02429.png,F,60.0,Prepubertad
+img_00104.png,M,138.0,Pubertad temprana
+img_06139.png,M,168.0,Pubertad tardia
+img_01785.png,F,132.0,Pubertad temprana
+img_03846.png,M,32.0,Infancia
+img_00607.png,F,168.0,Pubertad tardia
+img_01587.png,F,120.0,Pubertad temprana
+img_01126.png,M,180.0,Pubertad tardia
+img_03512.png,M,72.0,Prepubertad
+img_00080.png,M,204.0,Pospubertad
+img_00936.png,F,106.0,Pubertad temprana
+img_04975.png,F,50.0,Prepubertad
+img_04550.png,F,132.0,Pubertad temprana
+img_04309.png,M,120.0,Pubertad temprana
+img_01681.png,M,138.0,Pubertad temprana
+img_00732.png,F,204.0,Pospubertad
+img_01102.png,F,132.0,Pubertad temprana
+img_03780.png,F,96.0,Pubertad temprana
+img_05089.png,M,150.0,Pubertad temprana
+img_05709.png,F,132.0,Pubertad temprana
+img_04713.png,F,106.0,Pubertad temprana
+img_03829.png,F,162.0,Pubertad tardia
+img_05146.png,F,180.0,Pospubertad
+img_05692.png,F,120.0,Pubertad temprana
+img_04012.png,F,96.0,Pubertad temprana
+img_01171.png,M,42.0,Prepubertad
+img_02311.png,F,50.0,Prepubertad
+img_01372.png,F,144.0,Pubertad temprana
+img_04349.png,F,84.0,Pubertad temprana
+img_01782.png,F,106.0,Pubertad temprana
+img_04686.png,F,180.0,Pospubertad
+img_00143.png,F,106.0,Pubertad temprana
+img_00816.png,M,96.0,Prepubertad
+img_05251.png,F,94.0,Pubertad temprana
+img_01058.png,M,138.0,Pubertad temprana
+img_03891.png,F,106.0,Pubertad temprana
+img_03678.png,M,96.0,Prepubertad
+img_00374.png,F,132.0,Pubertad temprana
+img_01205.png,F,94.0,Pubertad temprana
+img_00538.png,M,84.0,Prepubertad
+img_04102.png,F,60.0,Prepubertad
+img_02078.png,F,120.0,Pubertad temprana
+img_05631.png,M,156.0,Pubertad temprana
+img_05838.png,F,132.0,Pubertad temprana
+img_05666.png,M,96.0,Prepubertad
+img_05644.png,F,106.0,Pubertad temprana
+img_01586.png,M,150.0,Pubertad temprana
+img_04966.png,F,144.0,Pubertad temprana
+img_06141.png,F,156.0,Pubertad tardia
+img_04582.png,M,132.0,Pubertad temprana
+img_01458.png,F,60.0,Prepubertad
+img_03322.png,M,150.0,Pubertad temprana
+img_03166.png,F,94.0,Pubertad temprana
+img_01132.png,F,106.0,Pubertad temprana
+img_00420.png,F,69.0,Prepubertad
+img_03260.png,F,94.0,Pubertad temprana
+img_03539.png,F,192.0,Pospubertad
+img_03118.png,F,84.0,Pubertad temprana
+img_03819.png,F,120.0,Pubertad temprana
+img_02406.png,M,156.0,Pubertad temprana
+img_03761.png,M,72.0,Prepubertad
+img_06020.png,F,132.0,Pubertad temprana
+img_00440.png,F,120.0,Pubertad temprana
+img_03174.png,F,120.0,Pubertad temprana
+img_03200.png,F,144.0,Pubertad temprana
+img_03427.png,M,168.0,Pubertad tardia
+img_01502.png,M,168.0,Pubertad tardia
+img_00117.png,F,120.0,Pubertad temprana
+img_01546.png,M,156.0,Pubertad temprana
+img_01203.png,F,192.0,Pospubertad
+img_01522.png,F,192.0,Pospubertad
+img_05544.png,M,42.0,Prepubertad
+img_00477.png,M,72.0,Prepubertad
+img_00377.png,M,150.0,Pubertad temprana
+img_05513.png,F,120.0,Pubertad temprana
+img_04843.png,F,120.0,Pubertad temprana
+img_00899.png,F,82.0,Prepubertad
+img_05585.png,M,156.0,Pubertad temprana
+img_03904.png,M,60.0,Prepubertad
+img_05182.png,M,138.0,Pubertad temprana
+img_02404.png,F,180.0,Pospubertad
+img_03054.png,M,162.0,Pubertad temprana
+img_05504.png,F,132.0,Pubertad temprana
+img_03387.png,F,94.0,Pubertad temprana
+img_03460.png,M,138.0,Pubertad temprana
+img_04113.png,F,84.0,Pubertad temprana
+img_03995.png,F,82.0,Prepubertad
+img_05233.png,M,108.0,Pubertad temprana
+img_04207.png,F,156.0,Pubertad tardia
+img_04589.png,F,106.0,Pubertad temprana
+img_05115.png,M,150.0,Pubertad temprana
+img_00101.png,F,106.0,Pubertad temprana
+img_01473.png,M,138.0,Pubertad temprana
+img_00712.png,F,180.0,Pospubertad
+img_02979.png,M,120.0,Pubertad temprana
+img_00323.png,F,132.0,Pubertad temprana
+img_04579.png,F,94.0,Pubertad temprana
+img_05507.png,M,192.0,Pubertad tardia
+img_04356.png,M,138.0,Pubertad temprana
+img_03853.png,F,82.0,Prepubertad
+img_01035.png,F,106.0,Pubertad temprana
+img_05501.png,F,82.0,Prepubertad
+img_02972.png,M,162.0,Pubertad temprana
+img_00574.png,F,120.0,Pubertad temprana
+img_02114.png,M,72.0,Prepubertad
+img_04661.png,M,156.0,Pubertad temprana
+img_00708.png,F,192.0,Pospubertad
+img_03255.png,M,72.0,Prepubertad
+img_04077.png,F,30.0,Prepubertad
+img_01645.png,F,106.0,Pubertad temprana
+img_00589.png,F,162.0,Pubertad tardia
+img_02650.png,M,186.0,Pubertad tardia
+img_02842.png,F,126.0,Pubertad temprana
+img_05440.png,F,180.0,Pospubertad
+img_00103.png,M,50.0,Prepubertad
+img_01166.png,F,106.0,Pubertad temprana
+img_00488.png,F,144.0,Pubertad temprana
+img_04604.png,F,180.0,Pospubertad
+img_00876.png,M,162.0,Pubertad temprana
+img_01460.png,M,156.0,Pubertad temprana
+img_01340.png,F,144.0,Pubertad temprana
+img_04004.png,M,150.0,Pubertad temprana
+img_05724.png,F,132.0,Pubertad temprana
+img_03865.png,F,156.0,Pubertad tardia
+img_03281.png,F,126.0,Pubertad temprana
+img_00894.png,M,138.0,Pubertad temprana
+img_05540.png,F,156.0,Pubertad tardia
+img_02507.png,M,108.0,Pubertad temprana
+img_02353.png,M,84.0,Prepubertad
+img_03875.png,F,144.0,Pubertad temprana
+img_03191.png,M,96.0,Prepubertad
+img_04797.png,F,120.0,Pubertad temprana
+img_04616.png,F,82.0,Prepubertad
+img_04608.png,F,120.0,Pubertad temprana
+img_04131.png,F,60.0,Prepubertad
+img_06184.png,M,138.0,Pubertad temprana
+img_01230.png,M,216.0,Pospubertad
+img_05882.png,F,69.0,Prepubertad
+img_04293.png,M,24.0,Infancia
+img_01584.png,F,132.0,Pubertad temprana
+img_04751.png,F,106.0,Pubertad temprana
+img_02691.png,F,36.0,Prepubertad
+img_02925.png,F,120.0,Pubertad temprana
+img_04750.png,F,192.0,Pospubertad
+img_00110.png,F,144.0,Pubertad temprana
+img_04142.png,M,108.0,Pubertad temprana
+img_01538.png,F,144.0,Pubertad temprana
+img_05316.png,M,96.0,Prepubertad
+img_03779.png,M,96.0,Prepubertad
+img_01039.png,F,144.0,Pubertad temprana
+img_01708.png,M,108.0,Pubertad temprana
+img_02086.png,F,144.0,Pubertad temprana
+img_00455.png,F,132.0,Pubertad temprana
+img_01249.png,M,132.0,Pubertad temprana
+img_00912.png,F,144.0,Pubertad temprana
+img_03826.png,F,108.0,Pubertad temprana
+img_03630.png,F,132.0,Pubertad temprana
+img_03749.png,F,132.0,Pubertad temprana
+img_04748.png,F,132.0,Pubertad temprana
+img_03540.png,F,82.0,Prepubertad
+img_03610.png,F,180.0,Pospubertad
+img_02038.png,F,156.0,Pubertad tardia
+img_03938.png,F,42.0,Prepubertad
+img_05219.png,F,144.0,Pubertad temprana
+img_05140.png,M,150.0,Pubertad temprana
+img_02120.png,M,168.0,Pubertad tardia
+img_01194.png,M,228.0,Pospubertad
+img_03197.png,F,60.0,Prepubertad
+img_02843.png,M,108.0,Pubertad temprana
+img_03021.png,M,156.0,Pubertad temprana
+img_02839.png,M,132.0,Pubertad temprana
+img_05684.png,F,132.0,Pubertad temprana
+img_04088.png,M,90.0,Prepubertad
+img_01270.png,M,24.0,Infancia
+img_01029.png,M,156.0,Pubertad temprana
+img_00159.png,F,94.0,Pubertad temprana
+img_03164.png,F,144.0,Pubertad temprana
+img_02833.png,M,168.0,Pubertad tardia
+img_06088.png,M,54.0,Prepubertad
+img_01506.png,M,156.0,Pubertad temprana
+img_04824.png,F,132.0,Pubertad temprana
+img_01595.png,M,138.0,Pubertad temprana
+img_03885.png,M,162.0,Pubertad temprana
+img_01636.png,F,132.0,Pubertad temprana
+img_03811.png,M,162.0,Pubertad temprana
+img_00902.png,M,84.0,Prepubertad
+img_01725.png,M,168.0,Pubertad tardia
+img_04563.png,F,60.0,Prepubertad
+img_05258.png,F,192.0,Pospubertad
+img_05870.png,F,126.0,Pubertad temprana
+img_05542.png,M,150.0,Pubertad temprana
+img_05054.png,F,94.0,Pubertad temprana
+img_03305.png,F,94.0,Pubertad temprana
+img_04332.png,F,120.0,Pubertad temprana
+img_01454.png,M,168.0,Pubertad tardia
+img_03879.png,M,84.0,Prepubertad
+img_06200.png,F,120.0,Pubertad temprana
+img_04842.png,M,156.0,Pubertad temprana
+img_03058.png,F,132.0,Pubertad temprana
+img_01628.png,F,42.0,Prepubertad
+img_04462.png,F,132.0,Pubertad temprana
+img_00748.png,F,132.0,Pubertad temprana
+img_02195.png,F,144.0,Pubertad temprana
+img_03565.png,F,120.0,Pubertad temprana
+img_02291.png,F,132.0,Pubertad temprana
+img_05236.png,F,150.0,Pubertad temprana
+img_02844.png,F,144.0,Pubertad temprana
+img_00491.png,F,94.0,Pubertad temprana
+img_05649.png,M,132.0,Pubertad temprana
+img_01019.png,F,144.0,Pubertad temprana
+img_00462.png,F,120.0,Pubertad temprana
+img_05641.png,M,137.0,Pubertad temprana
+img_04777.png,M,108.0,Pubertad temprana
+img_02596.png,F,132.0,Pubertad temprana
+img_03215.png,F,126.0,Pubertad temprana
+img_00146.png,F,106.0,Pubertad temprana
+img_03622.png,F,144.0,Pubertad temprana
+img_03804.png,M,108.0,Pubertad temprana
+img_05913.png,F,132.0,Pubertad temprana
+img_01894.png,F,162.0,Pubertad tardia
+img_05695.png,M,120.0,Pubertad temprana
+img_01334.png,M,138.0,Pubertad temprana
+img_04050.png,M,84.0,Prepubertad
+img_03262.png,F,50.0,Prepubertad
+img_03668.png,M,84.0,Prepubertad
+img_05293.png,M,120.0,Pubertad temprana
+img_03640.png,F,120.0,Pubertad temprana
+img_05075.png,M,168.0,Pubertad tardia
+img_01030.png,M,156.0,Pubertad temprana
+img_06008.png,M,120.0,Pubertad temprana
+img_05181.png,F,144.0,Pubertad temprana
+img_03002.png,F,180.0,Pospubertad
+img_06015.png,F,162.0,Pubertad tardia
+img_02912.png,F,36.0,Prepubertad
+img_01233.png,F,41.0,Prepubertad
+img_03117.png,M,120.0,Pubertad temprana
+img_05320.png,F,82.0,Prepubertad
+img_05166.png,F,144.0,Pubertad temprana
+img_01858.png,M,108.0,Pubertad temprana
+img_02499.png,F,126.0,Pubertad temprana
+img_02379.png,M,24.0,Infancia
+img_01828.png,M,96.0,Prepubertad
+img_01737.png,M,156.0,Pubertad temprana
+img_05001.png,F,50.0,Prepubertad
+img_05430.png,F,94.0,Pubertad temprana
+img_02681.png,F,156.0,Pubertad tardia
+img_05057.png,F,126.0,Pubertad temprana
+img_04496.png,F,156.0,Pubertad tardia
+img_04896.png,F,132.0,Pubertad temprana
+img_02760.png,F,144.0,Pubertad temprana
+img_01483.png,M,162.0,Pubertad temprana
+img_00893.png,F,132.0,Pubertad temprana
+img_00564.png,F,156.0,Pubertad tardia
+img_02049.png,F,94.0,Pubertad temprana
+img_03545.png,F,132.0,Pubertad temprana
+img_03756.png,M,60.0,Prepubertad
+img_01495.png,F,30.0,Prepubertad
+img_04384.png,F,180.0,Pospubertad
+img_05189.png,M,108.0,Pubertad temprana
+img_00345.png,F,144.0,Pubertad temprana
+img_03929.png,F,106.0,Pubertad temprana
+img_01915.png,M,60.0,Prepubertad
+img_04485.png,F,106.0,Pubertad temprana
+img_02014.png,F,96.0,Pubertad temprana
+img_05794.png,M,132.0,Pubertad temprana
+img_01766.png,M,96.0,Prepubertad
+img_04136.png,F,180.0,Pospubertad
+img_01747.png,F,132.0,Pubertad temprana
+img_05519.png,M,138.0,Pubertad temprana
+img_02564.png,F,12.0,Infancia
+img_00256.png,F,120.0,Pubertad temprana
+img_05831.png,F,69.0,Prepubertad
+img_02678.png,M,204.0,Pospubertad
+img_00605.png,M,84.0,Prepubertad
+img_02234.png,F,106.0,Pubertad temprana
+img_01734.png,F,156.0,Pubertad tardia
+img_01291.png,F,132.0,Pubertad temprana
+img_01453.png,M,96.0,Prepubertad
+img_03628.png,F,144.0,Pubertad temprana
+img_06181.png,F,132.0,Pubertad temprana
+img_02567.png,F,106.0,Pubertad temprana
+img_06073.png,F,84.0,Pubertad temprana
+img_02037.png,F,94.0,Pubertad temprana
+img_02219.png,F,132.0,Pubertad temprana
+img_06130.png,M,156.0,Pubertad temprana
+img_04009.png,F,82.0,Prepubertad
+img_03072.png,M,108.0,Pubertad temprana
+img_03717.png,M,138.0,Pubertad temprana
+img_04302.png,F,126.0,Pubertad temprana
+img_02980.png,F,106.0,Pubertad temprana
+img_05976.png,M,180.0,Pubertad tardia
+img_05041.png,F,82.0,Prepubertad
+img_06010.png,M,108.0,Pubertad temprana
+img_03843.png,M,24.0,Infancia
+img_01743.png,F,144.0,Pubertad temprana
+img_03796.png,F,108.0,Pubertad temprana
+img_02072.png,F,106.0,Pubertad temprana
+img_03344.png,M,168.0,Pubertad tardia
+img_00384.png,M,84.0,Prepubertad
+img_01760.png,M,15.0,Infancia
+img_03587.png,M,144.0,Pubertad temprana
+img_06109.png,F,82.0,Prepubertad
+img_02433.png,M,120.0,Pubertad temprana
+img_00973.png,F,132.0,Pubertad temprana
+img_01237.png,F,106.0,Pubertad temprana
+img_00186.png,F,120.0,Pubertad temprana
+img_02769.png,M,84.0,Prepubertad
+img_04400.png,M,108.0,Pubertad temprana
+img_00817.png,F,106.0,Pubertad temprana
+img_04742.png,F,120.0,Pubertad temprana
+img_00642.png,F,120.0,Pubertad temprana
+img_03286.png,M,156.0,Pubertad temprana
+img_00016.png,F,144.0,Pubertad temprana
+img_00429.png,M,42.0,Prepubertad
+img_04244.png,F,120.0,Pubertad temprana
+img_03105.png,F,120.0,Pubertad temprana
+img_02172.png,F,132.0,Pubertad temprana
+img_03405.png,M,132.0,Pubertad temprana
+img_02453.png,M,108.0,Pubertad temprana
+img_00800.png,F,132.0,Pubertad temprana
+img_01512.png,M,138.0,Pubertad temprana
+img_00409.png,F,120.0,Pubertad temprana
+img_01261.png,M,120.0,Pubertad temprana
+img_00037.png,F,162.0,Pubertad tardia
+img_04197.png,M,108.0,Pubertad temprana
+img_03681.png,M,36.0,Prepubertad
+img_00667.png,F,156.0,Pubertad tardia
+img_00685.png,M,72.0,Prepubertad
+img_01931.png,F,106.0,Pubertad temprana
+img_01268.png,F,36.0,Prepubertad
+img_06066.png,F,156.0,Pubertad tardia
+img_00750.png,M,204.0,Pospubertad
+img_03899.png,F,180.0,Pospubertad
+img_06090.png,M,132.0,Pubertad temprana
+img_00330.png,F,94.0,Pubertad temprana
+img_00458.png,F,94.0,Pubertad temprana
+img_01962.png,F,94.0,Pubertad temprana
+img_04269.png,M,168.0,Pubertad tardia
+img_03586.png,F,84.0,Pubertad temprana
+img_05406.png,F,94.0,Pubertad temprana
+img_00756.png,F,94.0,Pubertad temprana
+img_02824.png,F,120.0,Pubertad temprana
+img_04727.png,M,168.0,Pubertad tardia
+img_02996.png,M,132.0,Pubertad temprana
+img_04037.png,F,150.0,Pubertad temprana
+img_00164.png,F,144.0,Pubertad temprana
+img_03308.png,F,50.0,Prepubertad
+img_02584.png,M,108.0,Pubertad temprana
+img_05286.png,M,60.0,Prepubertad
+img_05210.png,F,120.0,Pubertad temprana
+img_01513.png,F,82.0,Prepubertad
+img_02329.png,M,156.0,Pubertad temprana
+img_05556.png,M,120.0,Pubertad temprana
+img_05263.png,M,72.0,Prepubertad
+img_04494.png,M,126.0,Pubertad temprana
+img_05275.png,M,132.0,Pubertad temprana
+img_01608.png,M,96.0,Prepubertad
+img_01137.png,F,216.0,Pospubertad
+img_04949.png,M,150.0,Pubertad temprana
+img_04099.png,M,150.0,Pubertad temprana
+img_04413.png,F,156.0,Pubertad tardia
+img_02070.png,F,82.0,Prepubertad
+img_02516.png,M,120.0,Pubertad temprana
+img_00571.png,F,192.0,Pospubertad
+img_04152.png,M,120.0,Pubertad temprana
+img_05848.png,F,106.0,Pubertad temprana
+img_02763.png,M,72.0,Prepubertad
+img_00034.png,M,156.0,Pubertad temprana
+img_01420.png,F,156.0,Pubertad tardia
+img_01476.png,F,120.0,Pubertad temprana
+img_00640.png,F,144.0,Pubertad temprana
+img_01273.png,M,132.0,Pubertad temprana
+img_00134.png,F,106.0,Pubertad temprana
+img_04880.png,F,120.0,Pubertad temprana
+img_01225.png,M,150.0,Pubertad temprana
+img_05212.png,M,150.0,Pubertad temprana
+img_03724.png,F,106.0,Pubertad temprana
+img_03361.png,F,132.0,Pubertad temprana
+img_05568.png,F,168.0,Pubertad tardia
+img_04125.png,F,132.0,Pubertad temprana
+img_03145.png,F,132.0,Pubertad temprana
+img_00344.png,F,120.0,Pubertad temprana
+img_01363.png,F,120.0,Pubertad temprana
+img_02336.png,F,144.0,Pubertad temprana
+img_03921.png,F,132.0,Pubertad temprana
+img_02985.png,F,144.0,Pubertad temprana
+img_05296.png,F,144.0,Pubertad temprana
+img_05936.png,M,15.0,Infancia
+img_00141.png,M,150.0,Pubertad temprana
+img_02927.png,F,106.0,Pubertad temprana
+img_03315.png,M,84.0,Prepubertad
+img_04193.png,F,180.0,Pospubertad
+img_01257.png,M,108.0,Pubertad temprana
+img_00872.png,F,82.0,Prepubertad
+img_04688.png,F,120.0,Pubertad temprana
+img_05239.png,F,162.0,Pubertad tardia
+img_00588.png,M,150.0,Pubertad temprana
+img_03332.png,M,192.0,Pubertad tardia
+img_02801.png,F,204.0,Pospubertad
+img_04908.png,F,106.0,Pubertad temprana
+img_05418.png,F,120.0,Pubertad temprana
+img_00669.png,F,120.0,Pubertad temprana
+img_04266.png,M,156.0,Pubertad temprana
+img_03034.png,M,96.0,Prepubertad
+img_00382.png,M,84.0,Prepubertad
+img_05152.png,F,120.0,Pubertad temprana
+img_03942.png,F,94.0,Pubertad temprana
+img_04354.png,F,82.0,Prepubertad
+img_02846.png,F,106.0,Pubertad temprana
+img_01033.png,M,72.0,Prepubertad
+img_02977.png,F,144.0,Pubertad temprana
+img_04039.png,M,60.0,Prepubertad
+img_02585.png,M,84.0,Prepubertad
+img_04747.png,F,82.0,Prepubertad
+img_03424.png,F,180.0,Pospubertad
+img_04296.png,M,204.0,Pospubertad
+img_05811.png,F,180.0,Pospubertad
+img_02117.png,F,180.0,Pospubertad
+img_04448.png,F,144.0,Pubertad temprana
+img_01599.png,F,132.0,Pubertad temprana
+img_03397.png,M,162.0,Pubertad temprana
+img_02208.png,M,66.0,Prepubertad
+img_05098.png,F,106.0,Pubertad temprana
+img_05079.png,F,132.0,Pubertad temprana
+img_00875.png,M,138.0,Pubertad temprana
+img_02408.png,M,120.0,Pubertad temprana
+img_01277.png,M,60.0,Prepubertad
+img_05950.png,F,132.0,Pubertad temprana
+img_05846.png,F,132.0,Pubertad temprana
+img_04488.png,F,144.0,Pubertad temprana
+img_05425.png,M,168.0,Pubertad tardia
+img_06101.png,F,120.0,Pubertad temprana
+img_04912.png,M,168.0,Pubertad tardia
+img_05185.png,F,132.0,Pubertad temprana
+img_02237.png,F,106.0,Pubertad temprana
+img_05101.png,F,106.0,Pubertad temprana
+img_03220.png,F,192.0,Pospubertad
+img_03830.png,F,36.0,Prepubertad
+img_02473.png,F,120.0,Pubertad temprana
+img_02924.png,M,180.0,Pubertad tardia
+img_00204.png,F,132.0,Pubertad temprana
+img_01373.png,F,120.0,Pubertad temprana
+img_05191.png,F,168.0,Pubertad tardia
+img_03003.png,M,144.0,Pubertad temprana
+img_03781.png,F,108.0,Pubertad temprana
+img_02975.png,F,132.0,Pubertad temprana
+img_00676.png,M,204.0,Pospubertad
+img_05090.png,F,156.0,Pubertad tardia
+img_05969.png,M,168.0,Pubertad tardia
+img_05299.png,F,132.0,Pubertad temprana
+img_04150.png,M,174.0,Pubertad tardia
+img_06199.png,M,156.0,Pubertad temprana
+img_00986.png,F,144.0,Pubertad temprana
+img_04771.png,M,60.0,Prepubertad
+img_05172.png,M,180.0,Pubertad tardia
+img_00610.png,F,50.0,Prepubertad
+img_05327.png,F,144.0,Pubertad temprana
+img_02999.png,F,36.0,Prepubertad
+img_02324.png,M,54.0,Prepubertad
+img_00808.png,F,144.0,Pubertad temprana
+img_02074.png,F,144.0,Pubertad temprana
+img_03643.png,M,156.0,Pubertad temprana
+img_03181.png,M,84.0,Prepubertad
+img_04473.png,F,120.0,Pubertad temprana
+img_00386.png,F,108.0,Pubertad temprana
+img_05359.png,M,120.0,Pubertad temprana
+img_00474.png,F,144.0,Pubertad temprana
+img_02973.png,M,60.0,Prepubertad
+img_03207.png,F,132.0,Pubertad temprana
+img_03701.png,M,150.0,Pubertad temprana
+img_00237.png,M,138.0,Pubertad temprana
+img_00005.png,F,120.0,Pubertad temprana
+img_04707.png,F,132.0,Pubertad temprana
+img_03275.png,M,72.0,Prepubertad
+img_05697.png,M,42.0,Prepubertad
+img_00877.png,F,106.0,Pubertad temprana
+img_02328.png,F,69.0,Prepubertad
+img_01069.png,M,60.0,Prepubertad
+img_02849.png,M,150.0,Pubertad temprana
+img_02716.png,F,156.0,Pubertad tardia
+img_02349.png,F,106.0,Pubertad temprana
+img_02805.png,M,174.0,Pubertad tardia
+img_03652.png,F,82.0,Prepubertad
+img_01529.png,M,72.0,Prepubertad
+img_05305.png,M,120.0,Pubertad temprana
+img_01152.png,F,132.0,Pubertad temprana
+img_05238.png,M,132.0,Pubertad temprana
+img_01721.png,F,120.0,Pubertad temprana
+img_04282.png,M,108.0,Pubertad temprana
+img_04583.png,M,60.0,Prepubertad
+img_04167.png,M,138.0,Pubertad temprana
+img_03095.png,F,108.0,Pubertad temprana
+img_03483.png,F,162.0,Pubertad tardia
+img_04755.png,F,114.0,Pubertad temprana
+img_01185.png,F,162.0,Pubertad tardia
+img_03425.png,F,60.0,Prepubertad
+img_05092.png,F,192.0,Pospubertad
+img_05719.png,F,42.0,Prepubertad
+img_05099.png,F,42.0,Prepubertad
+img_00365.png,M,186.0,Pubertad tardia
+img_02657.png,F,156.0,Pubertad tardia
+img_03187.png,M,162.0,Pubertad temprana
+img_01280.png,M,138.0,Pubertad temprana
+img_00627.png,F,94.0,Pubertad temprana
+img_00193.png,F,69.0,Prepubertad
+img_04275.png,F,94.0,Pubertad temprana
+img_00866.png,F,120.0,Pubertad temprana
+img_04211.png,F,72.0,Prepubertad
+img_04660.png,M,156.0,Pubertad temprana
+img_00512.png,F,132.0,Pubertad temprana
+img_03675.png,M,42.0,Prepubertad
+img_04422.png,F,36.0,Prepubertad
+img_00953.png,M,192.0,Pubertad tardia
+img_04970.png,F,132.0,Pubertad temprana
+img_02260.png,F,36.0,Prepubertad
+img_05358.png,M,120.0,Pubertad temprana
+img_02141.png,F,24.0,Prepubertad
+img_03831.png,F,144.0,Pubertad temprana
+img_04087.png,F,156.0,Pubertad tardia
+img_00679.png,F,192.0,Pospubertad
+img_00269.png,F,132.0,Pubertad temprana
+img_04526.png,M,156.0,Pubertad temprana
+img_05248.png,M,186.0,Pubertad tardia
+img_00487.png,M,138.0,Pubertad temprana
+img_04906.png,F,120.0,Pubertad temprana
+img_05289.png,F,94.0,Pubertad temprana
+img_00886.png,F,132.0,Pubertad temprana
+img_00091.png,M,36.0,Prepubertad
+img_04379.png,F,69.0,Prepubertad
+img_04853.png,M,84.0,Prepubertad
+img_03414.png,F,156.0,Pubertad tardia
+img_00261.png,M,156.0,Pubertad temprana
+img_03659.png,M,162.0,Pubertad temprana
+img_01446.png,F,120.0,Pubertad temprana
+img_05685.png,M,108.0,Pubertad temprana
+img_03763.png,M,120.0,Pubertad temprana
+img_05526.png,M,108.0,Pubertad temprana
+img_02797.png,M,36.0,Prepubertad
+img_05935.png,M,132.0,Pubertad temprana
+img_02580.png,F,144.0,Pubertad temprana
+img_00452.png,M,96.0,Prepubertad
+img_03832.png,M,96.0,Prepubertad
+img_00486.png,F,132.0,Pubertad temprana
+img_02600.png,M,132.0,Pubertad temprana
+img_01375.png,F,156.0,Pubertad tardia
+img_00701.png,M,198.0,Pubertad tardia
+img_04280.png,M,186.0,Pubertad tardia
+img_03104.png,M,132.0,Pubertad temprana
+img_00553.png,M,138.0,Pubertad temprana
+img_03149.png,F,180.0,Pospubertad
+img_04651.png,M,42.0,Prepubertad
+img_01362.png,F,132.0,Pubertad temprana
+img_05109.png,F,132.0,Pubertad temprana
+img_02962.png,M,192.0,Pubertad tardia
+img_06147.png,F,144.0,Pubertad temprana
+img_01811.png,F,132.0,Pubertad temprana
+img_01942.png,M,132.0,Pubertad temprana
+img_03924.png,F,132.0,Pubertad temprana
+img_05162.png,F,120.0,Pubertad temprana
+img_02280.png,F,162.0,Pubertad tardia
+img_05274.png,M,84.0,Prepubertad
+img_02795.png,F,156.0,Pubertad tardia
+img_03854.png,F,96.0,Pubertad temprana
+img_00628.png,M,204.0,Pospubertad
+img_00900.png,F,168.0,Pubertad tardia
+img_03850.png,F,106.0,Pubertad temprana
+img_01579.png,F,94.0,Pubertad temprana
+img_04656.png,F,106.0,Pubertad temprana
+img_02922.png,M,162.0,Pubertad temprana
+img_00077.png,M,174.0,Pubertad tardia
+img_05915.png,M,156.0,Pubertad temprana
+img_00131.png,M,60.0,Prepubertad
+img_02651.png,M,84.0,Prepubertad
+img_01552.png,F,132.0,Pubertad temprana
+img_02147.png,F,84.0,Pubertad temprana
+img_02560.png,F,144.0,Pubertad temprana
+img_01790.png,M,108.0,Pubertad temprana
+img_01175.png,M,84.0,Prepubertad
+img_03655.png,M,96.0,Prepubertad
+img_02158.png,M,138.0,Pubertad temprana
+img_04787.png,F,106.0,Pubertad temprana
+img_04632.png,F,180.0,Pospubertad
+img_05783.png,F,132.0,Pubertad temprana
+img_04598.png,M,156.0,Pubertad temprana
+img_06161.png,M,60.0,Prepubertad
+img_01902.png,F,144.0,Pubertad temprana
+img_04399.png,F,120.0,Pubertad temprana
+img_04778.png,M,168.0,Pubertad tardia
+img_03857.png,M,54.0,Prepubertad
+img_01271.png,F,50.0,Prepubertad
+img_02536.png,F,144.0,Pubertad temprana
+img_02059.png,F,132.0,Pubertad temprana
+img_03008.png,F,180.0,Pospubertad
+img_04097.png,M,24.0,Infancia
+img_04355.png,M,120.0,Pubertad temprana
+img_06158.png,F,69.0,Prepubertad
+img_04892.png,F,144.0,Pubertad temprana
+img_05987.png,M,42.0,Prepubertad
+img_05394.png,M,150.0,Pubertad temprana
+img_00612.png,F,144.0,Pubertad temprana
+img_01434.png,F,96.0,Pubertad temprana
+img_00927.png,M,60.0,Prepubertad
+img_05944.png,M,32.0,Infancia
+img_03012.png,F,94.0,Pubertad temprana
+img_04537.png,F,150.0,Pubertad temprana
+img_00065.png,M,138.0,Pubertad temprana
+img_01188.png,M,144.0,Pubertad temprana
+img_01026.png,F,82.0,Prepubertad
+img_01582.png,M,168.0,Pubertad tardia
+img_03964.png,M,60.0,Prepubertad
+img_02005.png,F,144.0,Pubertad temprana
+img_05142.png,F,180.0,Pospubertad
+img_03955.png,M,204.0,Pospubertad
+img_01121.png,F,144.0,Pubertad temprana
+img_04622.png,F,162.0,Pubertad tardia
+img_04073.png,F,144.0,Pubertad temprana
+img_00624.png,M,70.0,Prepubertad
+img_05914.png,M,132.0,Pubertad temprana
+img_02730.png,F,69.0,Prepubertad
+img_00725.png,F,48.0,Prepubertad
+img_01723.png,F,144.0,Pubertad temprana
+img_05525.png,F,150.0,Pubertad temprana
+img_01124.png,M,204.0,Pospubertad
+img_03244.png,F,120.0,Pubertad temprana
+img_01484.png,M,72.0,Prepubertad
+img_05758.png,M,96.0,Prepubertad
+img_02509.png,F,120.0,Pubertad temprana
+img_04178.png,M,168.0,Pubertad tardia
+img_05910.png,F,106.0,Pubertad temprana
+img_04653.png,M,24.0,Infancia
+img_01675.png,F,36.0,Prepubertad
+img_05830.png,F,168.0,Pubertad tardia
+img_05330.png,F,94.0,Pubertad temprana
+img_04437.png,F,106.0,Pubertad temprana
+img_04595.png,M,156.0,Pubertad temprana
+img_02557.png,M,186.0,Pubertad tardia
+img_05462.png,F,144.0,Pubertad temprana
+img_02362.png,F,180.0,Pospubertad
+img_05040.png,M,180.0,Pubertad tardia
+img_06186.png,M,138.0,Pubertad temprana
+img_03100.png,F,144.0,Pubertad temprana
+img_04477.png,M,120.0,Pubertad temprana
+img_04954.png,F,94.0,Pubertad temprana
+img_04524.png,M,144.0,Pubertad temprana
+img_00782.png,F,120.0,Pubertad temprana
+img_05434.png,F,94.0,Pubertad temprana
+img_06081.png,M,42.0,Prepubertad
+img_00073.png,F,106.0,Pubertad temprana
+img_02192.png,F,162.0,Pubertad tardia
+img_01948.png,M,132.0,Pubertad temprana
+img_02502.png,M,162.0,Pubertad temprana
+img_00451.png,F,156.0,Pubertad tardia
+img_00601.png,F,156.0,Pubertad tardia
+img_05826.png,F,132.0,Pubertad temprana
+img_01572.png,M,168.0,Pubertad tardia
+img_02127.png,M,60.0,Prepubertad
+img_03629.png,M,48.0,Prepubertad
+img_00811.png,F,94.0,Pubertad temprana
+img_00787.png,F,120.0,Pubertad temprana
+img_03690.png,M,162.0,Pubertad temprana
+img_04058.png,F,126.0,Pubertad temprana

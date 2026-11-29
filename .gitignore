@@ -1,0 +1,17 @@
+# Imágenes del dataset (~2 GB): cada integrante las descarga localmente
+dataset/**/*.png
+*.zip
+
+# Cachés y salidas
+features_cache/
+__pycache__/
+.ipynb_checkpoints/
+*.pt
+*.pth
+*.npy
+TestPredictions.csv
+
+# Entornos
+.venv/
+venv/
+.env
