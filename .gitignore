@@ -15,3 +15,11 @@ TestPredictions.csv
 .venv/
 venv/
 .env
+
+# Binarios de experimentos (no van al repo)
+*.npz
+*.joblib
+experimentos/colab/
+experimentos/checkpoints/
+experimentos/preds/
+experimentos/modelos/

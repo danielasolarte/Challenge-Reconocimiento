@@ -1,0 +1,31 @@
+{
+ "cfg": {
+  "view": "wrist",
+  "size": [
+   320,
+   320
+  ],
+  "epochs": 30,
+  "bs": 32,
+  "lr": 0.0003,
+  "head_lr_mult": 10,
+  "wd": 0.01,
+  "warmup_epochs": 1,
+  "drop": 0.3,
+  "drop_path": 0.1,
+  "ema": 0.998,
+  "cw_pow": 0.5,
+  "ls": 0.05,
+  "lam": 2.0,
+  "beta": 0.1,
+  "patience": 8,
+  "seed": 0,
+  "name": "effb0_wrist_s0",
+  "backbone": "efficientnet_b0.ra_in1k"
+ },
+ "best_epoch": 3,
+ "best_score_noTTA": 0.8510825444673495,
+ "f1_cls_tta": 0.8409701310868284,
+ "f1_age_tta": 0.823426135400798,
+ "mae_tta": 7.4473058124874125
+}
