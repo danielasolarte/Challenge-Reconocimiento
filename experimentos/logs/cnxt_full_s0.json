@@ -1,0 +1,32 @@
+{
+ "cfg": {
+  "view": "full",
+  "size": [
+   384,
+   320
+  ],
+  "epochs": 30,
+  "bs": 32,
+  "lr": 0.0001,
+  "head_lr_mult": 10,
+  "wd": 0.05,
+  "warmup_epochs": 1,
+  "drop": 0.3,
+  "drop_path": 0.1,
+  "ema": 0.998,
+  "cw_pow": 0.5,
+  "ls": 0.05,
+  "lam": 2.0,
+  "beta": 0.1,
+  "patience": 8,
+  "seed": 0,
+  "name": "cnxt_full_s0",
+  "backbone": "convnext_tiny.fb_in22k_ft_in1k",
+  "ckpt_every": 2
+ },
+ "best_epoch": 15,
+ "best_score_noTTA": 0.8327281162242637,
+ "f1_cls_tta": 0.8392443188624815,
+ "f1_age_tta": 0.8180588662209551,
+ "mae_tta": 6.6573190740304655
+}

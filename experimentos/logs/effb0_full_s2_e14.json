@@ -1,0 +1,36 @@
+{
+ "cfg": {
+  "view": "full",
+  "size": [
+   384,
+   320
+  ],
+  "epochs": 14,
+  "bs": 32,
+  "lr": 0.0003,
+  "head_lr_mult": 10,
+  "wd": 0.01,
+  "warmup_epochs": 1,
+  "drop": 0.3,
+  "drop_path": 0.1,
+  "ema": 0.998,
+  "cw_pow": 0.5,
+  "ls": 0.05,
+  "lam": 2.0,
+  "beta": 0.1,
+  "patience": 99,
+  "seed": 2,
+  "name": "effb0_full_s2_e14",
+  "backbone": "efficientnet_b0.ra_in1k",
+  "final": "last"
+ },
+ "best_epoch": 3,
+ "best_score_noTTA": 0.8338291794388473,
+ "epochs_run": 14,
+ "f1_cls_tta": 0.819144744144744,
+ "f1_age_tta": 0.8003468748145858,
+ "mae_tta": 6.911418599293644,
+ "f1_cls_tta_bestf1": 0.8373460410720984,
+ "f1_age_tta_bestf1": 0.8017875172208949,
+ "mae_tta_bestf1": 7.206218953035315
+}
